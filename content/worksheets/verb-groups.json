@@ -1,0 +1,460 @@
+{
+  "schema": 1,
+  "id": "verb-groups",
+  "date": "2026-12-01",
+  "teacher_id": "review",
+  "title_ruby": "どうしの グループ 1・2・3",
+  "lesson_id": "2026-11-13",
+  "items": [
+    {
+      "id": "vg-kaku",
+      "prompt_ruby": "書[か]く → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る で おわらない（〜く）→ いつも グループ1。書[か]きます。",
+      "explain_en": "Does not end in る (ends in く), so always group 1."
+    },
+    {
+      "id": "vg-kaeru",
+      "prompt_ruby": "帰[かえ]る → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "い・え ＋ る だけど れいがい！ グループ1。ます形[けい]は 帰[かえ]ります（り が のこる）。",
+      "explain_en": "Looks like i/e + る but it is an exception: group 1. The ます-form keeps り."
+    },
+    {
+      "id": "vg-oriru",
+      "prompt_ruby": "降[お]りる → グループ？（1・2・3）",
+      "expected": "2",
+      "accept": [
+        "2",
+        "グループ2",
+        "2グループ",
+        "に",
+        "二"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「り」（い・え の おと）→ たいてい グループ2。る を とって ます：降[お]ります。（乗[の]る は グループ1。）",
+      "explain_en": "The sound before る is り (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "vg-noru",
+      "prompt_ruby": "乗[の]る → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「の」（あ・う・お の おと）→ グループ1。乗[の]ります（り が のこる）。",
+      "explain_en": "The sound before る is の (an a/u/o sound), so group 1. ます-form keeps り."
+    },
+    {
+      "id": "vg-akeru",
+      "prompt_ruby": "開[あ]ける → グループ？（1・2・3）",
+      "expected": "2",
+      "accept": [
+        "2",
+        "グループ2",
+        "2グループ",
+        "に",
+        "二"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「け」（い・え の おと）→ たいてい グループ2。る を とって ます：開[あ]けます。",
+      "explain_en": "The sound before る is け (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "vg-iku",
+      "prompt_ruby": "行[い]く → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る で おわらない（〜く）→ いつも グループ1。行[い]きます。",
+      "explain_en": "Does not end in る (ends in く), so always group 1."
+    },
+    {
+      "id": "vg-okiru",
+      "prompt_ruby": "起[お]きる → グループ？（1・2・3）",
+      "expected": "2",
+      "accept": [
+        "2",
+        "グループ2",
+        "2グループ",
+        "に",
+        "二"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「き」（い・え の おと）→ たいてい グループ2。る を とって ます：起[お]きます。",
+      "explain_en": "The sound before る is き (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "vg-tsukeru",
+      "prompt_ruby": "付[つ]ける → グループ？（1・2・3）",
+      "expected": "2",
+      "accept": [
+        "2",
+        "グループ2",
+        "2グループ",
+        "に",
+        "二"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「け」（い・え の おと）→ たいてい グループ2。る を とって ます：付[つ]けます。",
+      "explain_en": "The sound before る is け (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "vg-oshieru",
+      "prompt_ruby": "教[おし]える → グループ？（1・2・3）",
+      "expected": "2",
+      "accept": [
+        "2",
+        "グループ2",
+        "2グループ",
+        "に",
+        "二"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「え」（い・え の おと）→ たいてい グループ2。る を とって ます：教[おし]えます。",
+      "explain_en": "The sound before る is え (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "vg-aru",
+      "prompt_ruby": "ある → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「あ」（あ・う・お の おと）→ グループ1。あります（り が のこる）。",
+      "explain_en": "The sound before る is あ (an a/u/o sound), so group 1. ます-form keeps り."
+    },
+    {
+      "id": "vg-hanasu",
+      "prompt_ruby": "話[はな]す → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る で おわらない（〜す）→ いつも グループ1。話[はな]します。",
+      "explain_en": "Does not end in る (ends in す), so always group 1."
+    },
+    {
+      "id": "vg-ireru",
+      "prompt_ruby": "入[い]れる → グループ？（1・2・3）",
+      "expected": "2",
+      "accept": [
+        "2",
+        "グループ2",
+        "2グループ",
+        "に",
+        "二"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「れ」（い・え の おと）→ たいてい グループ2。る を とって ます：入[い]れます。（入[はい]る は グループ1。）",
+      "explain_en": "The sound before る is れ (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "vg-deru",
+      "prompt_ruby": "出[で]る → グループ？（1・2・3）",
+      "expected": "2",
+      "accept": [
+        "2",
+        "グループ2",
+        "2グループ",
+        "に",
+        "二"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「で」（い・え の おと）→ たいてい グループ2。る を とって ます：出[で]ます。（出[だ]す は グループ1。）",
+      "explain_en": "The sound before る is で (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "vg-kariru",
+      "prompt_ruby": "借[か]りる → グループ？（1・2・3）",
+      "expected": "2",
+      "accept": [
+        "2",
+        "グループ2",
+        "2グループ",
+        "に",
+        "二"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「り」（い・え の おと）→ たいてい グループ2。る を とって ます：借[か]ります。",
+      "explain_en": "The sound before る is り (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "vg-miru",
+      "prompt_ruby": "見[み]る → グループ？（1・2・3）",
+      "expected": "2",
+      "accept": [
+        "2",
+        "グループ2",
+        "2グループ",
+        "に",
+        "二"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「み」（い・え の おと）→ たいてい グループ2。る を とって ます：見[み]ます。",
+      "explain_en": "The sound before る is み (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "vg-kau",
+      "prompt_ruby": "買[か]う → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る で おわらない（〜う）→ いつも グループ1。買[か]います。",
+      "explain_en": "Does not end in る (ends in う), so always group 1."
+    },
+    {
+      "id": "vg-shimeru",
+      "prompt_ruby": "閉[し]める → グループ？（1・2・3）",
+      "expected": "2",
+      "accept": [
+        "2",
+        "グループ2",
+        "2グループ",
+        "に",
+        "二"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「め」（い・え の おと）→ たいてい グループ2。る を とって ます：閉[し]めます。",
+      "explain_en": "The sound before る is め (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "vg-hairu",
+      "prompt_ruby": "入[はい]る → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "い・え ＋ る だけど れいがい！ グループ1。ます形[けい]は 入[はい]ります（り が のこる）。（入[い]れる＝put in は グループ2。）",
+      "explain_en": "Looks like i/e + る but it is an exception: group 1. The ます-form keeps り."
+    },
+    {
+      "id": "vg-neru",
+      "prompt_ruby": "寝[ね]る → グループ？（1・2・3）",
+      "expected": "2",
+      "accept": [
+        "2",
+        "グループ2",
+        "2グループ",
+        "に",
+        "二"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「ね」（い・え の おと）→ たいてい グループ2。る を とって ます：寝[ね]ます。",
+      "explain_en": "The sound before る is ね (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "vg-kuru",
+      "prompt_ruby": "来[く]る → グループ？（1・2・3）",
+      "expected": "3",
+      "accept": [
+        "3",
+        "グループ3",
+        "3グループ",
+        "さん",
+        "三"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "来[く]る は グループ3（ふきそく）。ます形[けい]は 来[き]ます、ない形[けい]は 来[こ]ない。",
+      "explain_en": "くる is group 3 (irregular): きます, こない."
+    },
+    {
+      "id": "vg-suru",
+      "prompt_ruby": "する → グループ？（1・2・3）",
+      "expected": "3",
+      "accept": [
+        "3",
+        "グループ3",
+        "3グループ",
+        "さん",
+        "三"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "する は グループ3（ふきそく）。グループ3 は する と 来[く]る（と 〜する）だけ。",
+      "explain_en": "する is group 3 (irregular). Group 3 is only する, くる, and noun + する."
+    },
+    {
+      "id": "vg-oyogu",
+      "prompt_ruby": "泳[およ]ぐ → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る で おわらない（〜ぐ）→ いつも グループ1。泳[およ]ぎます。",
+      "explain_en": "Does not end in る (ends in ぐ), so always group 1."
+    },
+    {
+      "id": "vg-kiru",
+      "prompt_ruby": "切[き]る → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "い・え ＋ る だけど れいがい！ グループ1。ます形[けい]は 切[き]ります（り が のこる）。（着[き]る＝wear は グループ2。おなじ おと でも ちがう どうし！）",
+      "explain_en": "Looks like i/e + る but it is an exception: group 1. The ます-form keeps り."
+    },
+    {
+      "id": "vg-tomaru",
+      "prompt_ruby": "止[と]まる → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「ま」（あ・う・お の おと）→ グループ1。止[と]まります（り が のこる）。",
+      "explain_en": "The sound before る is ま (an a/u/o sound), so group 1. ます-form keeps り."
+    },
+    {
+      "id": "vg-suwaru",
+      "prompt_ruby": "座[すわ]る → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「わ」（あ・う・お の おと）→ グループ1。座[すわ]ります（り が のこる）。",
+      "explain_en": "The sound before る is わ (an a/u/o sound), so group 1. ます-form keeps り."
+    },
+    {
+      "id": "vg-denwa",
+      "prompt_ruby": "電話[でんわ]する → グループ？（1・2・3）",
+      "expected": "3",
+      "accept": [
+        "3",
+        "グループ3",
+        "3グループ",
+        "さん",
+        "三"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "「〜する」（電話[でんわ]する）は ぜんぶ グループ3。電話[でんわ]します。",
+      "explain_en": "Every noun + する verb is group 3."
+    },
+    {
+      "id": "vg-mottekuru",
+      "prompt_ruby": "持[も]って来[く]る → グループ？（1・2・3）",
+      "expected": "3",
+      "accept": [
+        "3",
+        "グループ3",
+        "3グループ",
+        "さん",
+        "三"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "持[も]って来[く]る の さいごは 来[く]る。だから グループ3。持[も]って来[き]ます。",
+      "explain_en": "The last verb is くる, so it is group 3."
+    },
+    {
+      "id": "vg-toru",
+      "prompt_ruby": "撮[と]る → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「と」（あ・う・お の おと）→ グループ1。撮[と]ります（り が のこる）。",
+      "explain_en": "The sound before る is と (an a/u/o sound), so group 1. ます-form keeps り."
+    },
+    {
+      "id": "vg-sentaku",
+      "prompt_ruby": "洗濯[せんたく]する → グループ？（1・2・3）",
+      "expected": "3",
+      "accept": [
+        "3",
+        "グループ3",
+        "3グループ",
+        "さん",
+        "三"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "「〜する」（洗濯[せんたく]する）は ぜんぶ グループ3。洗濯[せんたく]します。",
+      "explain_en": "Every noun + する verb is group 3."
+    },
+    {
+      "id": "vg-noboru",
+      "prompt_ruby": "登[のぼ]る → グループ？（1・2・3）",
+      "expected": "1",
+      "accept": [
+        "1",
+        "グループ1",
+        "1グループ",
+        "いち",
+        "一"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "る の まえが「ぼ」（あ・う・お の おと）→ グループ1。登[のぼ]ります（り が のこる）。",
+      "explain_en": "The sound before る is ぼ (an a/u/o sound), so group 1. ます-form keeps り."
+    }
+  ]
+}

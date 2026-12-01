@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 8,
+  "version": 9,
   "files": [
     "profile.json",
     "lessons.json",
@@ -37,6 +37,13 @@
     "readers/tonari-kazoku.json",
     "worksheets/no180-temoii.json",
     "quizzes/class-2026-11-27.json",
-    "readers/tonari-tetsudai.json"
+    "readers/tonari-tetsudai.json",
+    "readers/verb-cheatsheet.json",
+    "worksheets/conjugation-table.json",
+    "worksheets/verb-groups.json",
+    "quizzes/verb-groups-masu.json",
+    "worksheets/past-negative.json",
+    "worksheets/qa-answers.json",
+    "worksheets/te-refresh.json"
   ]
 }

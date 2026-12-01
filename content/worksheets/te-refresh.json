@@ -1,0 +1,334 @@
+{
+  "schema": 1,
+  "id": "te-refresh",
+  "date": "2026-12-01",
+  "teacher_id": "review",
+  "title_ruby": "て形[けい] ミックス",
+  "lesson_id": "2026-11-13",
+  "items": [
+    {
+      "id": "tr-deru",
+      "prompt_ruby": "でんしゃを ____、 えきまで あるきます。（出[で]る）",
+      "expected": "でて",
+      "accept": [
+        "でて",
+        "出て"
+      ],
+      "verb_id": "deru",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ2：る を とって て。→ 出[で]て（って は ×）。",
+      "explain_en": "Group 2: drop る, add て. Never って."
+    },
+    {
+      "id": "tr-okiru",
+      "prompt_ruby": "あした 6じに ____ ください。（起[お]きる）",
+      "expected": "おきて",
+      "accept": [
+        "おきて",
+        "起きて"
+      ],
+      "verb_id": "okiru",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ2：る を とって て。→ 起[お]きて（って は ×）。",
+      "explain_en": "Group 2: drop る, add て. Never って."
+    },
+    {
+      "id": "tr-kaku",
+      "prompt_ruby": "なまえを ____ ください。（書[か]く）",
+      "expected": "かいて",
+      "accept": [
+        "かいて",
+        "書いて"
+      ],
+      "verb_id": "kaku",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：く → いて。→ 書[か]いて。",
+      "explain_en": "Group 1 sound change: く → いて."
+    },
+    {
+      "id": "tr-hanasu",
+      "prompt_ruby": "ゆっくり ____ ください。（話[はな]す）",
+      "expected": "はなして",
+      "accept": [
+        "はなして",
+        "話して"
+      ],
+      "verb_id": "hanasu",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：す → して。→ 話[はな]して。",
+      "explain_en": "Group 1 sound change: す → して."
+    },
+    {
+      "id": "tr-oyogu",
+      "prompt_ruby": "うみで ____ も いいですか。（泳[およ]ぐ）",
+      "expected": "およいで",
+      "accept": [
+        "およいで",
+        "泳いで"
+      ],
+      "verb_id": "oyogu",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：ぐ → いで。→ 泳[およ]いで。",
+      "explain_en": "Group 1 sound change: ぐ → いで."
+    },
+    {
+      "id": "tr-suru",
+      "prompt_ruby": "しゅくだいを ____ ください。（する）",
+      "expected": "して",
+      "accept": [
+        "して"
+      ],
+      "verb_id": "suru",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：する → して。→ して。",
+      "explain_en": "Group 3: する → して."
+    },
+    {
+      "id": "tr-tetsudau",
+      "prompt_ruby": "ちょっと ____ ください。（手伝[てつだ]う）",
+      "expected": "てつだって",
+      "accept": [
+        "てつだって",
+        "手伝って"
+      ],
+      "verb_id": "tetsudau",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う・つ・る → って。→ 手伝[てつだ]って。",
+      "explain_en": "Group 1 sound change: う・つ・る → って."
+    },
+    {
+      "id": "tr-suwaru",
+      "prompt_ruby": "どうぞ、ここに ____ ください。（座[すわ]る）",
+      "expected": "すわって",
+      "accept": [
+        "すわって",
+        "座って"
+      ],
+      "verb_id": "suwaru",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う・つ・る → って。→ 座[すわ]って。（る で おわる けど グループ1！）",
+      "explain_en": "Group 1 sound change: う・つ・る → って."
+    },
+    {
+      "id": "tr-motsu",
+      "prompt_ruby": "にもつを ____ ください。（持[も]つ）",
+      "expected": "もって",
+      "accept": [
+        "もって",
+        "持って"
+      ],
+      "verb_id": "motsu",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う・つ・る → って。→ 持[も]って。",
+      "explain_en": "Group 1 sound change: う・つ・る → って."
+    },
+    {
+      "id": "tr-yomu",
+      "prompt_ruby": "この ほんを ____ ください。（読[よ]む）",
+      "expected": "よんで",
+      "accept": [
+        "よんで",
+        "読んで"
+      ],
+      "verb_id": "yomu",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：ぬ・ぶ・む → んで。→ 読[よ]んで。",
+      "explain_en": "Group 1 sound change: ぬ・ぶ・む → んで."
+    },
+    {
+      "id": "tr-matsu",
+      "prompt_ruby": "ちょっと ____ ください。（待[ま]つ）",
+      "expected": "まって",
+      "accept": [
+        "まって",
+        "待って"
+      ],
+      "verb_id": "matsu",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う・つ・る → って。→ 待[ま]って。",
+      "explain_en": "Group 1 sound change: う・つ・る → って."
+    },
+    {
+      "id": "tr-yobu",
+      "prompt_ruby": "タクシーを ____ ください。（呼[よ]ぶ）",
+      "expected": "よんで",
+      "accept": [
+        "よんで",
+        "呼んで"
+      ],
+      "verb_id": "yobu",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：ぬ・ぶ・む → んで。→ 呼[よ]んで。",
+      "explain_en": "Group 1 sound change: ぬ・ぶ・む → んで."
+    },
+    {
+      "id": "tr-dasu",
+      "prompt_ruby": "しゅくだいを ____ ください。（出[だ]す）",
+      "expected": "だして",
+      "accept": [
+        "だして",
+        "出して"
+      ],
+      "verb_id": "dasu",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：す → して。→ 出[だ]して。",
+      "explain_en": "Group 1 sound change: す → して."
+    },
+    {
+      "id": "tr-asobu",
+      "prompt_ruby": "ケンケンと ____ います。（遊[あそ]ぶ）",
+      "expected": "あそんで",
+      "accept": [
+        "あそんで",
+        "遊んで"
+      ],
+      "verb_id": "asobu",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：ぬ・ぶ・む → んで。→ 遊[あそ]んで。",
+      "explain_en": "Group 1 sound change: ぬ・ぶ・む → んで."
+    },
+    {
+      "id": "tr-kuru",
+      "prompt_ruby": "あした うちに ____ ください。（来[く]る）",
+      "expected": "きて",
+      "accept": [
+        "きて",
+        "来て"
+      ],
+      "verb_id": "kuru",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：来[く]る → 来[き]て。",
+      "explain_en": "Group 3: くる → きて."
+    },
+    {
+      "id": "tr-kasu",
+      "prompt_ruby": "かさを ____ ください。（貸[か]す）",
+      "expected": "かして",
+      "accept": [
+        "かして",
+        "貸して"
+      ],
+      "verb_id": "kasu",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：す → して。→ 貸[か]して。",
+      "explain_en": "Group 1 sound change: す → して."
+    },
+    {
+      "id": "tr-iku",
+      "prompt_ruby": "いっしょに こうえんへ ____ ください。（行[い]く）",
+      "expected": "いって",
+      "accept": [
+        "いって",
+        "行って"
+      ],
+      "verb_id": "iku",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1 だけど れいがい：行[い]く → 行[い]って（行[い]いて は ×）。",
+      "explain_en": "Group 1 exception: いく → いって."
+    },
+    {
+      "id": "tr-miru",
+      "prompt_ruby": "この しゃしんを ____ ください。（見[み]る）",
+      "expected": "みて",
+      "accept": [
+        "みて",
+        "見て"
+      ],
+      "verb_id": "miru",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ2：る を とって て。→ 見[み]て（って は ×）。",
+      "explain_en": "Group 2: drop る, add て. Never って."
+    },
+    {
+      "id": "tr-toru",
+      "prompt_ruby": "しゃしんを ____ ください。（撮[と]る）",
+      "expected": "とって",
+      "accept": [
+        "とって",
+        "撮って"
+      ],
+      "verb_id": "toru",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う・つ・る → って。→ 撮[と]って。（る で おわる けど グループ1！）",
+      "explain_en": "Group 1 sound change: う・つ・る → って."
+    },
+    {
+      "id": "tr-haku",
+      "prompt_ruby": "くつを ____ ください。（履[は]く）",
+      "expected": "はいて",
+      "accept": [
+        "はいて",
+        "履いて"
+      ],
+      "verb_id": "haku",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：く → いて。→ 履[は]いて。",
+      "explain_en": "Group 1 sound change: く → いて."
+    },
+    {
+      "id": "tr-denwa",
+      "prompt_ruby": "こんばん ____ ください。（電話[でんわ]する）",
+      "expected": "でんわして",
+      "accept": [
+        "でんわして",
+        "電話して"
+      ],
+      "verb_id": "denwa",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：する → して。→ 電話[でんわ]して。",
+      "explain_en": "Group 3: する → して."
+    },
+    {
+      "id": "tr-au",
+      "prompt_ruby": "あした えきで ____ ください。（会[あ]う）",
+      "expected": "あって",
+      "accept": [
+        "あって",
+        "会って"
+      ],
+      "verb_id": "au",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う・つ・る → って。→ 会[あ]って。",
+      "explain_en": "Group 1 sound change: う・つ・る → って."
+    },
+    {
+      "id": "tr-kiru",
+      "prompt_ruby": "ケーキを ____ ください。（切[き]る）",
+      "expected": "きって",
+      "accept": [
+        "きって",
+        "切って"
+      ],
+      "verb_id": "kiru",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う・つ・る → って。→ 切[き]って。（る で おわる けど グループ1！）",
+      "explain_en": "Group 1 sound change: う・つ・る → って."
+    },
+    {
+      "id": "tr-hairu",
+      "prompt_ruby": "どうぞ、へやに ____ ください。（入[はい]る）",
+      "expected": "はいって",
+      "accept": [
+        "はいって",
+        "入って"
+      ],
+      "verb_id": "hairu",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う・つ・る → って。→ 入[はい]って。（る で おわる けど グループ1！）",
+      "explain_en": "Group 1 sound change: う・つ・る → って."
+    },
+    {
+      "id": "tr-kaeru",
+      "prompt_ruby": "はやく うちに ____ ください。（帰[かえ]る）",
+      "expected": "かえって",
+      "accept": [
+        "かえって",
+        "帰って"
+      ],
+      "verb_id": "kaeru",
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う・つ・る → って。→ 帰[かえ]って。（る で おわる けど グループ1！）",
+      "explain_en": "Group 1 sound change: う・つ・る → って."
+    }
+  ]
+}

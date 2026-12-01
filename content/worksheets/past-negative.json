@@ -1,0 +1,342 @@
+{
+  "schema": 1,
+  "id": "past-negative",
+  "date": "2026-12-01",
+  "teacher_id": "review",
+  "title_ruby": "〜なかった と 〜ませんでした",
+  "lesson_id": "2026-10-23",
+  "items": [
+    {
+      "id": "pn-kuru-plain",
+      "prompt_ruby": "来[く]る → ふつう（〜なかった）",
+      "expected": "こなかった",
+      "accept": [
+        "こなかった",
+        "来なかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：来[く]る → 来[こ]ない（こ！）。来[こ]ない の い を とって かった → 来[こ]なかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "pn-okiru-pol",
+      "prompt_ruby": "起[お]きる → ていねい（〜ませんでした）",
+      "expected": "おきませんでした",
+      "accept": [
+        "おきませんでした",
+        "起きませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（起[お]きます）の ます を ませんでした に。→ 起[お]きませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-kau-plain",
+      "prompt_ruby": "買[か]う → ふつう（〜なかった）",
+      "expected": "かわなかった",
+      "accept": [
+        "かわなかった",
+        "買わなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う → わ ＋ ない（あ ではなく わ！）。買[か]わない の い を とって かった → 買[か]わなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "pn-taberu-pol",
+      "prompt_ruby": "食[た]べる → ていねい（〜ませんでした）",
+      "expected": "たべませんでした",
+      "accept": [
+        "たべませんでした",
+        "食べませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（食[た]べます）の ます を ませんでした に。→ 食[た]べませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-aru-plain",
+      "prompt_ruby": "ある → ふつう（〜なかった）",
+      "expected": "なかった",
+      "accept": [
+        "なかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ある は とくべつ：ない → なかった（あらない は ×）。",
+      "explain_en": "ある is special: ない → なかった (never あらない)."
+    },
+    {
+      "id": "pn-aru-pol",
+      "prompt_ruby": "ある → ていねい（〜ませんでした）",
+      "expected": "ありませんでした",
+      "accept": [
+        "ありませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（あります）の ます を ませんでした に。→ ありませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-hairu-plain",
+      "prompt_ruby": "入[はい]る → ふつう（〜なかった）",
+      "expected": "はいらなかった",
+      "accept": [
+        "はいらなかった",
+        "入らなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：る → あ の だん ＋ ない。入[はい]らない の い を とって かった → 入[はい]らなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "pn-denwa-plain",
+      "prompt_ruby": "電話[でんわ]する → ふつう（〜なかった）",
+      "expected": "でんわしなかった",
+      "accept": [
+        "でんわしなかった",
+        "電話しなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：する → しない。電話[でんわ]しない の い を とって かった → 電話[でんわ]しなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "pn-iku-pol",
+      "prompt_ruby": "行[い]く → ていねい（〜ませんでした）",
+      "expected": "いきませんでした",
+      "accept": [
+        "いきませんでした",
+        "行きませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（行[い]きます）の ます を ませんでした に。→ 行[い]きませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-kaeru-plain",
+      "prompt_ruby": "帰[かえ]る → ふつう（〜なかった）",
+      "expected": "かえらなかった",
+      "accept": [
+        "かえらなかった",
+        "帰らなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：る → あ の だん ＋ ない。帰[かえ]らない の い を とって かった → 帰[かえ]らなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "pn-deru-plain",
+      "prompt_ruby": "出[で]る → ふつう（〜なかった）",
+      "expected": "でなかった",
+      "accept": [
+        "でなかった",
+        "出なかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ2：る を とって ない。出[で]ない の い を とって かった → 出[で]なかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "pn-deru-pol",
+      "prompt_ruby": "出[で]る → ていねい（〜ませんでした）",
+      "expected": "でませんでした",
+      "accept": [
+        "でませんでした",
+        "出ませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（出[で]ます）の ます を ませんでした に。→ 出[で]ませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-miru-plain",
+      "prompt_ruby": "見[み]る → ふつう（〜なかった）",
+      "expected": "みなかった",
+      "accept": [
+        "みなかった",
+        "見なかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ2：る を とって ない。見[み]ない の い を とって かった → 見[み]なかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "pn-matsu-pol",
+      "prompt_ruby": "待[ま]つ → ていねい（〜ませんでした）",
+      "expected": "まちませんでした",
+      "accept": [
+        "まちませんでした",
+        "待ちませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（待[ま]ちます）の ます を ませんでした に。→ 待[ま]ちませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-nomu-plain",
+      "prompt_ruby": "飲[の]む → ふつう（〜なかった）",
+      "expected": "のまなかった",
+      "accept": [
+        "のまなかった",
+        "飲まなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：む → あ の だん ＋ ない。飲[の]まない の い を とって かった → 飲[の]まなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "pn-kaeru-pol",
+      "prompt_ruby": "帰[かえ]る → ていねい（〜ませんでした）",
+      "expected": "かえりませんでした",
+      "accept": [
+        "かえりませんでした",
+        "帰りませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（帰[かえ]ります）の ます を ませんでした に。→ 帰[かえ]りませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-matsu-plain",
+      "prompt_ruby": "待[ま]つ → ふつう（〜なかった）",
+      "expected": "またなかった",
+      "accept": [
+        "またなかった",
+        "待たなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：つ → あ の だん ＋ ない。待[ま]たない の い を とって かった → 待[ま]たなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "pn-denwa-pol",
+      "prompt_ruby": "電話[でんわ]する → ていねい（〜ませんでした）",
+      "expected": "でんわしませんでした",
+      "accept": [
+        "でんわしませんでした",
+        "電話しませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（電話[でんわ]します）の ます を ませんでした に。→ 電話[でんわ]しませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-kuru-pol",
+      "prompt_ruby": "来[く]る → ていねい（〜ませんでした）",
+      "expected": "きませんでした",
+      "accept": [
+        "きませんでした",
+        "来ませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（来[き]ます）の ます を ませんでした に。→ 来[き]ませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-suru-plain",
+      "prompt_ruby": "する → ふつう（〜なかった）",
+      "expected": "しなかった",
+      "accept": [
+        "しなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：する → しない。しない の い を とって かった → しなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "pn-okiru-plain",
+      "prompt_ruby": "起[お]きる → ふつう（〜なかった）",
+      "expected": "おきなかった",
+      "accept": [
+        "おきなかった",
+        "起きなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ2：る を とって ない。起[お]きない の い を とって かった → 起[お]きなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "pn-hairu-pol",
+      "prompt_ruby": "入[はい]る → ていねい（〜ませんでした）",
+      "expected": "はいりませんでした",
+      "accept": [
+        "はいりませんでした",
+        "入りませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（入[はい]ります）の ます を ませんでした に。→ 入[はい]りませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-nomu-pol",
+      "prompt_ruby": "飲[の]む → ていねい（〜ませんでした）",
+      "expected": "のみませんでした",
+      "accept": [
+        "のみませんでした",
+        "飲みませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（飲[の]みます）の ます を ませんでした に。→ 飲[の]みませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-miru-pol",
+      "prompt_ruby": "見[み]る → ていねい（〜ませんでした）",
+      "expected": "みませんでした",
+      "accept": [
+        "みませんでした",
+        "見ませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（見[み]ます）の ます を ませんでした に。→ 見[み]ませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-kau-pol",
+      "prompt_ruby": "買[か]う → ていねい（〜ませんでした）",
+      "expected": "かいませんでした",
+      "accept": [
+        "かいませんでした",
+        "買いませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（買[か]います）の ます を ませんでした に。→ 買[か]いませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-suru-pol",
+      "prompt_ruby": "する → ていねい（〜ませんでした）",
+      "expected": "しませんでした",
+      "accept": [
+        "しませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（します）の ます を ませんでした に。→ しませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "pn-iku-plain",
+      "prompt_ruby": "行[い]く → ふつう（〜なかった）",
+      "expected": "いかなかった",
+      "accept": [
+        "いかなかった",
+        "行かなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：く → あ の だん ＋ ない。行[い]かない の い を とって かった → 行[い]かなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "pn-taberu-plain",
+      "prompt_ruby": "食[た]べる → ふつう（〜なかった）",
+      "expected": "たべなかった",
+      "accept": [
+        "たべなかった",
+        "食べなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ2：る を とって ない。食[た]べない の い を とって かった → 食[た]べなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    }
+  ]
+}

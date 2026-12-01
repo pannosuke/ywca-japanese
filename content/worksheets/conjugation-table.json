@@ -1,0 +1,436 @@
+{
+  "schema": 1,
+  "id": "conjugation-table",
+  "date": "2026-12-01",
+  "teacher_id": "review",
+  "title_ruby": "かつよう ひょう（グループ1・2・3）",
+  "lesson_id": "2026-11-13",
+  "items": [
+    {
+      "id": "tb-kaku-masu",
+      "prompt_ruby": "【グループ1】書[か]く → ます",
+      "expected": "かきます",
+      "accept": [
+        "かきます",
+        "書きます"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う の だん → い の だん ＋ ます。→ 書[か]きます。",
+      "explain_en": "Group 1 ます-form."
+    },
+    {
+      "id": "tb-kaku-nai",
+      "prompt_ruby": "【グループ1】書[か]く → ない",
+      "expected": "かかない",
+      "accept": [
+        "かかない",
+        "書かない"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う の だん → あ の だん ＋ ない（う → わ）。→ 書[か]かない。",
+      "explain_en": "Group 1 ない-form."
+    },
+    {
+      "id": "tb-kaku-ta",
+      "prompt_ruby": "【グループ1】書[か]く → た",
+      "expected": "かいた",
+      "accept": [
+        "かいた",
+        "書いた"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "た形[けい]は て形[けい]と おなじ おと：て → た。→ 書[か]いた。",
+      "explain_en": "The た-form follows the て-form sound change: て → た, で → だ."
+    },
+    {
+      "id": "tb-kaku-nakatta",
+      "prompt_ruby": "【グループ1】書[か]く → なかった",
+      "expected": "かかなかった",
+      "accept": [
+        "かかなかった",
+        "書かなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：く → あ の だん ＋ ない。書[か]かない の い を とって かった → 書[か]かなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "tb-kaku-masen_deshita",
+      "prompt_ruby": "【グループ1】書[か]く → ませんでした",
+      "expected": "かきませんでした",
+      "accept": [
+        "かきませんでした",
+        "書きませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（書[か]きます）の ます を ませんでした に。→ 書[か]きませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "tb-kaku-te",
+      "prompt_ruby": "【グループ1】書[か]く → て",
+      "expected": "かいて",
+      "accept": [
+        "かいて",
+        "書いて"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：く → いて。→ 書[か]いて。",
+      "explain_en": "Group 1 sound change: く → いて."
+    },
+    {
+      "id": "tb-kau-masu",
+      "prompt_ruby": "【グループ1】買[か]う → ます",
+      "expected": "かいます",
+      "accept": [
+        "かいます",
+        "買います"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う の だん → い の だん ＋ ます。→ 買[か]います。",
+      "explain_en": "Group 1 ます-form."
+    },
+    {
+      "id": "tb-kau-nai",
+      "prompt_ruby": "【グループ1】買[か]う → ない",
+      "expected": "かわない",
+      "accept": [
+        "かわない",
+        "買わない"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う の だん → あ の だん ＋ ない（う → わ）。→ 買[か]わない。",
+      "explain_en": "Group 1 ない-form."
+    },
+    {
+      "id": "tb-kau-ta",
+      "prompt_ruby": "【グループ1】買[か]う → た",
+      "expected": "かった",
+      "accept": [
+        "かった",
+        "買った"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "た形[けい]は て形[けい]と おなじ おと：て → た。→ 買[か]った。",
+      "explain_en": "The た-form follows the て-form sound change: て → た, で → だ."
+    },
+    {
+      "id": "tb-kau-nakatta",
+      "prompt_ruby": "【グループ1】買[か]う → なかった",
+      "expected": "かわなかった",
+      "accept": [
+        "かわなかった",
+        "買わなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う → わ ＋ ない（あ ではなく わ！）。買[か]わない の い を とって かった → 買[か]わなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "tb-kau-masen_deshita",
+      "prompt_ruby": "【グループ1】買[か]う → ませんでした",
+      "expected": "かいませんでした",
+      "accept": [
+        "かいませんでした",
+        "買いませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（買[か]います）の ます を ませんでした に。→ 買[か]いませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "tb-kau-te",
+      "prompt_ruby": "【グループ1】買[か]う → て",
+      "expected": "かって",
+      "accept": [
+        "かって",
+        "買って"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う・つ・る → って。→ 買[か]って。",
+      "explain_en": "Group 1 sound change: う・つ・る → って."
+    },
+    {
+      "id": "tb-kaeru-masu",
+      "prompt_ruby": "【グループ1】帰[かえ]る → ます",
+      "expected": "かえります",
+      "accept": [
+        "かえります",
+        "帰ります"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う の だん → い の だん ＋ ます。→ 帰[かえ]ります。",
+      "explain_en": "Group 1 ます-form."
+    },
+    {
+      "id": "tb-kaeru-nai",
+      "prompt_ruby": "【グループ1】帰[かえ]る → ない",
+      "expected": "かえらない",
+      "accept": [
+        "かえらない",
+        "帰らない"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う の だん → あ の だん ＋ ない（う → わ）。→ 帰[かえ]らない。",
+      "explain_en": "Group 1 ない-form."
+    },
+    {
+      "id": "tb-kaeru-ta",
+      "prompt_ruby": "【グループ1】帰[かえ]る → た",
+      "expected": "かえった",
+      "accept": [
+        "かえった",
+        "帰った"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "た形[けい]は て形[けい]と おなじ おと：て → た。→ 帰[かえ]った。",
+      "explain_en": "The た-form follows the て-form sound change: て → た, で → だ."
+    },
+    {
+      "id": "tb-kaeru-nakatta",
+      "prompt_ruby": "【グループ1】帰[かえ]る → なかった",
+      "expected": "かえらなかった",
+      "accept": [
+        "かえらなかった",
+        "帰らなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：る → あ の だん ＋ ない。帰[かえ]らない の い を とって かった → 帰[かえ]らなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "tb-kaeru-masen_deshita",
+      "prompt_ruby": "【グループ1】帰[かえ]る → ませんでした",
+      "expected": "かえりませんでした",
+      "accept": [
+        "かえりませんでした",
+        "帰りませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（帰[かえ]ります）の ます を ませんでした に。→ 帰[かえ]りませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "tb-kaeru-te",
+      "prompt_ruby": "【グループ1】帰[かえ]る → て",
+      "expected": "かえって",
+      "accept": [
+        "かえって",
+        "帰って"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ1：う・つ・る → って。→ 帰[かえ]って。（る で おわる けど グループ1！）",
+      "explain_en": "Group 1 sound change: う・つ・る → って."
+    },
+    {
+      "id": "tb-miru-masu",
+      "prompt_ruby": "【グループ2】見[み]る → ます",
+      "expected": "みます",
+      "accept": [
+        "みます",
+        "見ます"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ2：る を とって ます。→ 見[み]ます。",
+      "explain_en": "Group 2 ます-form."
+    },
+    {
+      "id": "tb-miru-nai",
+      "prompt_ruby": "【グループ2】見[み]る → ない",
+      "expected": "みない",
+      "accept": [
+        "みない",
+        "見ない"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ2：る を とって ない。→ 見[み]ない。",
+      "explain_en": "Group 2 ない-form."
+    },
+    {
+      "id": "tb-miru-ta",
+      "prompt_ruby": "【グループ2】見[み]る → た",
+      "expected": "みた",
+      "accept": [
+        "みた",
+        "見た"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "た形[けい]は て形[けい]と おなじ おと：て → た。→ 見[み]た。",
+      "explain_en": "The た-form follows the て-form sound change: て → た, で → だ."
+    },
+    {
+      "id": "tb-miru-nakatta",
+      "prompt_ruby": "【グループ2】見[み]る → なかった",
+      "expected": "みなかった",
+      "accept": [
+        "みなかった",
+        "見なかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ2：る を とって ない。見[み]ない の い を とって かった → 見[み]なかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "tb-miru-masen_deshita",
+      "prompt_ruby": "【グループ2】見[み]る → ませんでした",
+      "expected": "みませんでした",
+      "accept": [
+        "みませんでした",
+        "見ませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（見[み]ます）の ます を ませんでした に。→ 見[み]ませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "tb-miru-te",
+      "prompt_ruby": "【グループ2】見[み]る → て",
+      "expected": "みて",
+      "accept": [
+        "みて",
+        "見て"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ2：る を とって て。→ 見[み]て（って は ×）。",
+      "explain_en": "Group 2: drop る, add て. Never って."
+    },
+    {
+      "id": "tb-suru-masu",
+      "prompt_ruby": "【グループ3】する → ます",
+      "expected": "します",
+      "accept": [
+        "します"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：する → します、来[く]る → 来[き]ます。→ します。",
+      "explain_en": "Group 3 ます-form."
+    },
+    {
+      "id": "tb-suru-nai",
+      "prompt_ruby": "【グループ3】する → ない",
+      "expected": "しない",
+      "accept": [
+        "しない"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：する → しない、来[く]る → 来[こ]ない。→ しない。",
+      "explain_en": "Group 3 ない-form."
+    },
+    {
+      "id": "tb-suru-ta",
+      "prompt_ruby": "【グループ3】する → た",
+      "expected": "した",
+      "accept": [
+        "した"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "た形[けい]は て形[けい]と おなじ おと：て → た。→ した。",
+      "explain_en": "The た-form follows the て-form sound change: て → た, で → だ."
+    },
+    {
+      "id": "tb-suru-nakatta",
+      "prompt_ruby": "【グループ3】する → なかった",
+      "expected": "しなかった",
+      "accept": [
+        "しなかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：する → しない。しない の い を とって かった → しなかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "tb-suru-masen_deshita",
+      "prompt_ruby": "【グループ3】する → ませんでした",
+      "expected": "しませんでした",
+      "accept": [
+        "しませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（します）の ます を ませんでした に。→ しませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "tb-suru-te",
+      "prompt_ruby": "【グループ3】する → て",
+      "expected": "して",
+      "accept": [
+        "して"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：する → して。→ して。",
+      "explain_en": "Group 3: する → して."
+    },
+    {
+      "id": "tb-kuru-masu",
+      "prompt_ruby": "【グループ3】来[く]る → ます",
+      "expected": "きます",
+      "accept": [
+        "きます",
+        "来ます"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：する → します、来[く]る → 来[き]ます。→ 来[き]ます。",
+      "explain_en": "Group 3 ます-form."
+    },
+    {
+      "id": "tb-kuru-nai",
+      "prompt_ruby": "【グループ3】来[く]る → ない",
+      "expected": "こない",
+      "accept": [
+        "こない",
+        "来ない"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：する → しない、来[く]る → 来[こ]ない。→ 来[こ]ない。",
+      "explain_en": "Group 3 ない-form."
+    },
+    {
+      "id": "tb-kuru-ta",
+      "prompt_ruby": "【グループ3】来[く]る → た",
+      "expected": "きた",
+      "accept": [
+        "きた",
+        "来た"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "た形[けい]は て形[けい]と おなじ おと：て → た。→ 来[き]た。",
+      "explain_en": "The た-form follows the て-form sound change: て → た, で → だ."
+    },
+    {
+      "id": "tb-kuru-nakatta",
+      "prompt_ruby": "【グループ3】来[く]る → なかった",
+      "expected": "こなかった",
+      "accept": [
+        "こなかった",
+        "来なかった"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：来[く]る → 来[こ]ない（こ！）。来[こ]ない の い を とって かった → 来[こ]なかった。",
+      "explain_en": "Plain past negative: make the ない-form, then change ない to なかった."
+    },
+    {
+      "id": "tb-kuru-masen_deshita",
+      "prompt_ruby": "【グループ3】来[く]る → ませんでした",
+      "expected": "きませんでした",
+      "accept": [
+        "きませんでした",
+        "来ませんでした"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "ます形[けい]（来[き]ます）の ます を ませんでした に。→ 来[き]ませんでした。ます形[けい]が わかれば、どの グループも おなじ！",
+      "explain_en": "Polite past negative: take the ます-form and swap ます for ませんでした. Once you know the ます-form, every group works the same."
+    },
+    {
+      "id": "tb-kuru-te",
+      "prompt_ruby": "【グループ3】来[く]る → て",
+      "expected": "きて",
+      "accept": [
+        "きて",
+        "来て"
+      ],
+      "kind": "fill_blank",
+      "explain_ruby": "グループ3：来[く]る → 来[き]て。",
+      "explain_en": "Group 3: くる → きて."
+    }
+  ]
+}
