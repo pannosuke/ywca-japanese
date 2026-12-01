@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "id": "verb-groups-masu",
+  "lesson_id": "2026-11-13",
+  "title_ruby": "ます形[けい]から グループを えらぶ",
+  "items": [
+    {
+      "id": "g1",
+      "kind": "choose_form",
+      "prompt_ruby": "来[き]ます（じしょけい：来[く]る）→ なんグループ？",
+      "answer": "グループ3",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "来[く]る は グループ3（ふきそく）。ます形[けい]は 来[き]ます、ない形[けい]は 来[こ]ない。",
+      "explain_en": "くる is group 3 (irregular): きます, こない."
+    },
+    {
+      "id": "g2",
+      "kind": "choose_form",
+      "prompt_ruby": "入[はい]ります（じしょけい：入[はい]る）→ なんグループ？",
+      "answer": "グループ1",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "い・え ＋ る だけど れいがい！ グループ1。ます形[けい]は 入[はい]ります（り が のこる）。（入[い]れる＝put in は グループ2。）",
+      "explain_en": "Looks like i/e + る but it is an exception: group 1. The ます-form keeps り."
+    },
+    {
+      "id": "g3",
+      "kind": "choose_form",
+      "prompt_ruby": "電話[でんわ]します（じしょけい：電話[でんわ]する）→ なんグループ？",
+      "answer": "グループ3",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "「〜する」（電話[でんわ]する）は ぜんぶ グループ3。電話[でんわ]します。",
+      "explain_en": "Every noun + する verb is group 3."
+    },
+    {
+      "id": "g4",
+      "kind": "choose_form",
+      "prompt_ruby": "降[お]ります（じしょけい：降[お]りる）→ なんグループ？",
+      "answer": "グループ2",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "る の まえが「り」（い・え の おと）→ たいてい グループ2。る を とって ます：降[お]ります。（乗[の]る は グループ1。）",
+      "explain_en": "The sound before る is り (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "g5",
+      "kind": "choose_form",
+      "prompt_ruby": "見[み]ます（じしょけい：見[み]る）→ なんグループ？",
+      "answer": "グループ2",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "る の まえが「み」（い・え の おと）→ たいてい グループ2。る を とって ます：見[み]ます。",
+      "explain_en": "The sound before る is み (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "g6",
+      "kind": "choose_form",
+      "prompt_ruby": "出[で]ます（じしょけい：出[で]る）→ なんグループ？",
+      "answer": "グループ2",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "る の まえが「で」（い・え の おと）→ たいてい グループ2。る を とって ます：出[で]ます。（出[だ]す は グループ1。）",
+      "explain_en": "The sound before る is で (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "g7",
+      "kind": "choose_form",
+      "prompt_ruby": "乗[の]ります（じしょけい：乗[の]る）→ なんグループ？",
+      "answer": "グループ1",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "る の まえが「の」（あ・う・お の おと）→ グループ1。乗[の]ります（り が のこる）。",
+      "explain_en": "The sound before る is の (an a/u/o sound), so group 1. ます-form keeps り."
+    },
+    {
+      "id": "g8",
+      "kind": "choose_form",
+      "prompt_ruby": "切[き]ります（じしょけい：切[き]る）→ なんグループ？",
+      "answer": "グループ1",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "い・え ＋ る だけど れいがい！ グループ1。ます形[けい]は 切[き]ります（り が のこる）。（着[き]る＝wear は グループ2。おなじ おと でも ちがう どうし！）",
+      "explain_en": "Looks like i/e + る but it is an exception: group 1. The ます-form keeps り."
+    },
+    {
+      "id": "g9",
+      "kind": "choose_form",
+      "prompt_ruby": "入[い]れます（じしょけい：入[い]れる）→ なんグループ？",
+      "answer": "グループ2",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "る の まえが「れ」（い・え の おと）→ たいてい グループ2。る を とって ます：入[い]れます。（入[はい]る は グループ1。）",
+      "explain_en": "The sound before る is れ (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "g10",
+      "kind": "choose_form",
+      "prompt_ruby": "座[すわ]ります（じしょけい：座[すわ]る）→ なんグループ？",
+      "answer": "グループ1",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "る の まえが「わ」（あ・う・お の おと）→ グループ1。座[すわ]ります（り が のこる）。",
+      "explain_en": "The sound before る is わ (an a/u/o sound), so group 1. ます-form keeps り."
+    },
+    {
+      "id": "g11",
+      "kind": "choose_form",
+      "prompt_ruby": "帰[かえ]ります（じしょけい：帰[かえ]る）→ なんグループ？",
+      "answer": "グループ1",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "い・え ＋ る だけど れいがい！ グループ1。ます形[けい]は 帰[かえ]ります（り が のこる）。",
+      "explain_en": "Looks like i/e + る but it is an exception: group 1. The ます-form keeps り."
+    },
+    {
+      "id": "g12",
+      "kind": "choose_form",
+      "prompt_ruby": "起[お]きます（じしょけい：起[お]きる）→ なんグループ？",
+      "answer": "グループ2",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "る の まえが「き」（い・え の おと）→ たいてい グループ2。る を とって ます：起[お]きます。",
+      "explain_en": "The sound before る is き (an i/e sound), so usually group 2. Drop る and add ます."
+    },
+    {
+      "id": "g13",
+      "kind": "choose_form",
+      "prompt_ruby": "持[も]って来[き]ます（じしょけい：持[も]って来[く]る）→ なんグループ？",
+      "answer": "グループ3",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "持[も]って来[く]る の さいごは 来[く]る。だから グループ3。持[も]って来[き]ます。",
+      "explain_en": "The last verb is くる, so it is group 3."
+    },
+    {
+      "id": "g14",
+      "kind": "choose_form",
+      "prompt_ruby": "出[だ]します（じしょけい：出[だ]す）→ なんグループ？",
+      "answer": "グループ1",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "る で おわらない（〜す）→ いつも グループ1。出[だ]します。",
+      "explain_en": "Does not end in る (ends in す), so always group 1."
+    },
+    {
+      "id": "g15",
+      "kind": "choose_form",
+      "prompt_ruby": "借[か]ります（じしょけい：借[か]りる）→ なんグループ？",
+      "answer": "グループ2",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ],
+      "explain_ruby": "る の まえが「り」（い・え の おと）→ たいてい グループ2。る を とって ます：借[か]ります。",
+      "explain_en": "The sound before る is り (an i/e sound), so usually group 2. Drop る and add ます."
+    }
+  ]
+}

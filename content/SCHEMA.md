@@ -46,7 +46,7 @@ An enabled form is drilled. Ids the app can grade: `masu`, `dict`, `masen`, `mas
 
 ## worksheets/*.json
 
-A sheet Eric can grade in the app. `id`, `date`, `teacher_id`, `title_ruby`, `lesson_id`, `items[]` with `id`, `prompt_ruby`, `expected`, `accept`, `verb_id`, `kind`.
+A sheet Eric can grade in the app. `id`, `date`, `teacher_id`, `title_ruby`, `lesson_id`, `items[]` with `id`, `prompt_ruby`, `expected`, `accept`, `verb_id`, `kind`. Set `verb_id` only on a て-form item: the check compares `expected` with that verb's て-form. An item may also carry `explain_ruby` and `explain_en`, the rule behind the answer. The installed app does not show them yet.
 
 ## homework/*.json
 
@@ -54,7 +54,7 @@ A graded result. `id`, `worksheet_id`, `date`, `teacher_id`, `title_ruby`, `note
 
 ## quizzes/*.json
 
-A class quiz used as a question source. `id`, `lesson_id`, `title_ruby`, `items[]` with `id`, `kind` (`choose_form`, `fill_blank`, `meaning_to_word`, `word_to_meaning`, `fill_particle`), `prompt_ruby`, `answer`, `choices`. Optional `correct` and `total` record a score already given. Omit them when the file is only the questions.
+A class quiz used as a question source. `id`, `lesson_id`, `title_ruby`, `items[]` with `id`, `kind` (`choose_form`, `fill_blank`, `meaning_to_word`, `word_to_meaning`, `fill_particle`), `prompt_ruby`, `answer`, `choices`. Optional `correct` and `total` record a score already given. Omit them when the file is only the questions. An item may carry `explain_ruby` and `explain_en`, as on a worksheet.
 
 ## readers/*.json
 
