@@ -84,6 +84,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     private var drillVerdict by mutableStateOf<Boolean?>(null)
     private var drillAsked by mutableIntStateOf(0)
     private var drillCorrect by mutableIntStateOf(0)
+    private var drillFocus by mutableStateOf("all")
 
     private var readerId by mutableStateOf<String?>(null)
     private var picks by mutableStateOf<List<Int>>(emptyList())
@@ -299,6 +300,8 @@ class AppModel(app: Application) : AndroidViewModel(app) {
             summary = if (live == null) "" else "${live.correct} of ${live.answered.size}",
             misses = misses,
             empty = quizEmpty,
+            explain = question?.explainRuby.orEmpty(),
+            explainEn = question?.explainEn.orEmpty(),
         )
     }
 
@@ -329,6 +332,12 @@ class AppModel(app: Application) : AndroidViewModel(app) {
 
     fun nextDrill() = roll(System.nanoTime())
 
+    fun focusDrill(id: String) {
+        if (id == drillFocus) return
+        drillFocus = id
+        roll(System.nanoTime())
+    }
+
     fun drillUi(): DrillUi {
         val prompt = drill
         return DrillUi(
@@ -343,6 +352,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
             expected = prompt?.answerRuby.orEmpty(),
             rule = prompt?.ruleRuby.orEmpty(),
             ruleEn = prompt?.ruleEn.orEmpty(),
+            focus = drillFocus,
         )
     }
 
@@ -483,6 +493,8 @@ class AppModel(app: Application) : AndroidViewModel(app) {
                 typed = mark?.given ?: sheetAnswers.getOrElse(index) { "" },
                 expected = item.expected,
                 correct = mark?.correct,
+                explain = mark?.explainRuby.orEmpty(),
+                explainEn = mark?.explainEn.orEmpty(),
             )
         }
         val summary = graded?.let { marks ->
@@ -518,7 +530,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     }
 
     private fun roll(seed: Long) {
-        val prompt = study().nextDrill(seed) ?: return
+        val prompt = study().nextDrill(seed, drillFocus) ?: return
         drill = prompt
         drillTyped = ""
         bank = tiles(prompt.answer, seed)
@@ -564,6 +576,7 @@ fun StudyRoot(model: AppModel) {
         )
         Place.DRILL -> DrillScreen(
             model.drillUi(), known, model::close, model::typeDrill, model::tapTile, model::toggleTiles, model::checkDrill, model::nextDrill,
+            model::focusDrill,
         )
         Place.READ -> ReadListScreen(model.stories(), known, model::close, model::openReader)
         Place.READER -> ReadScreen(model.readUi(), known, model::closeReader, model::pickReader, model::checkReader)

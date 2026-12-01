@@ -101,7 +101,7 @@ class StudyTest {
     @Test
     fun everyVerbMatchesTheReference() {
         val forms = listOf(
-            "dict", "masu", "masen", "mashita", "masen_deshita", "te", "ta", "nai", "te_kudasai",
+            "dict", "masu", "masen", "mashita", "masen_deshita", "te", "ta", "nai", "nakatta", "te_kudasai",
         )
         content.verbs.forEach { verb ->
             val group = Conjugator.groupOf(verb.group)
@@ -184,6 +184,18 @@ class StudyTest {
         assertEquals("かえって", Conjugator.te("かえる", VerbGroup.GODAN))
         assertEquals("きって", Conjugator.te("きる", VerbGroup.GODAN))
         assertEquals("かわない", Conjugator.answer("かう", VerbGroup.GODAN, "nai"))
+        assertEquals("かわなかった", Conjugator.answer("かう", VerbGroup.GODAN, "nakatta"))
+        assertEquals("こなかった", Conjugator.answer("くる", VerbGroup.IRREGULAR, "nakatta"))
+        assertEquals("しなかった", Conjugator.answer("する", VerbGroup.IRREGULAR, "nakatta"))
+        assertEquals("いかなかった", Conjugator.answer("いく", VerbGroup.GODAN, "nakatta"))
+        assertEquals("でんわしなかった", Conjugator.answer("でんわする", VerbGroup.IRREGULAR, "nakatta"))
+        assertEquals("ない", Conjugator.answer("ある", VerbGroup.GODAN, "nai"))
+        assertEquals("なかった", Conjugator.answer("ある", VerbGroup.GODAN, "nakatta"))
+        assertTrue(Conjugator.rule("ある", VerbGroup.GODAN, "nai").first.contains("るどうし では ありません"))
+        assertTrue(Conjugator.matches("買わなかった", Conjugator.accepts("かう", VerbGroup.GODAN, "nakatta", "買[か]う")))
+        assertTrue(Conjugator.matches("来なかった", Conjugator.accepts("くる", VerbGroup.IRREGULAR, "nakatta", "来[く]る")))
+        assertTrue(Conjugator.matches("行かなかった", Conjugator.accepts("いく", VerbGroup.GODAN, "nakatta", "行[い]く")))
+        assertTrue(Conjugator.matches("電話しなかった", Conjugator.accepts("でんわする", VerbGroup.IRREGULAR, "nakatta", "電話[でんわ]する")))
         assertEquals("りょこうします", Conjugator.answer("りょこうする", VerbGroup.IRREGULAR, "masu"))
         assertEquals("りょこうして", Conjugator.te("りょこうする", VerbGroup.IRREGULAR))
         assertEquals("高くない", Conjugator.spell("高[たか]い", "たかい", "たかくない"))
@@ -229,6 +241,11 @@ class StudyTest {
                 assertFalse(ruby, ruby.contains("て形"))
             }
             "nai" -> {
+                assertTrue(ruby, ruby.contains("ない"))
+                assertFalse(ruby, ruby.contains("ます"))
+            }
+            "nakatta" -> {
+                assertTrue(ruby, ruby.contains("なかった"))
                 assertTrue(ruby, ruby.contains("ない"))
                 assertFalse(ruby, ruby.contains("ます"))
             }
@@ -359,6 +376,55 @@ class StudyTest {
         val hostile = CardNotes.parse("メモ <script>alert(1)</script><!--hide-->&amp; ok")
         assertEquals("メモ & ok", hostile.prose)
         assertFalse("<" in hostile.prose)
+    }
+
+    @Test
+    fun explanationShowsAfterAQuizSubmit() {
+        val method = Study::class.java.getDeclaredMethod("classQuestions")
+        method.isAccessible = true
+        @Suppress("UNCHECKED_CAST")
+        val questions = method.invoke(Study(content, ProgressFile())) as List<Question>
+        val question = questions.first { it.id == "class:verb-groups-masu:g1" }
+        assertTrue(question.explainRuby.startsWith("来[く]る は グループ3"))
+        assertEquals("くる is group 3 (irregular): きます, こない.", question.explainEn)
+        val session = QuizSession(listOf(question))
+        assertTrue(session.submit(question.answer))
+        val (kept, ok) = session.answered.single()
+        assertTrue(ok)
+        assertEquals(question.explainRuby, kept.explainRuby)
+        assertEquals(question.explainEn, kept.explainEn)
+    }
+
+    @Test
+    fun worksheetGradingReturnsTheExplanation() {
+        val sheet = content.worksheets.first { it.items.any { item -> item.id == "tb-kaku-masu" } }
+        val lines = Study(content, ProgressFile()).gradeWorksheet(sheet, mapOf("tb-kaku-masu" to "かきます"), 0L)
+        val line = lines.first { it.id == "tb-kaku-masu" }
+        assertTrue(line.correct)
+        assertEquals("グループ1：う の だん → い の だん ＋ ます。→ 書[か]きます。", line.explainRuby)
+        assertEquals("Group 1 ます-form.", line.explainEn)
+    }
+
+    @Test
+    fun bareKanjiInExplainRubyFailsTheCheck() {
+        val dir = File("build/explain-scan")
+        dir.deleteRecursively()
+        dir.mkdirs()
+        File(dir, "manifest.json").writeText("""{"schema":1,"version":1,"files":["quiz.json"]}""")
+        File(dir, "quiz.json").writeText("""{"items":[{"explain_ruby":"漢字の まま"}]}""")
+        val hits = ContentChecks.displayViolations(dir, emptySet())
+        assertTrue(hits.toString(), hits.any { "explain_ruby" in it && "漢字" in it })
+        File(dir, "quiz.json").writeText("""{"items":[{"explain_ruby":"漢[かん]字[じ]"}]}""")
+        assertTrue(ContentChecks.displayViolations(dir, emptySet()).isEmpty())
+    }
+
+    @Test
+    fun drillFocusLimitsTheForm() {
+        val study = Study(content, ProgressFile())
+        val past = (0 until 80).map { study.nextDrill(it.toLong(), "past_negative")!!.formId }.toSet()
+        assertEquals(setOf("masen_deshita", "nakatta"), past)
+        val te = (0 until 80).map { study.nextDrill(it.toLong(), "te")!!.formId }.toSet()
+        assertEquals(setOf("te", "te_kudasai"), te)
     }
 
     private fun dev.ericallerton.yoruben.core.DeckCard.toPublic() =
