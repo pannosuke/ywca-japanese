@@ -216,13 +216,20 @@ fun ReviewScreen(
             AnimatedVisibility(ui.revealed, enter = fadeIn(tween(180))) {
                 Column {
                     Spacer(Modifier.height(28.dp))
+                    val exampleRule = ui.sentence.isNotBlank() &&
+                        (ui.meaning.isNotBlank() || ui.definition.isNotBlank())
                     if (ui.meaning.isNotBlank()) {
                         Text(ui.meaning, style = MaterialTheme.typography.titleLarge)
                         Spacer(Modifier.height(16.dp))
                     }
                     if (ui.definition.isNotBlank()) {
                         MaybeRuby(ui.definition, MaterialTheme.typography.bodyLarge, known)
-                        Spacer(Modifier.height(16.dp))
+                        if (!exampleRule) Spacer(Modifier.height(16.dp))
+                    }
+                    if (exampleRule) {
+                        Spacer(Modifier.height(12.dp))
+                        SectionRule("例文[れいぶん]", known)
+                        Spacer(Modifier.height(12.dp))
                     }
                     if (ui.sentence.isNotBlank()) {
                         MaybeRuby(ui.sentence, MaterialTheme.typography.bodyLarge, known)
@@ -230,17 +237,18 @@ fun ReviewScreen(
                     }
                     if (ui.sentenceEn.isNotBlank()) Quiet(ui.sentenceEn)
                     if (ui.cardNote.isNotBlank()) {
-                        Spacer(Modifier.height(16.dp))
+                        Spacer(Modifier.height(12.dp))
+                        SectionRule("メモ", known)
+                        Spacer(Modifier.height(12.dp))
                         ui.cardNote.lineSequence().map { it.trim() }.filter { it.isNotEmpty() }.forEach { line ->
                             NoteLine(line, MaterialTheme.typography.bodyLarge, known)
                             Spacer(Modifier.height(8.dp))
                         }
                     }
                     if (ui.kanjiIntro.isNotBlank() || ui.kanji.isNotEmpty()) {
-                        Spacer(Modifier.height(20.dp))
-                        Hairline()
-                        Spacer(Modifier.height(20.dp))
-                        Quiet("Kanji")
+                        Spacer(Modifier.height(12.dp))
+                        SectionRule("かんじ", known)
+                        Spacer(Modifier.height(12.dp))
                         if (ui.kanjiIntro.isNotBlank()) {
                             Spacer(Modifier.height(8.dp))
                             NoteLine(ui.kanjiIntro, MaterialTheme.typography.bodyMedium, known)
@@ -810,6 +818,23 @@ private fun ReadChoice(
 @Composable
 private fun Hairline() {
     HorizontalDivider(color = MaterialTheme.colorScheme.outline, thickness = 1.dp)
+}
+
+@Composable
+private fun SectionRule(label: String, known: Set<Char>) {
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        HorizontalDivider(Modifier.weight(1f), 1.dp, MaterialTheme.colorScheme.outline)
+        MaybeRuby(
+            label,
+            MaterialTheme.typography.labelMedium.copy(
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                letterSpacing = 1.5.sp,
+            ),
+            known,
+            Modifier.padding(horizontal = 12.dp),
+        )
+        HorizontalDivider(Modifier.weight(1f), 1.dp, MaterialTheme.colorScheme.outline)
+    }
 }
 
 @Composable
