@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.3
+
+Not tagged in this pull request. `versionCode` is 9, so Obtainium can replace 0.5.2 in place. Package name stays `dev.ericallerton.yoruben`. The release is signed with the same keystore as 0.5.2.
+
+- After Check, a quiz shows the item's explanation, whether the answer was right or wrong. A graded worksheet line shows it under the answer. The Japanese line has furigana. The English line is smaller underneath.
+- Plain past negative is graded as `nakatta`: the ない-form with the final い replaced by かった. ある becomes ない, then なかった. The conjugation drill can focus on All, Past negative, or Te-form. `forms.json` does not list `nakatta` yet.
+- A newline in a story starts a new paragraph.
+
 ## 0.5.2
 
 Not tagged in this pull request. `versionCode` is 8, so Obtainium can replace 0.5.1 in place. Package name stays `dev.ericallerton.yoruben`. The release is signed with the same keystore as 0.5.1.

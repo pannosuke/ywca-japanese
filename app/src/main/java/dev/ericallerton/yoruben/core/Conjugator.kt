@@ -30,7 +30,7 @@ object Conjugator {
     }
 
     fun supports(form: String): Boolean = form in setOf(
-        "dict", "masu", "masen", "mashita", "masen_deshita", "te", "ta", "nai", "te_kudasai",
+        "dict", "masu", "masen", "mashita", "masen_deshita", "te", "ta", "nai", "nakatta", "te_kudasai",
         "i_negative", "i_past", "i_past_negative", "na_negative", "na_past", "na_past_negative",
     )
 
@@ -43,6 +43,7 @@ object Conjugator {
         "te" -> te(kana, group)
         "ta" -> ta(kana, group)
         "nai" -> nai(kana, group)
+        "nakatta" -> nakatta(kana, group)
         "te_kudasai" -> te(kana, group) + "ください"
         else -> adjective(kana, form)
     }
@@ -160,6 +161,7 @@ object Conjugator {
     }
 
     private fun nai(kana: String, group: VerbGroup): String {
+        if (kana == "ある") return "ない"
         suruStem(kana, group)?.let { return "${it}しない" }
         if (kana == "くる") return "こない"
         if (group == VerbGroup.ICHIDAN) return kana.dropLast(1) + "ない"
@@ -169,6 +171,9 @@ object Conjugator {
         val row = rows.firstOrNull { last in it } ?: return stem + "ない"
         return stem + row[0] + "ない"
     }
+
+    private fun nakatta(kana: String, group: VerbGroup): String =
+        nai(kana, group).removeSuffix("い") + "かった"
 
     private fun adjective(kana: String, form: String): String {
         val stem = kana.removeSuffix("い")
@@ -193,6 +198,7 @@ object Conjugator {
             "te" -> teOrTa(kana, group, ta = false)
             "ta" -> teOrTa(kana, group, ta = true)
             "nai" -> naiRule(kana, group)
+            "nakatta" -> nakattaRule(kana, group)
             else -> teOrTa(kana, group, ta = false)
         }
         if (form != "te_kudasai") return pair
@@ -291,6 +297,10 @@ object Conjugator {
     }
 
     private fun naiRule(kana: String, group: VerbGroup): Pair<String, String> {
+        if (kana == "ある") {
+            return "「ある」は「ない」です。 あ の だん には しません。 る で おわっても、 るどうし では ありません。" to
+                "aru becomes nai, not aranai. It ends in ru, but it is an u-verb."
+        }
         val stem = suruStem(kana, group)
         return when {
             stem != null -> {
@@ -304,6 +314,28 @@ object Conjugator {
                     "u-verb. It ends in ru, so the negative is ranai, not nai."
             kana.endsWith("う") -> "うどうしです。 「う」は「わない」です。" to "u-verb. A verb ending in u takes wanai."
             else -> "うどうしです。 うだん を あだん に して「ない」。" to "u-verb. Change the last kana to the a-row, then add nai."
+        }
+    }
+
+    private fun nakattaRule(kana: String, group: VerbGroup): Pair<String, String> {
+        val stem = suruStem(kana, group)
+        return when {
+            kana == "ある" ->
+                "「ある」は「ない」、それから「なかった」。 る で おわっても、 るどうし では ありません。" to
+                    "aru becomes nai, then nakatta. It ends in ru, but it is an u-verb."
+            stem != null -> {
+                val word = if (stem.isEmpty()) "する" else "${stem}する"
+                "「$word」は「${stem}しない」、それから「${stem}しなかった」。" to "suru becomes shinai, then shinakatta."
+            }
+            kana == "くる" -> "「来[く]る」は「来[こ]ない」、それから「来[こ]なかった」。" to "kuru becomes konai, then konakatta."
+            group == VerbGroup.ICHIDAN ->
+                "るどうしです。 じしょけい → ない → なかった。" to "ru-verb. Dictionary form, then nai, then nakatta."
+            group == VerbGroup.GODAN && kana.endsWith("る") ->
+                "うどうしです。 じしょけい → ない → なかった。 る で おわっても、 るどうし では ありません。" to
+                    "u-verb. Dictionary form, then nai, then nakatta. It ends in ru, but it is an u-verb."
+            kana.endsWith("う") ->
+                "うどうしです。 「う」は「わない」、それから「わなかった」。" to "u-verb. A verb ending in u takes wanai, then wanakatta."
+            else -> "うどうしです。 じしょけい → ない → なかった。" to "u-verb. Dictionary form, then nai, then nakatta."
         }
     }
 

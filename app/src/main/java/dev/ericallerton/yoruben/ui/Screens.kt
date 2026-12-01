@@ -87,6 +87,8 @@ data class QuizUi(
     val summary: String,
     val misses: List<String>,
     val empty: Boolean,
+    val explain: String = "",
+    val explainEn: String = "",
 )
 
 data class DrillUi(
@@ -101,6 +103,7 @@ data class DrillUi(
     val expected: String,
     val rule: String,
     val ruleEn: String,
+    val focus: String = "all",
 )
 
 data class StoryItem(val id: String, val title: String, val detail: String)
@@ -113,7 +116,14 @@ data class StatBlock(val title: String, val lines: List<Pair<String, String>>)
 
 data class StatsUi(val blocks: List<StatBlock>)
 
-data class SheetLine(val prompt: String, val typed: String, val expected: String, val correct: Boolean?)
+data class SheetLine(
+    val prompt: String,
+    val typed: String,
+    val expected: String,
+    val correct: Boolean?,
+    val explain: String = "",
+    val explainEn: String = "",
+)
 
 data class SheetUi(val title: String, val lines: List<SheetLine>, val summary: String, val listing: List<Pair<String, String>>?)
 
@@ -395,6 +405,10 @@ fun QuizScreen(
                     Spacer(Modifier.height(8.dp))
                     MaybeRuby(ui.expected, MaterialTheme.typography.titleLarge, known)
                 }
+                if (ui.explain.isNotBlank() || ui.explainEn.isNotBlank()) {
+                    Spacer(Modifier.height(16.dp))
+                    Explain(ui.explain, ui.explainEn, known)
+                }
             }
         }
     }
@@ -410,11 +424,18 @@ fun DrillScreen(
     onToggleTiles: () -> Unit,
     onCheck: () -> Unit,
     onNext: () -> Unit,
+    onFocus: (String) -> Unit = {},
 ) {
     val waiting = ui.verdict == null
     Frame(bottom = { Thumb(if (waiting) "Check" else "Next", if (waiting) onCheck else onNext, enabled = !waiting || ui.typed.isNotBlank()) }) {
         Close(onClose)
         Text("Conjugation", style = MaterialTheme.typography.headlineMedium)
+        Spacer(Modifier.height(8.dp))
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+            listOf("all" to "All", "past_negative" to "Past negative", "te" to "Te-form").forEach { (id, label) ->
+                Selectable(label, ui.focus == id) { onFocus(id) }
+            }
+        }
         Spacer(Modifier.height(8.dp))
         Quiet(ui.counter)
         Spacer(Modifier.height(36.dp))
@@ -500,7 +521,10 @@ fun ReadScreen(ui: ReadUi, known: Set<Char>, onClose: () -> Unit, onPick: (Int, 
         Spacer(Modifier.height(8.dp))
         Quiet(ui.level)
         Spacer(Modifier.height(28.dp))
-        MaybeRuby(ui.body, MaterialTheme.typography.bodyLarge.copy(lineHeight = 32.sp), known)
+        ui.body.split('\n').map { it.trim() }.filter { it.isNotEmpty() }.forEachIndexed { index, paragraph ->
+            if (index > 0) Spacer(Modifier.height(16.dp))
+            MaybeRuby(paragraph, MaterialTheme.typography.bodyLarge.copy(lineHeight = 32.sp), known)
+        }
         Spacer(Modifier.height(36.dp))
         Quiet("Questions")
         ui.questions.forEachIndexed { qIndex, question ->
@@ -603,6 +627,10 @@ fun SheetScreen(
                     Spacer(Modifier.height(4.dp))
                     Quiet(line.expected)
                 }
+                if (line.explain.isNotBlank() || line.explainEn.isNotBlank()) {
+                    Spacer(Modifier.height(8.dp))
+                    Explain(line.explain, line.explainEn, known)
+                }
             }
         }
     }
@@ -701,6 +729,15 @@ private fun Close(onClose: () -> Unit) {
 @Composable
 private fun NoteLine(text: String, style: TextStyle, known: Set<Char>) {
     if ('[' in text) MaybeRuby(text, style, known) else Text(text, style = style)
+}
+
+@Composable
+private fun Explain(ruby: String, en: String, known: Set<Char>) {
+    if (ruby.isNotBlank()) MaybeRuby(ruby, MaterialTheme.typography.bodyLarge, known)
+    if (en.isNotBlank()) {
+        if (ruby.isNotBlank()) Spacer(Modifier.height(8.dp))
+        Quiet(en)
+    }
 }
 
 @Composable

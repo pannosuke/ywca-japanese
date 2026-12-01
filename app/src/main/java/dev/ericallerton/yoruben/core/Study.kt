@@ -102,6 +102,8 @@ data class Question(
     val source: String,
     val lessonId: String = "",
     val reask: Boolean = false,
+    val explainRuby: String = "",
+    val explainEn: String = "",
 )
 
 data class QuizRequest(
@@ -158,7 +160,14 @@ data class DrillPrompt(
     val lessonId: String,
 )
 
-data class GradedLine(val id: String, val expected: String, val given: String, val correct: Boolean)
+data class GradedLine(
+    val id: String,
+    val expected: String,
+    val given: String,
+    val correct: Boolean,
+    val explainRuby: String = "",
+    val explainEn: String = "",
+)
 
 data class Accuracy(val label: String, val correct: Int, val total: Int) {
     val rate: Double get() = if (total == 0) 0.0 else correct.toDouble() / total
@@ -240,11 +249,15 @@ class Study(val content: StudyContent, progress: ProgressFile) {
         )
     }
 
-    fun nextDrill(seed: Long): DrillPrompt? {
+    fun nextDrill(seed: Long, focus: String = "all"): DrillPrompt? {
         val forms = content.forms.filter { it.enabled && Conjugator.supports(it.id) }
-        val verbForms = forms.filter { it.appliesTo == "verb" }
-        val iForms = forms.filter { it.appliesTo == "i-adjective" }
-        val naForms = forms.filter { it.appliesTo == "na-adjective" }
+        val verbForms = when (focus) {
+            "past_negative" -> forms.filter { it.id == "masen_deshita" } + nakattaForm
+            "te" -> forms.filter { it.appliesTo == "verb" && (it.id == "te" || it.id == "te_kudasai") }
+            else -> forms.filter { it.appliesTo == "verb" }
+        }
+        val iForms = if (focus == "all") forms.filter { it.appliesTo == "i-adjective" } else emptyList()
+        val naForms = if (focus == "all") forms.filter { it.appliesTo == "na-adjective" } else emptyList()
         data class Slot(val weight: Int, val prompt: DrillPrompt)
         val slots = mutableListOf<Slot>()
         content.verbs.forEach { verb ->
@@ -289,7 +302,7 @@ class Study(val content: StudyContent, progress: ProgressFile) {
         val lines = sheet.items.map { item ->
             val given = answers[item.id].orEmpty()
             val ok = Conjugator.matches(given, listOf(item.expected) + item.accept)
-            GradedLine(item.id, item.expected, given, ok)
+            GradedLine(item.id, item.expected, given, ok, item.explainRuby, item.explainEn)
         }
         val misses = lines.filter { !it.correct }.map { it.id }
         var weights = progress.weights
@@ -410,6 +423,8 @@ class Study(val content: StudyContent, progress: ProgressFile) {
                 accept = item.accept,
                 source = "worksheet",
                 lessonId = sheet.lessonId,
+                explainRuby = item.explainRuby,
+                explainEn = item.explainEn,
             )
         }
     }
@@ -438,6 +453,8 @@ class Study(val content: StudyContent, progress: ProgressFile) {
                 choices = item.choices,
                 source = "class",
                 lessonId = quiz.lessonId,
+                explainRuby = item.explainRuby,
+                explainEn = item.explainEn,
             )
         }
     } + content.grammar.mapNotNull { point ->
@@ -669,5 +686,11 @@ class Study(val content: StudyContent, progress: ProgressFile) {
         }
     }
 }
+
+private val nakattaForm = ConjForm(
+    id = "nakatta",
+    labelRuby = "なかった",
+    promptRuby = "じしょけい を なかった に",
+)
 
 private fun DeckCard.toCard() = StudyCard(id, lessonId, word, definition, meaning, sentence, sentenceEn, note)

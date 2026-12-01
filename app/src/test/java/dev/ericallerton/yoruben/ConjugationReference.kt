@@ -23,6 +23,7 @@ object ConjugationReference {
         "te" -> te(kana, group)
         "ta" -> voiced(te(kana, group))
         "nai" -> nai(kana, group)
+        "nakatta" -> nai(kana, group).removeSuffix("い") + "かった"
         "te_kudasai" -> te(kana, group) + "ください"
         "i_negative" -> kana.removeSuffix("い") + "くない"
         "i_past" -> kana.removeSuffix("い") + "かった"
@@ -73,6 +74,7 @@ object ConjugationReference {
     }
 
     private fun nai(kana: String, group: String): String {
+        if (kana == "ある") return "ない"
         suruStem(kana, group)?.let { return "${it}しない" }
         if (kana == "くる") return "こない"
         if (group == "ichidan") return kana.dropLast(1) + "ない"

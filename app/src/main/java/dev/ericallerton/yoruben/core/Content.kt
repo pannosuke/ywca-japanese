@@ -116,6 +116,8 @@ data class WorksheetItem(
     val accept: List<String> = emptyList(),
     @SerialName("verb_id") val verbId: String = "",
     val kind: String = "fill_blank",
+    @SerialName("explain_ruby") val explainRuby: String = "",
+    @SerialName("explain_en") val explainEn: String = "",
 )
 
 @Serializable
@@ -161,6 +163,8 @@ data class QuizItem(
     @SerialName("prompt_ruby") val promptRuby: String = "",
     val answer: String = "",
     val choices: List<String> = emptyList(),
+    @SerialName("explain_ruby") val explainRuby: String = "",
+    @SerialName("explain_en") val explainEn: String = "",
 )
 
 @Serializable
@@ -283,7 +287,7 @@ data class StudyContent(
 object ContentChecks {
     val displayKeys = setOf(
         "ruby", "gloss_ja", "sentence", "sentence_ruby", "word", "definition",
-        "body_ruby", "pattern_ruby", "cloze_ruby", "label_ruby", "prompt_ruby",
+        "body_ruby", "pattern_ruby", "cloze_ruby", "label_ruby", "prompt_ruby", "explain_ruby",
         "title_ruby", "topic_ruby",
     )
 

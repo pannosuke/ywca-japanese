@@ -99,6 +99,46 @@ class Shots {
         )
     }
 
+    @Test fun quizExplained() = shot("quiz-explained") {
+        QuizScreen(
+            QuizUi(
+                setup = false,
+                lessons = emptyList(),
+                lessonId = null,
+                sources = emptySet(),
+                weakOnly = false,
+                count = 8,
+                counter = "1 of 8",
+                prompt = "来[き]ます（じしょけい：来[く]る）→ なんグループ？",
+                promptEn = "",
+                choices = listOf("グループ1", "グループ2", "グループ3"),
+                picked = "グループ3",
+                typed = "",
+                verdict = true,
+                expected = "グループ3",
+                reask = false,
+                done = false,
+                summary = "",
+                misses = emptyList(),
+                empty = false,
+                explain = "来[く]る は グループ3（ふきそく）。ます形[けい]は 来[き]ます、ない形[けい]は 来[こ]ない。",
+                explainEn = "くる is group 3 (irregular): きます, こない.",
+            ),
+            known = emptySet(),
+            onClose = {},
+            onLesson = {},
+            onSource = {},
+            onWeak = {},
+            onCount = {},
+            onStart = {},
+            onPick = {},
+            onType = {},
+            onCheck = {},
+            onNext = {},
+            onSheets = {},
+        )
+    }
+
     @Test fun quiz() = shot("quiz") {
         QuizScreen(
             QuizUi(
