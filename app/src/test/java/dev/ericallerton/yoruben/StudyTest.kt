@@ -363,9 +363,12 @@ class StudyTest {
         val parsed = CardNotes.parse(life.note)
         assertTrue(parsed.prose.contains("暮[く]らす"))
         assertEquals(listOf("生[せい]", "活[かつ]"), parsed.items.map { it.kanji })
-        assertEquals("a sprout tick on top of an earth-like base (土)", parsed.items[0].parts)
-        assertEquals("A sprout pushing up through the soil — life, raw, fresh. Spot it: 牛 has a wider horned top and no sprout tick; 生 has that extra angled stroke on top and a 土-like base. You’ll see 生ビール on an izakaya menu, and 生活 in daily words.", parsed.items[0].english)
-        assertEquals("土[つち]から 芽[め]が 出[で]る、いきている。", parsed.items[0].japanese)
+        assertEquals("丿 slide + 一 one + 土 dirt", parsed.items[0].parts)
+        assertEquals(
+            """A sprout's tip takes a slide (丿) over one (一) flat line and digs its roots into the dirt (土). It's alive! Hook: the bartender yells "NAMA!" (生ビール, fresh draft). Spot it: Three flat bars. 牛 (cow) has only two, and its pole pokes out the top. 星 (star) has 日 sitting on top. You'll see it: 生ビール on izakaya menus.""",
+            parsed.items[0].english,
+        )
+        assertEquals("土[つち]から めが 出[で]て、生[い]きて いる。", parsed.items[0].japanese)
         assertTrue(Ruby.bareKanji(parsed.items[0].japanese).isEmpty())
         val night = CardNotes.parse(content.deck.cards.first { it.word.startsWith("昨夜") }.note)
         assertTrue(night.intro.contains("ゆうべ"))
