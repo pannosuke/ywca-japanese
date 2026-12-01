@@ -688,6 +688,97 @@
         "と"
       ],
       "gloss_en": "Quote a name with と: ケンケンと よんで います (keep the い: よんで います)."
+    },
+    {
+      "id": "g-1124-01",
+      "lesson_id": "2026-11-24",
+      "pattern_ruby": "Vても いいですか",
+      "cloze_ruby": "すみません、ここに すわって__ いいですか。",
+      "answer": "も",
+      "accept": [
+        "も"
+      ],
+      "gloss_en": "Asking permission: て-form + も いいですか."
+    },
+    {
+      "id": "g-1124-02",
+      "lesson_id": "2026-11-24",
+      "pattern_ruby": "Nなんです",
+      "cloze_ruby": "すみません、今[いま]から しごと____。",
+      "answer": "なんです",
+      "accept": [
+        "なんです",
+        "なんですよ"
+      ],
+      "gloss_en": "Giving a reason softly: noun + なんです (しごとなんです)."
+    },
+    {
+      "id": "g-1124-03",
+      "lesson_id": "2026-11-24",
+      "pattern_ruby": "[time]ごろ",
+      "cloze_ruby": "9じ____ でんわして ください。",
+      "answer": "ごろ",
+      "accept": [
+        "ごろ",
+        "ぐらい"
+      ],
+      "gloss_en": "Around a time: 9じごろ."
+    },
+    {
+      "id": "g-1124-04",
+      "lesson_id": "2026-11-24",
+      "pattern_ruby": "じゃ、また 後[あと]で",
+      "cloze_ruby": "じゃ、____ あとで。",
+      "answer": "また",
+      "accept": [
+        "また"
+      ],
+      "gloss_en": "Closing a call: じゃ、また あとで (talk later)."
+    },
+    {
+      "id": "g-1127-01",
+      "lesson_id": "2026-11-27",
+      "pattern_ruby": "Vましょうか",
+      "cloze_ruby": "にもつを もち______。(offer)",
+      "answer": "ましょうか",
+      "accept": [
+        "ましょうか"
+      ],
+      "gloss_en": "Offering: ます-stem + ましょうか (もちましょうか)."
+    },
+    {
+      "id": "g-1127-02",
+      "lesson_id": "2026-11-27",
+      "pattern_ruby": "い-adj − い + そうです",
+      "cloze_ruby": "この かばんは おも____ですね。(looks heavy)",
+      "answer": "そう",
+      "accept": [
+        "そう"
+      ],
+      "gloss_en": "Looks ~: おもい → おもそう. Drop い, add そう."
+    },
+    {
+      "id": "g-1127-03",
+      "lesson_id": "2026-11-27",
+      "pattern_ruby": "いい → よさそう",
+      "cloze_ruby": "この カメラは よ______ですね。(looks good)",
+      "answer": "さそう",
+      "accept": [
+        "さそう"
+      ],
+      "gloss_en": "いい is irregular: よさそうです."
+    },
+    {
+      "id": "g-1127-04",
+      "lesson_id": "2026-11-27",
+      "pattern_ruby": "Accepting / declining an offer",
+      "cloze_ruby": "ありがとう ございます。でも、______です。(I'm fine)",
+      "answer": "だいじょうぶ",
+      "accept": [
+        "だいじょうぶ",
+        "大丈夫"
+      ],
+      "gloss_en": "Polite no: ありがとうございます。でも、だいじょうぶです。"
     }
   ]
 }

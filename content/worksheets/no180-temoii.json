@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "no180-temoii",
+  "date": "2026-12-01",
+  "teacher_id": "review",
+  "title_ruby": "Vても いいですか",
+  "lesson_id": "2026-11-24",
+  "items": [
+    {
+      "id": "tm-kariru",
+      "prompt_ruby": "かさを ____も いいですか。(かりる)",
+      "expected": "かりて",
+      "accept": [
+        "かりて",
+        "借りて"
+      ],
+      "verb_id": "kariru",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "tm-yobu",
+      "prompt_ruby": "タクシーを ____も いいですか。(よぶ)",
+      "expected": "よんで",
+      "accept": [
+        "よんで",
+        "呼んで"
+      ],
+      "verb_id": "yobu",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "tm-ireru",
+      "prompt_ruby": "かばんに ____も いいですか。(いれる)",
+      "expected": "いれて",
+      "accept": [
+        "いれて",
+        "入れて"
+      ],
+      "verb_id": "ireru",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "tm-denwa",
+      "prompt_ruby": "こんばん ____も いいですか。(でんわする)",
+      "expected": "でんわして",
+      "accept": [
+        "でんわして",
+        "電話して"
+      ],
+      "verb_id": "denwa",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "tm-tetsudau",
+      "prompt_ruby": "____も いいですか。(てつだう)",
+      "expected": "てつだって",
+      "accept": [
+        "てつだって",
+        "手伝って"
+      ],
+      "verb_id": "tetsudau",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "tm-iku",
+      "prompt_ruby": "トイレに ____も いいですか。(いく)",
+      "expected": "いって",
+      "accept": [
+        "いって",
+        "行って"
+      ],
+      "verb_id": "iku",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "tm-kiru",
+      "prompt_ruby": "ケーキを ____も いいですか。(きる)",
+      "expected": "きって",
+      "accept": [
+        "きって",
+        "切って"
+      ],
+      "verb_id": "kiru",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "tm-oyogu",
+      "prompt_ruby": "ここで ____も いいですか。(およぐ)",
+      "expected": "およいで",
+      "accept": [
+        "およいで",
+        "泳いで"
+      ],
+      "verb_id": "oyogu",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "tm-haku",
+      "prompt_ruby": "この くつを ____も いいですか。(はく)",
+      "expected": "はいて",
+      "accept": [
+        "はいて",
+        "履いて"
+      ],
+      "verb_id": "haku",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "tm-au",
+      "prompt_ruby": "あした ____も いいですか。(あう)",
+      "expected": "あって",
+      "accept": [
+        "あって",
+        "会って"
+      ],
+      "verb_id": "au",
+      "kind": "fill_blank"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "class-2026-11-27",
+  "lesson_id": "2026-11-27",
+  "title_ruby": "ましょうか・てもいいですか・そうです",
+  "items": [
+    {
+      "id": "q1",
+      "kind": "choose_form",
+      "prompt_ruby": "にもつが おもそうですね。にもつを ____。",
+      "answer": "もちましょうか",
+      "choices": [
+        "もちましょうか",
+        "もってもいいですか",
+        "もちませんか",
+        "もちたいです"
+      ]
+    },
+    {
+      "id": "q2",
+      "kind": "choose_form",
+      "prompt_ruby": "すみません、ここで しゃしんを ____。(ask permission)",
+      "answer": "とっても いいですか",
+      "choices": [
+        "とっても いいですか",
+        "とりましょうか",
+        "とって ください",
+        "とりたいです"
+      ]
+    },
+    {
+      "id": "q3",
+      "kind": "choose_form",
+      "prompt_ruby": "この ケーキは おいし____ですね。",
+      "answer": "そう",
+      "choices": [
+        "そう",
+        "いそう",
+        "くそう",
+        "さそう"
+      ]
+    },
+    {
+      "id": "q4",
+      "kind": "choose_form",
+      "prompt_ruby": "あつい → (looks hot)",
+      "answer": "あつそう",
+      "choices": [
+        "あつそう",
+        "あついそう",
+        "あつくそう",
+        "あつさそう"
+      ]
+    },
+    {
+      "id": "q5",
+      "kind": "choose_form",
+      "prompt_ruby": "いい → (looks good)",
+      "answer": "よさそう",
+      "choices": [
+        "よさそう",
+        "いいそう",
+        "いそう",
+        "よそう"
+      ]
+    },
+    {
+      "id": "q6",
+      "kind": "choose_form",
+      "prompt_ruby": "「いまから しごと____。」(giving a reason)",
+      "answer": "なんです",
+      "choices": [
+        "なんです",
+        "です",
+        "ますか",
+        "でした"
+      ]
+    },
+    {
+      "id": "q7",
+      "kind": "meaning_to_word",
+      "prompt_ruby": "borrow",
+      "answer": "かります",
+      "choices": [
+        "かります",
+        "かします",
+        "かえります",
+        "かいます"
+      ]
+    },
+    {
+      "id": "q8",
+      "kind": "meaning_to_word",
+      "prompt_ruby": "put (something) in",
+      "answer": "いれます",
+      "choices": [
+        "いれます",
+        "はいります",
+        "いきます",
+        "でます"
+      ]
+    },
+    {
+      "id": "q9",
+      "kind": "word_to_meaning",
+      "prompt_ruby": "こんばん",
+      "answer": "tonight",
+      "choices": [
+        "tonight",
+        "this morning",
+        "tomorrow",
+        "last night"
+      ]
+    },
+    {
+      "id": "q10",
+      "kind": "word_to_meaning",
+      "prompt_ruby": "てつだいます",
+      "answer": "help",
+      "choices": [
+        "help",
+        "bring",
+        "call",
+        "borrow"
+      ]
+    }
+  ]
+}
