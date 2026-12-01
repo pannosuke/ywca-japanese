@@ -67,7 +67,7 @@
     {
       "id": "q6",
       "kind": "choose_form",
-      "prompt_ruby": "「今から しごと____。」(giving a reason)",
+      "prompt_ruby": "「いまから しごと____。」(giving a reason)",
       "answer": "なんです",
       "choices": [
         "なんです",
