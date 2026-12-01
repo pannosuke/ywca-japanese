@@ -513,6 +513,15 @@
       "gloss_ja": "ふくを あらう",
       "gloss_en": "do laundry",
       "lesson_id": "2026-11-27"
+    },
+    {
+      "id": "aru",
+      "ruby": "ある",
+      "kana": "ある",
+      "group": "godan",
+      "gloss_ja": "ものが そこに ある こと。人[ひと]や どうぶつ には「いる」を つかう。",
+      "gloss_en": "be; there is (things, not people or animals)",
+      "lesson_id": "2026-10-27"
     }
   ]
 }
