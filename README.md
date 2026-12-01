@@ -2,7 +2,7 @@
 
 A study app for Eric Allerton's Japanese at Osaka YWCA, evening class 2. Tuesday is Tsuji-sensei. Friday is Ōuchi-sensei. Class is 19:00–20:30. He installs it himself with [Obtainium](https://github.com/ImranR98/Obtainium).
 
-Version 0.5.3 is a review, quiz, and drill app. The deckbuilder is archived under `archive/godot-game`. The 0.2 Kotlin prototype is under `archive/kotlin-app`.
+Version 0.5.4 is a review, quiz, and drill app. The deckbuilder is archived under `archive/godot-game`. The 0.2 Kotlin prototype is under `archive/kotlin-app`.
 
 It is built from class material only. Kanji study has not started. Japanese on screen has furigana unless the character is in `known_kanji`. That list is empty. An English mnemonic may name the character it is about.
 
@@ -10,7 +10,7 @@ It is built from class material only. Kanji study has not started. Japanese on s
 
 Home is five rows: Review, Quiz, Conjugation, Read, Stats. **Start review** is the button at the thumb.
 
-Review pulls due cards from the AnkiDroid deck `YWCA`, note type `YWCA Vocab`, and sends Again, Hard, Good, or Easy back, so AnkiWeb stays in step. If AnkiDroid is not installed or the permission is refused, the same cards come from `content/deck.json` and a local FSRS schedule.
+Review pulls due cards from the AnkiDroid deck `YWCA`, note type `YWCA Vocab`, and sends Again, Hard, Good, or Easy back, so AnkiWeb stays in step. If AnkiDroid is not installed or the permission is refused, the same cards come from `content/deck.json` and a local FSRS schedule. On the back, a thin rule labels the example, the note, and the kanji.
 
 Quiz is 5, 8, or 10 questions from the deck, a worksheet, graded homework, or a class quiz. A miss is asked once more at the end.
 
@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/pannosuke/ywca-japanese/main/content/manifest.
 
 ## Build
 
-Package `dev.ericallerton.yoruben`. `versionCode` 9, `versionName` 0.5.3. JDK 17, Android SDK 35.
+Package `dev.ericallerton.yoruben`. `versionCode` 10, `versionName` 0.5.4. JDK 17, Android SDK 35.
 
 ```bash
 ./gradlew testDebugUnitTest assembleDebug

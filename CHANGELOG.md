@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.4
+
+Not tagged in this pull request. `versionCode` is 10, so Obtainium can replace 0.5.3 in place. Package name stays `dev.ericallerton.yoruben`. The release is signed with the same keystore as 0.5.3.
+
+- The review back marks the example, the class note, and the kanji with a thin rule and a small centered label.
+
 ## 0.5.3
 
 Not tagged in this pull request. `versionCode` is 9, so Obtainium can replace 0.5.2 in place. Package name stays `dev.ericallerton.yoruben`. The release is signed with the same keystore as 0.5.2.
