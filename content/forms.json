@@ -65,6 +65,13 @@
       "enabled": true
     },
     {
+      "id": "nakatta",
+      "label_ruby": "なかった",
+      "prompt_ruby": "じしょけい を なかった に",
+      "applies_to": "verb",
+      "enabled": true
+    },
+    {
       "id": "i_negative",
       "label_ruby": "くない",
       "prompt_ruby": "いけいようし を くない に",

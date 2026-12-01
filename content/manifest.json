@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 10,
+  "version": 11,
   "files": [
     "profile.json",
     "lessons.json",
