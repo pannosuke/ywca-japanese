@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 7,
+  "version": 8,
   "files": [
     "profile.json",
     "lessons.json",
@@ -34,6 +34,9 @@
     "worksheets/hw49.json",
     "homework/hw49.json",
     "quizzes/class-2026-11-20.json",
-    "readers/tonari-kazoku.json"
+    "readers/tonari-kazoku.json",
+    "worksheets/no180-temoii.json",
+    "quizzes/class-2026-11-27.json",
+    "readers/tonari-tetsudai.json"
   ]
 }

@@ -450,6 +450,69 @@
       "gloss_ja": "人[ひと]に 人[ひと]や ものの ことを 話[はな]して 知[し]らせる",
       "gloss_en": "introduce",
       "lesson_id": "2026-11-20"
+    },
+    {
+      "id": "kariru",
+      "ruby": "借[か]りる",
+      "kana": "かりる",
+      "group": "ichidan",
+      "gloss_ja": "人[ひと]の ものを つかわせて もらう",
+      "gloss_en": "borrow (かりて)",
+      "lesson_id": "2026-11-24"
+    },
+    {
+      "id": "yobu",
+      "ruby": "呼[よ]ぶ",
+      "kana": "よぶ",
+      "group": "godan",
+      "gloss_ja": "名前[なまえ]を 言[い]って 来[こ]させる",
+      "gloss_en": "call (someone) (よんで)",
+      "lesson_id": "2026-11-24"
+    },
+    {
+      "id": "ireru",
+      "ruby": "入[い]れる",
+      "kana": "いれる",
+      "group": "ichidan",
+      "gloss_ja": "なかに はいるように する",
+      "gloss_en": "put in (いれて)",
+      "lesson_id": "2026-11-24"
+    },
+    {
+      "id": "tetsudau",
+      "ruby": "手伝[てつだ]う",
+      "kana": "てつだう",
+      "group": "godan",
+      "gloss_ja": "いっしょに して たすける",
+      "gloss_en": "help (てつだって)",
+      "lesson_id": "2026-11-27"
+    },
+    {
+      "id": "denwa",
+      "ruby": "電話[でんわ]する",
+      "kana": "でんわする",
+      "group": "irregular",
+      "gloss_ja": "でんわで 話[はな]す",
+      "gloss_en": "phone; call",
+      "lesson_id": "2026-11-24"
+    },
+    {
+      "id": "shitsumon",
+      "ruby": "質問[しつもん]する",
+      "kana": "しつもんする",
+      "group": "irregular",
+      "gloss_ja": "わからない ことを きく",
+      "gloss_en": "ask a question",
+      "lesson_id": "2026-11-24"
+    },
+    {
+      "id": "sentaku",
+      "ruby": "洗濯[せんたく]する",
+      "kana": "せんたくする",
+      "group": "irregular",
+      "gloss_ja": "ふくを あらう",
+      "gloss_en": "do laundry",
+      "lesson_id": "2026-11-27"
     }
   ]
 }

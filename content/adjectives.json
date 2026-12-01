@@ -126,6 +126,24 @@
       "gloss_ja": "小[ちい]さくて、だいじに したく なる",
       "gloss_en": "cute",
       "lesson_id": "2026-11-20"
+    },
+    {
+      "id": "karui",
+      "kind": "i",
+      "ruby": "軽[かる]い",
+      "kana": "かるい",
+      "gloss_ja": "おもく ない",
+      "gloss_en": "light (weight) → かるそう",
+      "lesson_id": "2026-11-24"
+    },
+    {
+      "id": "omoi",
+      "kind": "i",
+      "ruby": "重[おも]い",
+      "kana": "おもい",
+      "gloss_ja": "もつと たいへん",
+      "gloss_en": "heavy → おもそう",
+      "lesson_id": "2026-11-27"
     }
   ]
 }
