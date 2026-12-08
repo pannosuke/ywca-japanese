@@ -522,6 +522,78 @@
       "gloss_ja": "ものが そこに ある こと。人[ひと]や どうぶつ には「いる」を つかう。",
       "gloss_en": "be; there is (things, not people or animals)",
       "lesson_id": "2026-10-27"
+    },
+    {
+      "id": "kaesu",
+      "ruby": "返[かえ]す",
+      "kana": "かえす",
+      "group": "godan",
+      "gloss_ja": "かりた ものを もどす",
+      "gloss_en": "give back (かえして)",
+      "lesson_id": "2026-12-01"
+    },
+    {
+      "id": "someru",
+      "ruby": "染[そ]める",
+      "kana": "そめる",
+      "group": "ichidan",
+      "gloss_ja": "いろを つける",
+      "gloss_en": "dye (そめて)",
+      "lesson_id": "2026-12-01"
+    },
+    {
+      "id": "soru",
+      "ruby": "剃[そ]る",
+      "kana": "そる",
+      "group": "godan",
+      "gloss_ja": "ひげや けを とる",
+      "gloss_en": "shave (そって) — る-ending but group 1",
+      "lesson_id": "2026-12-01"
+    },
+    {
+      "id": "mukaeru",
+      "ruby": "迎[むか]える",
+      "kana": "むかえる",
+      "group": "ichidan",
+      "gloss_ja": "来[く]る 人[ひと]に あいに 行[い]く",
+      "gloss_en": "pick up; welcome (むかえて)",
+      "lesson_id": "2026-12-01"
+    },
+    {
+      "id": "orosu",
+      "ruby": "下[お]ろす",
+      "kana": "おろす",
+      "group": "godan",
+      "gloss_ja": "ぎんこうから お金[かね]を 出[だ]す",
+      "gloss_en": "withdraw money (おろして)",
+      "lesson_id": "2026-12-01"
+    },
+    {
+      "id": "tsuri",
+      "ruby": "釣[つ]りを する",
+      "kana": "つりをする",
+      "group": "irregular",
+      "gloss_ja": "さかなを とる",
+      "gloss_en": "go fishing (つりを して)",
+      "lesson_id": "2026-12-01"
+    },
+    {
+      "id": "kyuuyu",
+      "ruby": "給油[きゅうゆ]する",
+      "kana": "きゅうゆする",
+      "group": "irregular",
+      "gloss_ja": "ガソリンを 入[い]れる",
+      "gloss_en": "refuel (きゅうゆして)",
+      "lesson_id": "2026-12-01"
+    },
+    {
+      "id": "shokuji",
+      "ruby": "食事[しょくじ]する",
+      "kana": "しょくじする",
+      "group": "irregular",
+      "gloss_ja": "ごはんを 食[た]べる",
+      "gloss_en": "have a meal (しょくじして)",
+      "lesson_id": "2026-12-01"
     }
   ]
 }

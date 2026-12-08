@@ -779,6 +779,72 @@
         "大丈夫"
       ],
       "gloss_en": "Polite no: ありがとうございます。でも、だいじょうぶです。"
+    },
+    {
+      "id": "g-1201-01",
+      "lesson_id": "2026-12-01",
+      "pattern_ruby": "Place へ Vます-stem に いきます",
+      "cloze_ruby": "ぎんこうへ おかねを おろし__ いきます。",
+      "answer": "に",
+      "accept": [
+        "に"
+      ],
+      "gloss_en": "Purpose: drop ます, add に + いきます (おろします → おろしに)."
+    },
+    {
+      "id": "g-1201-02",
+      "lesson_id": "2026-12-01",
+      "pattern_ruby": "Place へ N に いきます",
+      "cloze_ruby": "レストランへ しょくじ__ いきます。",
+      "answer": "に",
+      "accept": [
+        "に"
+      ],
+      "gloss_en": "する-nouns can go straight in: しょくじに, かいものに, つりに."
+    },
+    {
+      "id": "g-1201-03",
+      "lesson_id": "2026-12-01",
+      "pattern_ruby": "Nを Vしに / Nの Nに",
+      "cloze_ruby": "YWCAへ にほんごを べんきょう____ いきます。",
+      "answer": "しに",
+      "accept": [
+        "しに"
+      ],
+      "gloss_en": "With を + object keep the verb: べんきょうしに. Or use の: にほんごの べんきょうに."
+    },
+    {
+      "id": "g-1201-04",
+      "lesson_id": "2026-12-01",
+      "pattern_ruby": "いっしょに〜へ〜に いきませんか",
+      "cloze_ruby": "Bさん、いっしょに うめだへ えいがを みに いき______。",
+      "answer": "ませんか",
+      "accept": [
+        "ませんか"
+      ],
+      "gloss_en": "Inviting: いっしょに Place へ Vに いきませんか。"
+    },
+    {
+      "id": "g-1201-05",
+      "lesson_id": "2026-12-01",
+      "pattern_ruby": "どこで あいましょうか",
+      "cloze_ruby": "どこで あい______か。",
+      "answer": "ましょう",
+      "accept": [
+        "ましょう"
+      ],
+      "gloss_en": "Fixing the meeting place: どこで あいましょうか。〜の まえは どうですか。"
+    },
+    {
+      "id": "g-1201-06",
+      "lesson_id": "2026-12-01",
+      "pattern_ruby": "なんじに しますか / 〜ぐらい",
+      "cloze_ruby": "なんじに し____か。",
+      "answer": "ます",
+      "accept": [
+        "ます"
+      ],
+      "gloss_en": "〜に します = decide on ~. Answer: 12じ ぐらいは どうですか。→ じゃ、12じに。"
     }
   ]
 }
