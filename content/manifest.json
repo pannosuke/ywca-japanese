@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 12,
+  "version": 13,
   "files": [
     "profile.json",
     "lessons.json",
@@ -44,6 +44,11 @@
     "quizzes/verb-groups-masu.json",
     "worksheets/past-negative.json",
     "worksheets/qa-answers.json",
-    "worksheets/te-refresh.json"
+    "worksheets/te-refresh.json",
+    "worksheets/no56-purpose.json",
+    "worksheets/hw56.json",
+    "homework/hw56.json",
+    "quizzes/class-2026-12-01.json",
+    "readers/kaiyukan-sasoi.json"
   ]
 }

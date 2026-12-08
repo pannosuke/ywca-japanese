@@ -762,6 +762,96 @@
       "sentence": "暑[あつ]そうですね。エアコンを つけましょうか。",
       "sentence_en": "You look hot. Shall I turn on the AC?",
       "note": "ます形[けい]の「ます」を とって ＋ ましょうか: もちます→もちましょうか。こたえ: すみません、お 願[ねが]いします。／ありがとうございます。でも、だいじょうぶです。"
+    },
+    {
+      "id": "vocab:切手",
+      "lesson_id": "2026-12-01",
+      "word": "切手[きって]",
+      "definition": "手紙[てがみ]や はがきに はる、小[ちい]さな 紙[かみ]。おくる お金[かね]を はらった しるし。",
+      "meaning": "postage stamp",
+      "sentence": "郵便局[ゆうびんきょく]へ 切手[きって]を 買[か]いに 行[い]きました。ケンケンが かいた 絵[え]を おばあちゃんに 送[おく]ります！",
+      "sentence_en": "I went to the post office to buy stamps. I'm sending Kenken's drawing to Grandma!",
+      "note": "切手[きって]を はります＝put on a stamp。「切[き]って ください」(cut it, please) と おなじ 音[おと]！ 文[ぶん]で わかります。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\">\n<span class=\"km-k\">切[き]</span>\n<div class=\"km-parts\">七 seven + 刀 sword</div>\n</div>\n<div class=\"km-en\">Seven (七) slashes with a sword (刀): cut! \"KEE-ru!\" Spot it: Seven on the left is narrow, and its tail hooks up. 刃 (blade) is a sword with a dot. You'll see it: 切符 (ticket) machines at the station.</div>\n<div class=\"km-ja\">七[なな]かい 刀[かたな]で 切[き]る。</div>\n<div class=\"km-item\">\n<span class=\"km-k\">手[て]</span>\n<div class=\"km-parts\">手 hand</div>\n</div>\n<div class=\"km-en\">A hand (手): a slide on top, two finger bars, and a wrist that hooks down. \"TE!\" Spot it: 毛 (fur) curves to the right at the bottom; 手 hooks straight down. You'll see it: お手洗い (restroom) signs.</div>\n<div class=\"km-ja\">手[て]を あげる。</div>\n</div><!-- /kanji-mnemonic -->"
+    },
+    {
+      "id": "vocab:染めます",
+      "lesson_id": "2026-12-01",
+      "word": "染[そ]めます",
+      "definition": "ぬのや かみの けに いろを しみこませて、ちがう いろに する こと。",
+      "meaning": "dye (hair, cloth)",
+      "sentence": "美容院[びよういん]へ かみを 染[そ]めに 行[い]きます。しげこは「ピンクは だめ！」と 言[い]いました。",
+      "sentence_en": "I'm going to the salon to dye my hair. Shigeko said, \"No pink!\"",
+      "note": "グループ2: 染[そ]めて・染[そ]めない・染[そ]めなかった。かみを 染[そ]めます＝dye my hair。そります（shave）と にて いるので ちゅうい。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\">\n<span class=\"km-k\">染[そ]</span>\n<div class=\"km-parts\">氵 water + 九 nine + 木 tree</div>\n</div>\n<div class=\"km-en\">Water (氵) poured nine (九) times over a tree (木) until the wood turns red: dyed! \"SO-me, so pretty!\" → そめる. Spot it: Water + nine sitting on a tree. 架 (rack) has 加 (power + mouth) on the tree; 柔 (soft) has a spear (矛) on it. You'll see it: 白髪染め (hair color) boxes at the drugstore.</div>\n<div class=\"km-ja\">水[みず]に 九[きゅう]かい つけて、木[き]を 染[そ]める。</div>\n</div><!-- /kanji-mnemonic -->"
+    },
+    {
+      "id": "vocab:剃ります",
+      "lesson_id": "2026-12-01",
+      "word": "剃[そ]ります",
+      "definition": "かみそりで、ひげや けを ねもとから きって とる こと。",
+      "meaning": "shave",
+      "sentence": "月曜日[げつようび]の 朝[あさ]は、ひげを 剃[そ]ってから、JR茨木[いばらき]駅[えき]へ 行[い]きます。",
+      "sentence_en": "On Monday mornings I shave, then head to JR Ibaraki Station.",
+      "note": "グループ1！（る で おわるけど 帰[かえ]ります と おなじ）: 剃[そ]って・剃[そ]らない・剃[そ]らなかった。ひげを 剃[そ]ります＝shave (my beard)。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\">\n<span class=\"km-k\">剃[そ]</span>\n<div class=\"km-parts\">丷 horns + 弓 bow + 丨 stick + 丿 slide + 刂 knife</div>\n</div>\n<div class=\"km-en\">Little brother (弟: horns 丷, bow 弓, stick 丨, slide 丿) grabs a knife (刂) to shave his first whisker: \"SO-ru... careful!\" → そる. Spot it: 弟 (little brother) + knife. 弟 alone has no knife; 第 (number) has bamboo (⺮) on top and no knife. You'll see it: ひげ剃り and 剃刀 (razors) in the drugstore shaving aisle.</div>\n<div class=\"km-ja\">弟[おとうと]が ナイフで ひげを 剃[そ]る。</div>\n</div><!-- /kanji-mnemonic -->"
+    },
+    {
+      "id": "vocab:返します",
+      "lesson_id": "2026-12-01",
+      "word": "返[かえ]します",
+      "definition": "かりた ものを、もとの 人[ひと]や ところに もどす こと。",
+      "meaning": "return (give back) something",
+      "sentence": "図書館[としょかん]へ ケンケンの 絵本[えほん]を 返[かえ]しに 行[い]きます。",
+      "sentence_en": "I'm going to the library to return Kenken's picture books.",
+      "note": "返[かえ]します＝give back（ものを）。帰[かえ]ります＝go home（じぶんが）。借[か]ります → 返[かえ]します。グループ1: 返[かえ]して・返[かえ]さない・返[かえ]さなかった。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\">\n<span class=\"km-k\">返[かえ]</span>\n<div class=\"km-parts\">辶 road + 厂 cliff + 又 right hand</div>\n</div>\n<div class=\"km-en\">On the road (辶), a right hand (又) reaches out from under a cliff (厂) and gives the book back: \"KAE-shite! Here, it's back!\" → かえす. Spot it: Road + 反 (cliff + right hand). 反 alone (opposite) has no road; 帰 (go home) is a totally different shape; 近 (near) has an axe (斤) on the road. You'll see it: 返却 (returns) slots at the library, 返品 (returns) counters.</div>\n<div class=\"km-ja\">みちで 手[て]を のばして、本[ほん]を 返[かえ]す。</div>\n</div><!-- /kanji-mnemonic -->"
+    },
+    {
+      "id": "vocab:釣りをします",
+      "lesson_id": "2026-12-01",
+      "word": "釣[つ]りを します",
+      "definition": "いとの さきの はりに えさを つけて、さかなを とる こと。",
+      "meaning": "go fishing; fish",
+      "sentence": "しげこ、日曜日[にちようび]、ケンケンと いっしょに 川[かわ]へ 釣[つ]りに 行[い]きませんか。",
+      "sentence_en": "Shigeko, want to go fishing at the river with Kenken on Sunday?",
+      "note": "釣[つ]りを します → 釣[つ]りに 行[い]きます（Nに いきます）。グループ3（します）: 釣[つ]りを して。お釣[つ]り＝change (money) — おなじ かんじ！\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\">\n<span class=\"km-k\">釣[つ]</span>\n<div class=\"km-parts\">人 person + 王 king + 丷 horns + 勹 wrap + 丶 dot</div>\n</div>\n<div class=\"km-en\">Under a person-shaped roof (人), a king (王) with two horn-sparkles (丷) of gold makes a metal hook. On the right, the hook wraps (勹) around one dot (丶) of bait: \"TSU-ru! Got one!\" → つる. Spot it: Metal on the left + 勺 (wrap + dot). 約 (promise) has thread (糸) on the left; 的 (target) has white (白). You'll see it: お釣り (your change) on every konbini receipt, and 釣り堀 (fishing pond) signs.</div>\n<div class=\"km-ja\">金[きん]の はりに えさを つつんで、さかなを 釣[つ]る。</div>\n</div><!-- /kanji-mnemonic -->"
+    },
+    {
+      "id": "vocab:給油します",
+      "lesson_id": "2026-12-01",
+      "word": "給油[きゅうゆ]します",
+      "definition": "車[くるま]などに ガソリンを 入[い]れる こと。",
+      "meaning": "refuel; fill up (with gas)",
+      "sentence": "ガソリンスタンドへ 給油[きゅうゆ]しに 行[い]きます。ケンケンは「ぼくも ジュース 給油[きゅうゆ]！」と 言[い]いました。",
+      "sentence_en": "I'm going to the gas station to fill up. Kenken said, \"Refuel me with juice too!\"",
+      "note": "グループ3: 給油[きゅうゆ]して。セルフ 給油[きゅうゆ]＝self-serve。ガソリンを 入[い]れます とも 言[い]う。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\">\n<span class=\"km-k\">給[きゅう]</span>\n<div class=\"km-parts\">糸 thread + 人 person + 一 one + 口 mouth</div>\n</div>\n<div class=\"km-en\">A thread (糸) feeds into a person-shaped roof (人) over one (一) hungry mouth (口): supply line! \"KYUU! Slurp!\" → きゅう. Spot it: Thread + 合 (roof + one + mouth). 拾 (pick up) has a hand (扌) on 合; 答 (answer) has bamboo (⺮) on top. You'll see it: 給油 at the gas station and 給料日 (payday) on calendars.</div>\n<div class=\"km-ja\">いとで 口[くち]に ごはんを 給[きゅう]する。</div>\n<div class=\"km-item\">\n<span class=\"km-k\">油[ゆ]</span>\n<div class=\"km-parts\">氵 water + 田 rice field + 丨 stick</div>\n</div>\n<div class=\"km-en\">Next to the water (氵), a stick (丨) pokes up out of a rice field (田): an oil well! Oil floats on water: \"YU-ck, oily!\" → ゆ. Spot it: 由 has the stick poking up; 甲 pokes down; 申 pokes both ways. Water + 由 = oil. 抽 (draw out) has a hand. You'll see it: 醤油 (soy sauce) bottles and 給油 signs at the gas station.</div>\n<div class=\"km-ja\">田[た]んぼの ぼうから 油[あぶら]が 出[で]た！</div>\n</div><!-- /kanji-mnemonic -->"
+    },
+    {
+      "id": "vocab:迎えます",
+      "lesson_id": "2026-12-01",
+      "word": "迎[むか]えます",
+      "definition": "来[く]る 人[ひと]を まって いる ところへ 行[い]って、あう こと。",
+      "meaning": "pick up (someone); go to meet; welcome",
+      "sentence": "雨[あめ]ですから、茨木[いばらき]駅[えき]へ しげこを 迎[むか]えに 行[い]きます。",
+      "sentence_en": "It's raining, so I'm going to Ibaraki Station to pick up Shigeko.",
+      "note": "グループ2: 迎[むか]えて・迎[むか]えない・迎[むか]えなかった。お迎[むか]え＝pickup（保育園[ほいくえん]の お迎[むか]え）。送[おく]ります（see off）↔ 迎[むか]えます（pick up）。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\">\n<span class=\"km-k\">迎[むか]</span>\n<div class=\"km-parts\">辶 road + 𠂎 bent person + 卩 kneeling person</div>\n</div>\n<div class=\"km-en\">On the road (辶), a bent person (𠂎) and a kneeling person (卩) look up and wave: \"MUKAE! Welcome home!\" → むかえる. Spot it: Road + 卬 (bent + kneeling). 仰 (look up) has a standing person (亻) instead of the road; 抑 (hold down) has a hand (扌). You'll see it: お迎え (pickup time) at the nursery gate and 送迎バス (shuttle bus) signs.</div>\n<div class=\"km-ja\">みちで ひざを ついて、ケンケンを 迎[むか]える。</div>\n</div><!-- /kanji-mnemonic -->"
+    },
+    {
+      "id": "vocab:食事します",
+      "lesson_id": "2026-12-01",
+      "word": "食事[しょくじ]します",
+      "definition": "ごはんを 食[た]べる こと。「食[た]べます」より ていねいな 言[い]い 方[かた]。",
+      "meaning": "have a meal; dine",
+      "sentence": "金曜日[きんようび]の クラスの あと、梅田[うめだ]で いっしょに 食事[しょくじ]しませんか。",
+      "sentence_en": "Want to have dinner together in Umeda after Friday's class?",
+      "note": "グループ3: 食事[しょくじ]して。食事[しょくじ]に 行[い]きます（Nに いきます）。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\">\n<span class=\"km-k\">食[しょく]</span>\n<div class=\"km-parts\">人 person + 丶 dot + 日 sun + 𧘇 crowd</div>\n</div>\n<div class=\"km-en\">Under a person-shaped roof (人), a dot (丶) of rice sits on a sun-bright (日) lunchbox, and a crowd (𧘇) of legs runs over: \"SHOKU! Chow time!\" → しょく. Spot it: Roof + 良 (good). 良 alone has no roof; 飲 (drink) puts a squashed 食 on the left with a yawn (欠). You'll see it: 食堂 (cafeteria) and 定食 (set meal) on menus.</div>\n<div class=\"km-ja\">やねの 下[した]で、みんなで 食[た]べる。</div>\n<div class=\"km-item\">\n<span class=\"km-k\">事[じ]</span>\n<div class=\"km-parts\">一 one + 口 mouth + ⺕ comb + 丨 stick</div>\n</div>\n<div class=\"km-en\">One (一) lid on a mouth (口), a comb (⺕) below, and one stick (丨) skewering them all like a kebab: busy work! \"JI-JI, get to it!\" → じ. Spot it: One stick through everything. 争 (fight) has a hood (⺈) on top; 書 (write) ends in a sun (日). You'll see it: 工事中 (under construction) signs and 食事 on restaurant curtains.</div>\n<div class=\"km-ja\">口[くち]と くしを ぼうで さして、仕事[しごと]を する。</div>\n</div><!-- /kanji-mnemonic -->"
+    },
+    {
+      "id": "vocab:改札",
+      "lesson_id": "2026-12-01",
+      "word": "改札[かいさつ]",
+      "definition": "えきで、きっぷを 入[い]れたり ICOCAを タッチしたり して とおる ところ。",
+      "meaning": "ticket gate",
+      "sentence": "JR大阪[おおさか]駅[えき]の 中央[ちゅうおう]改札[かいさつ]の 前[まえ]で、7時[しちじ]に 会[あ]いましょう。",
+      "sentence_en": "Let's meet in front of the central ticket gate at JR Osaka Station at 7.",
+      "note": "改札口[かいさつぐち]とも 言[い]う。ICOCAで ピッ！ 改札[かいさつ]を 出[で]ます＝go out through the gate。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\">\n<span class=\"km-k\">改[かい]</span>\n<div class=\"km-parts\">己 self + 攵 taskmaster</div>\n</div>\n<div class=\"km-en\">Your self (己) stands next to a taskmaster (攵) who taps the stick: \"KAI-zen! Change yourself!\" → かい. Spot it: Self on the left. 政 (politics) has 正 (correct) on the left; 故 (reason) has 古 (old); 起 (get up) has run (走). You'll see it: 改札 (ticket gate) at JR 茨木 and 改装中 (renovating) signs.</div>\n<div class=\"km-ja\">じぶんを たたいて、改[あらた]める。</div>\n<div class=\"km-item\">\n<span class=\"km-k\">札[さつ]</span>\n<div class=\"km-parts\">木 tree + 乚 L-hook</div>\n</div>\n<div class=\"km-en\">A wooden (木) tag hangs on an L-hook (乚): a ticket! \"SATSU! Show your ticket.\" → さつ. Spot it: Tree + L-hook. 礼 (thanks) has an altar (礻) + the same hook; 机 (desk) has 几 (table legs) after the tree. You'll see it: 改札 (ticket gates) at every station, and 千円札 (the ¥1000 bill).</div>\n<div class=\"km-ja\">木[き]の ふだを フックに かける。</div>\n</div><!-- /kanji-mnemonic -->"
     }
   ]
 }

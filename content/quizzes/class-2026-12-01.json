@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "id": "class-2026-12-01",
+  "lesson_id": "2026-12-01",
+  "title_ruby": "〜に いきます・いきませんか",
+  "items": [
+    {
+      "id": "q1",
+      "kind": "choose_form",
+      "prompt_ruby": "ぎんこうへ おかねを ____ いきます。",
+      "answer": "おろしに",
+      "choices": [
+        "おろしに",
+        "おろして",
+        "おろすに",
+        "おろしたい"
+      ]
+    },
+    {
+      "id": "q2",
+      "kind": "choose_form",
+      "prompt_ruby": "レストランへ ____ いきます。",
+      "answer": "しょくじに",
+      "choices": [
+        "しょくじに",
+        "しょくじを",
+        "しょくじで",
+        "しょくじへ"
+      ]
+    },
+    {
+      "id": "q3",
+      "kind": "choose_form",
+      "prompt_ruby": "にほんごを ____ いきます。",
+      "answer": "べんきょうしに",
+      "choices": [
+        "べんきょうしに",
+        "べんきょうに",
+        "べんきょに",
+        "べんきょうして"
+      ]
+    },
+    {
+      "id": "q4",
+      "kind": "choose_form",
+      "prompt_ruby": "そります (group?)",
+      "answer": "グループ1",
+      "choices": [
+        "グループ1",
+        "グループ2",
+        "グループ3"
+      ]
+    },
+    {
+      "id": "q5",
+      "kind": "choose_form",
+      "prompt_ruby": "そめます (group?)",
+      "answer": "グループ2",
+      "choices": [
+        "グループ2",
+        "グループ1",
+        "グループ3"
+      ]
+    },
+    {
+      "id": "q6",
+      "kind": "choose_form",
+      "prompt_ruby": "かえします → て-form",
+      "answer": "かえして",
+      "choices": [
+        "かえして",
+        "かえしって",
+        "かえいて",
+        "かえって"
+      ]
+    },
+    {
+      "id": "q7",
+      "kind": "choose_form",
+      "prompt_ruby": "むかえます → past negative (plain)",
+      "answer": "むかえなかった",
+      "choices": [
+        "むかえなかった",
+        "むかわなかった",
+        "むかえないでした",
+        "むかえませんだった"
+      ]
+    },
+    {
+      "id": "q8",
+      "kind": "meaning_to_word",
+      "prompt_ruby": "give back (a book)",
+      "answer": "かえします",
+      "choices": [
+        "かえします",
+        "かえります",
+        "かります",
+        "かします"
+      ]
+    },
+    {
+      "id": "q9",
+      "kind": "meaning_to_word",
+      "prompt_ruby": "ticket gate",
+      "answer": "かいさつ",
+      "choices": [
+        "かいさつ",
+        "きっぷうりば",
+        "ぎんこう",
+        "ゆうびんきょく"
+      ]
+    },
+    {
+      "id": "q10",
+      "kind": "word_to_meaning",
+      "prompt_ruby": "むかえます",
+      "answer": "pick up (someone)",
+      "choices": [
+        "pick up (someone)",
+        "see off",
+        "give back",
+        "withdraw money"
+      ]
+    },
+    {
+      "id": "q11",
+      "kind": "word_to_meaning",
+      "prompt_ruby": "きって",
+      "answer": "postage stamp",
+      "choices": [
+        "postage stamp",
+        "ticket",
+        "bill (money)",
+        "postcard"
+      ]
+    },
+    {
+      "id": "q12",
+      "kind": "choose_form",
+      "prompt_ruby": "A: なんじに しますか。B: 12じ ____は どうですか。",
+      "answer": "ぐらい",
+      "choices": [
+        "ぐらい",
+        "ごろに",
+        "まで",
+        "から"
+      ]
+    }
+  ]
+}

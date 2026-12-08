@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "id": "hw56-result",
+  "worksheet_id": "hw56",
+  "date": "2026-12-01",
+  "teacher_id": "tsuji",
+  "title_ruby": "しゅくだい 〜へ 〜に いきます",
+  "note": "No.56 homework (assigned 12/1, not teacher-marked yet). Graded by Grok Bot: 8/9. Miss: にほんごを べんきょに → べんきょう needs the long う, and with を use べんきょうしに (or にほんごの べんきょうに). Polish: ともだちに あいに; ビッグマン in katakana; じゃ、7じに (drop ぐらい when confirming).",
+  "correct": 8,
+  "total": 9,
+  "items": [
+    {
+      "id": "hw56-1a",
+      "prompt_ruby": "① YWCAへ ____ いきます。(study Japanese)",
+      "expected": "にほんごを べんきょうしに",
+      "answer": "にほんごを べんきょに",
+      "correct": false,
+      "error_type": "long vowel + purpose form",
+      "verb_id": ""
+    },
+    {
+      "id": "hw56-1b",
+      "prompt_ruby": "② えきの まえへ ____ いきます。(meet a friend)",
+      "expected": "ともだちに あいに",
+      "answer": "あいに",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw56-1c",
+      "prompt_ruby": "③ ゆうびんきょくへ ____ いきます。(send a package)",
+      "expected": "にもつを おくりに",
+      "answer": "にもつを おくりに",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw56-2a",
+      "prompt_ruby": "A: Bさん、いっしょに ____へ",
+      "expected": "うめだ",
+      "answer": "うめだ",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw56-2b",
+      "prompt_ruby": "____ いきませんか。(see a movie)",
+      "expected": "えいがを みに",
+      "answer": "えいがを みに",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw56-2c",
+      "prompt_ruby": "A: ____は、どうですか。(meeting place)",
+      "expected": "ビッグマンの まえ",
+      "answer": "BIG MAN の まえ",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw56-2d",
+      "prompt_ruby": "A: ____ ぐらいは、どうですか。",
+      "expected": "7じ",
+      "answer": "7じ",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw56-2e",
+      "prompt_ruby": "B: じゃ、____に、",
+      "expected": "7じ",
+      "answer": "7じぐらい",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw56-2f",
+      "prompt_ruby": "____で。",
+      "expected": "うめだの ビッグマンの まえ",
+      "answer": "うめだの BIG MAN の まえ",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    }
+  ]
+}

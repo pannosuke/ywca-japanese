@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "id": "hw56",
+  "date": "2026-12-01",
+  "teacher_id": "tsuji",
+  "title_ruby": "しゅくだい 〜へ 〜に いきます",
+  "lesson_id": "2026-12-01",
+  "items": [
+    {
+      "id": "hw56-1a",
+      "prompt_ruby": "① YWCAへ ____ いきます。(study Japanese)",
+      "expected": "にほんごを べんきょうしに",
+      "accept": [
+        "にほんごを べんきょうしに",
+        "にほんごの べんきょうに"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank",
+      "explain_ruby": "べんきょう の「う」を わすれない。「を」の あとは べんきょうしに。",
+      "explain_en": "Keep the long う in べんきょう. After を use the verb stem: べんきょうしに (or にほんごの べんきょうに)."
+    },
+    {
+      "id": "hw56-1b",
+      "prompt_ruby": "② えきの まえへ ____ いきます。(meet a friend)",
+      "expected": "ともだちに あいに",
+      "accept": [
+        "ともだちに あいに",
+        "あいに"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw56-1c",
+      "prompt_ruby": "③ ゆうびんきょくへ ____ いきます。(send a package)",
+      "expected": "にもつを おくりに",
+      "accept": [
+        "にもつを おくりに"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw56-2a",
+      "prompt_ruby": "A: Bさん、いっしょに ____へ",
+      "expected": "うめだ",
+      "accept": [
+        "うめだ"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw56-2b",
+      "prompt_ruby": "____ いきませんか。(see a movie)",
+      "expected": "えいがを みに",
+      "accept": [
+        "えいがを みに"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw56-2c",
+      "prompt_ruby": "A: ____は、どうですか。(meeting place)",
+      "expected": "ビッグマンの まえ",
+      "accept": [
+        "ビッグマンの まえ",
+        "BIG MANの まえ"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw56-2d",
+      "prompt_ruby": "A: ____ ぐらいは、どうですか。",
+      "expected": "7じ",
+      "accept": [
+        "7じ"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw56-2e",
+      "prompt_ruby": "B: じゃ、____に、",
+      "expected": "7じ",
+      "accept": [
+        "7じ",
+        "7じぐらい"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw56-2f",
+      "prompt_ruby": "____で。",
+      "expected": "うめだの ビッグマンの まえ",
+      "accept": [
+        "うめだの ビッグマンの まえ",
+        "うめだの BIG MANの まえ"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    }
+  ]
+}

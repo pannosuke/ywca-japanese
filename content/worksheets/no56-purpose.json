@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "id": "no56-purpose",
+  "date": "2026-12-01",
+  "teacher_id": "tsuji",
+  "title_ruby": "〜へ 〜に いきます",
+  "lesson_id": "2026-12-01",
+  "items": [
+    {
+      "id": "np-orosu",
+      "prompt_ruby": "ぎんこうへ おかねを ____に いきます。(おろします)",
+      "expected": "おろし",
+      "accept": [
+        "おろし",
+        "下ろし"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "np-kau",
+      "prompt_ruby": "ゆうびんきょくへ きってを ____に いきます。(かいます)",
+      "expected": "かい",
+      "accept": [
+        "かい",
+        "買い"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "np-someru",
+      "prompt_ruby": "びよういんへ かみを ____に いきます。(そめます)",
+      "expected": "そめ",
+      "accept": [
+        "そめ",
+        "染め"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "np-kyuuyu",
+      "prompt_ruby": "ガソリンスタンドへ ____に いきます。(きゅうゆします)",
+      "expected": "きゅうゆし",
+      "accept": [
+        "きゅうゆし",
+        "給油し",
+        "きゅうゆ"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "np-mukaeru",
+      "prompt_ruby": "ようちえんへ こどもを ____に いきます。(むかえます)",
+      "expected": "むかえ",
+      "accept": [
+        "むかえ",
+        "迎え"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "np-kaesu",
+      "prompt_ruby": "としょかんへ ほんを ____に いきます。(かえします)",
+      "expected": "かえし",
+      "accept": [
+        "かえし",
+        "返し"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "np-tsuri",
+      "prompt_ruby": "かわへ ____に いきます。(つりを します)",
+      "expected": "つり",
+      "accept": [
+        "つり",
+        "釣り"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "np-shokuji",
+      "prompt_ruby": "レストランへ ____に いきます。(しょくじします)",
+      "expected": "しょくじ",
+      "accept": [
+        "しょくじ",
+        "食事",
+        "しょくじし"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "np-benkyou",
+      "prompt_ruby": "YWCAへ にほんごを ____に いきます。(べんきょうします)",
+      "expected": "べんきょうし",
+      "accept": [
+        "べんきょうし",
+        "勉強し"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "np-au",
+      "prompt_ruby": "えきの まえへ ともだちに ____に いきます。(あいます)",
+      "expected": "あい",
+      "accept": [
+        "あい",
+        "会い"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    }
+  ]
+}
