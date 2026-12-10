@@ -362,17 +362,20 @@ class StudyTest {
         assertEquals("日本[にほん]の 生活[せいかつ]に もう 慣[な]れました。", life.sentence)
         val parsed = CardNotes.parse(life.note)
         assertTrue(parsed.prose.contains("暮[く]らす"))
-        assertEquals(listOf("生[せい]", "活[かつ]"), parsed.items.map { it.kanji })
+        assertEquals(listOf("生[せい] = life, raw", "活[かつ] = lively, life"), parsed.items.map { it.kanji })
         assertEquals("丿 slide + 一 one + 土 dirt", parsed.items[0].parts)
         assertEquals(
-            """A sprout's tip takes a slide (丿) over one (一) flat line and digs its roots into the dirt (土). It's alive! Hook: the bartender yells "NAMA!" (生ビール, fresh draft). Spot it: Three flat bars. 牛 (cow) has only two, and its pole pokes out the top. 星 (star) has 日 sitting on top. You'll see it: 生ビール on izakaya menus.""",
+            "Sprout rising from dirt = life\nYou'll see it: 生ビール なまビール / draft beer (izakaya menus)",
             parsed.items[0].english,
         )
-        assertEquals("土[つち]から めが 出[で]て、生[い]きて いる。", parsed.items[0].japanese)
-        assertTrue(Ruby.bareKanji(parsed.items[0].japanese).isEmpty())
+        assertEquals("", parsed.items[0].japanese)
+        parsed.items.forEach { item ->
+            assertTrue(item.english.lines().size == 2 && item.english.lines()[0].split(" ").size <= 12)
+            assertTrue(item.english.lines()[1].startsWith("You'll see it: ") && " / " in item.english.lines()[1])
+        }
         val night = CardNotes.parse(content.deck.cards.first { it.word.startsWith("昨夜") }.note)
         assertTrue(night.intro.contains("ゆうべ"))
-        assertEquals("昨[さく]", night.items[0].kanji)
+        assertEquals("昨[さく] = yesterday", night.items[0].kanji)
         val plain = CardNotes.parse("クラスの メモ。 <b>太字</b>")
         assertEquals("クラスの メモ。 太字", plain.prose)
         assertTrue(plain.items.isEmpty())
