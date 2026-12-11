@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "class-2026-12-08",
+  "lesson_id": "2026-12-08",
+  "title_ruby": "あげます・もらいます・かぞく",
+  "items": [
+    {
+      "id": "q1",
+      "kind": "choose_form",
+      "prompt_ruby": "これ、あに__ もらいました。",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ]
+    },
+    {
+      "id": "q2",
+      "kind": "choose_form",
+      "prompt_ruby": "しげこ__ はなたばを あげました。",
+      "answer": "に",
+      "choices": [
+        "に",
+        "から",
+        "を",
+        "で"
+      ]
+    },
+    {
+      "id": "q3",
+      "kind": "choose_form",
+      "prompt_ruby": "✕ を えらんで: (wrong sentence)",
+      "answer": "わたしに あげました",
+      "choices": [
+        "わたしに あげました",
+        "わたしは あにに もらいました",
+        "わたしは ちちに ペンを もらいました",
+        "わたしは ははに あげました"
+      ]
+    },
+    {
+      "id": "q4",
+      "kind": "meaning_to_word",
+      "prompt_ruby": "(someone else's) older brother",
+      "answer": "おにいさん",
+      "choices": [
+        "おにいさん",
+        "あに",
+        "おとうと",
+        "あね"
+      ]
+    },
+    {
+      "id": "q5",
+      "kind": "meaning_to_word",
+      "prompt_ruby": "(my) son",
+      "answer": "むすこ",
+      "choices": [
+        "むすこ",
+        "むすこさん",
+        "むすめ",
+        "こども"
+      ]
+    },
+    {
+      "id": "q6",
+      "kind": "meaning_to_word",
+      "prompt_ruby": "(someone else's) husband",
+      "answer": "ごしゅじん",
+      "choices": [
+        "ごしゅじん",
+        "おっと",
+        "おくさん",
+        "つま"
+      ]
+    },
+    {
+      "id": "q7",
+      "kind": "meaning_to_word",
+      "prompt_ruby": "only child",
+      "answer": "ひとりっこ",
+      "choices": [
+        "ひとりっこ",
+        "ふたりきょうだい",
+        "りょうしん",
+        "かぞく"
+      ]
+    },
+    {
+      "id": "q8",
+      "kind": "word_to_meaning",
+      "prompt_ruby": "はなたば",
+      "answer": "bouquet",
+      "choices": [
+        "bouquet",
+        "stuffed animal",
+        "letter",
+        "hat"
+      ]
+    },
+    {
+      "id": "q9",
+      "kind": "word_to_meaning",
+      "prompt_ruby": "ぬいぐるみ",
+      "answer": "stuffed animal",
+      "choices": [
+        "stuffed animal",
+        "bouquet",
+        "sweater",
+        "socks"
+      ]
+    },
+    {
+      "id": "q10",
+      "kind": "word_to_meaning",
+      "prompt_ruby": "おみまい",
+      "answer": "visiting someone sick",
+      "choices": [
+        "visiting someone sick",
+        "wedding",
+        "New Year's",
+        "birthday"
+      ]
+    },
+    {
+      "id": "q11",
+      "kind": "choose_form",
+      "prompt_ruby": "もらいます → て-form",
+      "answer": "もらって",
+      "choices": [
+        "もらって",
+        "もらいて",
+        "もらんで",
+        "もらして"
+      ]
+    },
+    {
+      "id": "q12",
+      "kind": "choose_form",
+      "prompt_ruby": "A: Bさん、きょうだいが いますか。B: いいえ、____。",
+      "answer": "いません",
+      "choices": [
+        "いません",
+        "ありません",
+        "いないでした",
+        "います"
+      ]
+    }
+  ]
+}

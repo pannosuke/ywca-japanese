@@ -845,6 +845,86 @@
         "ます"
       ],
       "gloss_en": "〜に します = decide on ~. Answer: 12じ ぐらいは どうですか。→ じゃ、12じに。"
+    },
+    {
+      "id": "g-1208-01",
+      "lesson_id": "2026-12-08",
+      "pattern_ruby": "Nに あげます",
+      "cloze_ruby": "しげこ__ 花束[はなたば]を あげました。",
+      "answer": "に",
+      "accept": [
+        "に"
+      ],
+      "gloss_en": "Give to N: the receiver takes に. Never わたしに あげます."
+    },
+    {
+      "id": "g-1208-02",
+      "lesson_id": "2026-12-08",
+      "pattern_ruby": "Nに／から もらいます",
+      "cloze_ruby": "これ、あに__ もらいました。",
+      "answer": "に",
+      "accept": [
+        "に",
+        "から"
+      ],
+      "gloss_en": "Receive from N: the giver takes に or から."
+    },
+    {
+      "id": "g-1208-03",
+      "lesson_id": "2026-12-08",
+      "pattern_ruby": "わたしは Nに もらいました",
+      "cloze_ruby": "ケンケンは おばあちゃん__ ぬいぐるみを もらいました。",
+      "answer": "に",
+      "accept": [
+        "に",
+        "から"
+      ],
+      "gloss_en": "The receiver is the topic (は); the giver takes に／から."
+    },
+    {
+      "id": "g-1208-04",
+      "lesson_id": "2026-12-08",
+      "pattern_ruby": "きょうだいが いますか",
+      "cloze_ruby": "Bさん、きょうだいが い______。",
+      "answer": "ますか",
+      "accept": [
+        "ますか"
+      ],
+      "gloss_en": "People and animals use います. Answer: はい、あにが います。／いいえ、いません。"
+    },
+    {
+      "id": "g-1208-05",
+      "lesson_id": "2026-12-08",
+      "pattern_ruby": "ひとりっこ／ふたりきょうだい",
+      "cloze_ruby": "いいえ、いません。ひとり____です。",
+      "answer": "っこ",
+      "accept": [
+        "っこ"
+      ],
+      "gloss_en": "No siblings = ひとりっこ. With one brother: あにと ふたりきょうだいです."
+    },
+    {
+      "id": "g-1208-06",
+      "lesson_id": "2026-12-08",
+      "pattern_ruby": "わたしの vs あなたの (family)",
+      "cloze_ruby": "Bさんの ____が いますか。(older brother)",
+      "answer": "おにいさん",
+      "accept": [
+        "おにいさん",
+        "お兄さん"
+      ],
+      "gloss_en": "Your own family: あに, ちち, むすこ. Someone else's: おにいさん, おとうさん, むすこさん."
+    },
+    {
+      "id": "g-1208-07",
+      "lesson_id": "2026-12-08",
+      "pattern_ruby": "その N、いいですね",
+      "cloze_ruby": "その セーター、いい____。",
+      "answer": "ですね",
+      "accept": [
+        "ですね"
+      ],
+      "gloss_en": "Compliment with 〜ね. Reply: ありがとう。これ、〜に もらいました。"
     }
   ]
 }

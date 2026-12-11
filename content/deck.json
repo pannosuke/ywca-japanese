@@ -852,6 +852,56 @@
       "sentence": "JR大阪[おおさか]駅[えき]の 中央[ちゅうおう]改札[かいさつ]の 前[まえ]で、7時[しちじ]に 会[あ]いましょう。",
       "sentence_en": "Let's meet in front of the central ticket gate at JR Osaka Station at 7.",
       "note": "改札口[かいさつぐち]とも 言[い]う。ICOCAで ピッ！ 改札[かいさつ]を 出[で]ます＝go out through the gate。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\">\n<span class=\"km-k\">改[かい] = renew</span>\n<div class=\"km-parts\">己 self + 攵 taskmaster</div>\n</div>\n<div class=\"km-en\">Taskmaster fixes yourself = renew<br>You'll see it: 改札 かいさつ / ticket gate (JR stations)</div>\n<div class=\"km-item\">\n<span class=\"km-k\">札[さつ] = tag, bill</span>\n<div class=\"km-parts\">木 tree + 乚 L-hook</div>\n</div>\n<div class=\"km-en\">Tree with an L-hook = wooden tag = ticket<br>You'll see it: 千円札 せんえんさつ / 1000-yen bill (wallets)</div>\n</div><!-- /kanji-mnemonic -->"
+    },
+    {
+      "id": "vocab:もらいます",
+      "lesson_id": "2026-12-08",
+      "word": "もらいます",
+      "definition": "人[ひと]から ものを わたされて、じぶんの ものに する こと。",
+      "meaning": "receive; get (from someone)",
+      "sentence": "この パーカー、息子[むすこ]の ケンケンに もらいました。ちょっと 小[ちい]さいです！",
+      "sentence_en": "I got this hoodie from my son Kenken. It's a little small!",
+      "note": "人[ひと]に／から もらいます。グループ1: もらって・もらわない・もらった。あげます（give）↔ もらいます（get）。✕ わたしに もらいます。"
+    },
+    {
+      "id": "vocab:一人っ子",
+      "lesson_id": "2026-12-08",
+      "word": "一人[ひとり]っ子[こ]",
+      "definition": "きょうだいが いない 子[こ]ども。",
+      "meaning": "only child",
+      "sentence": "ケンケンは 一人[ひとり]っ子[こ]です。でも、ピノと プリングルスが いますから、毎日[まいにち] にぎやかです！",
+      "sentence_en": "Kenken is an only child. But he has Pinot and Pringles, so every day is lively!",
+      "note": "一人[ひとり]は ぜんぶで「ひとり」と よむ。きょうだいが いますか。→ いいえ、いません。一人[ひとり]っ子[こ]です。/ あにが います。二人[ふたり]きょうだいです。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\">\n<span class=\"km-k\">一[ひと] = one</span>\n<div class=\"km-parts\">一 one</div>\n</div>\n<div class=\"km-en\">A single line = one<br>You'll see it: 一番線 いちばんせん / track 1 (platform signs)</div>\n<div class=\"km-item\">\n<span class=\"km-k\">人[り] = person</span>\n<div class=\"km-parts\">人 person</div>\n</div>\n<div class=\"km-en\">Two legs walking = person<br>You'll see it: 大人 おとな / adult (ticket machines)</div>\n<div class=\"km-item\">\n<span class=\"km-k\">子[こ] = child</span>\n<div class=\"km-parts\">子 child</div>\n</div>\n<div class=\"km-en\">Baby with arms spread = child<br>You'll see it: お子様ランチ おこさまランチ / kids' lunch (menus)</div>\n</div><!-- /kanji-mnemonic -->"
+    },
+    {
+      "id": "vocab:花束",
+      "lesson_id": "2026-12-08",
+      "word": "花束[はなたば]",
+      "definition": "たくさんの 花[はな]を ひとつに まとめて、むすんだ もの。",
+      "meaning": "bouquet",
+      "sentence": "けっこん記念日[きねんび]に、梅田[うめだ]で 花束[はなたば]を 買[か]って、しげこに あげました。",
+      "sentence_en": "On our wedding anniversary, I bought a bouquet in Umeda and gave it to Shigeko.",
+      "note": "花[はな]（flower）＋ 束[たば]（bundle）。花束[はなたば]を あげます／もらいます。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\">\n<span class=\"km-k\">花[はな] = flower</span>\n<div class=\"km-parts\">艹 grass + 亻 standing person + 匕 spoon</div>\n</div>\n<div class=\"km-en\">Grass over a person and a spoon: plants that change = flower<br>You'll see it: 花火 はなび / fireworks (summer posters)</div>\n<div class=\"km-item\">\n<span class=\"km-k\">束[たば] = bundle</span>\n<div class=\"km-parts\">木 tree + 口 mouth</div>\n</div>\n<div class=\"km-en\">Tree with a band tied round its middle = bundle<br>You'll see it: 約束 やくそく / promise (kids' TV)</div>\n</div><!-- /kanji-mnemonic -->"
+    },
+    {
+      "id": "vocab:ぬいぐるみ",
+      "lesson_id": "2026-12-08",
+      "word": "ぬいぐるみ",
+      "definition": "ぬのの 中[なか]に わたを つめて、どうぶつなどの かたちに した おもちゃ。",
+      "meaning": "stuffed animal; plush toy",
+      "sentence": "ケンケンは おばあちゃんに もらった くまの ぬいぐるみと いっしょに ねます。",
+      "sentence_en": "Kenken sleeps with the teddy bear he got from Grandma.",
+      "note": "くまの ぬいぐるみ＝teddy bear。UFOキャッチャー（claw machine）の けいひんも ぬいぐるみが 多[おお]い！"
+    },
+    {
+      "id": "vocab:お見舞い",
+      "lesson_id": "2026-12-08",
+      "word": "お見舞[みま]い",
+      "definition": "びょうきや けがの 人[ひと]に 会[あ]いに 行[い]って、げんきを だしてね と つたえる こと。その とき あげる もの。",
+      "meaning": "visiting someone sick; get-well gift",
+      "sentence": "ともだちが 入院[にゅういん]しました。あした、花束[はなたば]を もって お見舞[みま]いに 行[い]きます。",
+      "sentence_en": "My friend is in the hospital. Tomorrow I'm going to visit with a bouquet.",
+      "note": "お見舞[みま]いに 行[い]きます（Nに いきます）。お見舞[みま]いに なにを あげますか。→ 花[はな]や くだもの。※ はちうえ（potted plant）は ✕。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\">\n<span class=\"km-k\">見[み] = see</span>\n<div class=\"km-parts\">目 eye + 儿 legs</div>\n</div>\n<div class=\"km-en\">Eye on legs walking around = see<br>You'll see it: 見本 みほん / sample (shop displays)</div>\n<div class=\"km-item\">\n<span class=\"km-k\">舞[ま] = dance</span>\n<div class=\"km-parts\">𠂉 flag + 卌 four sticks + 一 one + 夕 evening + 㐄 step</div>\n</div>\n<div class=\"km-en\">Flags and sticks waving over evening steps = dance<br>You'll see it: 歌舞伎 かぶき / kabuki (theater posters)</div>\n</div><!-- /kanji-mnemonic -->"
     }
   ]
 }
