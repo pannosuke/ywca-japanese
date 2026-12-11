@@ -594,6 +594,33 @@
       "gloss_ja": "ごはんを 食[た]べる",
       "gloss_en": "have a meal (しょくじして)",
       "lesson_id": "2026-12-01"
+    },
+    {
+      "id": "morau",
+      "ruby": "もらう",
+      "kana": "もらう",
+      "group": "godan",
+      "gloss_ja": "人[ひと]から ものを うけとる",
+      "gloss_en": "receive; get (もらって)",
+      "lesson_id": "2026-12-08"
+    },
+    {
+      "id": "ageru",
+      "ruby": "あげる",
+      "kana": "あげる",
+      "group": "ichidan",
+      "gloss_ja": "人[ひと]に ものを わたす",
+      "gloss_en": "give (あげて)",
+      "lesson_id": "2026-12-08"
+    },
+    {
+      "id": "iru",
+      "ruby": "いる",
+      "kana": "いる",
+      "group": "ichidan",
+      "gloss_ja": "人[ひと]や どうぶつが ある",
+      "gloss_en": "there is; have (people, animals) (いて)",
+      "lesson_id": "2026-12-08"
     }
   ]
 }

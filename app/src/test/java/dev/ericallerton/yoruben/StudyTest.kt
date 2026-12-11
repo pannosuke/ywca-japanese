@@ -331,15 +331,15 @@ class StudyTest {
 
     @Test
     fun deckNotesMatchTheMnemonicExport() {
-        assertEquals(85, content.deck.cards.size)
+        assertEquals(90, content.deck.cards.size)
         assertTrue(content.deck.cards.all { it.definition.isNotBlank() && it.meaning.isNotBlank() })
         val words = content.deck.cards.map { it.word }.toSet()
         assertTrue(words.containsAll(listOf("旅行[りょこう]", "降[お]ります", "狭[せま]い", "会話[かいわ]", "厚[あつ]い", "薄[うす]い")))
         assertFalse("自己紹介[じこしょうかい]" in words || "降[お]りる" in words || "それ" in words)
         val withMnemonic = content.deck.cards.filter { "kanji-mnemonic" in it.note }
-        assertEquals(77, withMnemonic.size)
+        assertEquals(80, withMnemonic.size)
         val distinct = withMnemonic.map { it.note }.toSet()
-        assertEquals(77, distinct.size)
+        assertEquals(80, distinct.size)
         withMnemonic.forEach { card ->
             val parsed = CardNotes.parse(card.note)
             assertTrue(card.id, parsed.hasKanji)

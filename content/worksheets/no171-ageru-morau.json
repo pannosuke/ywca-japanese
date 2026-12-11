@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "no171-ageru-morau",
+  "date": "2026-12-08",
+  "teacher_id": "tsuji",
+  "title_ruby": "あげます・もらいます",
+  "lesson_id": "2026-12-08",
+  "items": [
+    {
+      "id": "am-1",
+      "prompt_ruby": "いもうとは Aさん__ てがみを あげました。",
+      "expected": "に",
+      "accept": [
+        "に"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "am-2",
+      "prompt_ruby": "Aさんは おとうさん__ ペンを もらいました。",
+      "expected": "に",
+      "accept": [
+        "に",
+        "から"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "am-3",
+      "prompt_ruby": "Aさんは おかあさんに セーターを ______。(もらいます, past)",
+      "expected": "もらいました",
+      "accept": [
+        "もらいました"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "am-4",
+      "prompt_ruby": "おばあさんは Aさんに ケーキを ______。(あげます, past)",
+      "expected": "あげました",
+      "accept": [
+        "あげました"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "am-5",
+      "prompt_ruby": "これ、むすこ__ もらいました。",
+      "expected": "に",
+      "accept": [
+        "に",
+        "から"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "am-6",
+      "prompt_ruby": "Bさん、____さんが いますか。(B's son)",
+      "expected": "むすこ",
+      "accept": [
+        "むすこ",
+        "息子"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "am-7",
+      "prompt_ruby": "わたしは ____に もらいました。(my older brother)",
+      "expected": "あに",
+      "accept": [
+        "あに",
+        "兄"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "am-8",
+      "prompt_ruby": "きょうだいが いません。______です。(only child)",
+      "expected": "ひとりっこ",
+      "accept": [
+        "ひとりっこ",
+        "一人っ子"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "am-9",
+      "prompt_ruby": "あにと いもうとと ______きょうだいです。(three)",
+      "expected": "さんにん",
+      "accept": [
+        "さんにん",
+        "三人"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "am-10",
+      "prompt_ruby": "ともだちの お見舞[みま]いに ______を もって いきます。(bouquet)",
+      "expected": "はなたば",
+      "accept": [
+        "はなたば",
+        "花束"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "id": "hw171-result",
+  "worksheet_id": "hw171",
+  "date": "2026-12-08",
+  "teacher_id": "tsuji",
+  "title_ruby": "しゅくだい 兄[あに]に もらいました",
+  "note": "No.171 homework (12/8, not teacher-marked yet). Graded by Grok Bot: 8/8 for vocab and grammar. The worksheet's model dialogue breaks in part 2 (A asks about the son right after hearing about him; the Aさんは？/わたしは… turn belongs to the other person), so Eric wrote his own ending. Fix (not deducted): Eric is B, so B answers directly — はい、3さいの むすこが います。けんのすけと いいます。 Polish: パーカー for hoodie; かわいいです instead of すばらしいです.",
+  "correct": 8,
+  "total": 8,
+  "items": [
+    {
+      "id": "hw171-1a",
+      "prompt_ruby": "A: Bさん、____。(compliment the sweater)",
+      "expected": "その セーター、いいですね",
+      "answer": "そのセーター いいですね",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw171-1b",
+      "prompt_ruby": "B: ありがとう。これ、____。(from older brother)",
+      "expected": "あにに もらいました",
+      "answer": "あにに もらいました",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw171-1c",
+      "prompt_ruby": "A: へえ。Bさん、____。いいですね！",
+      "expected": "おにいさんが いますか",
+      "answer": "おにいさんが いますか",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw171-1d",
+      "prompt_ruby": "A: わたしは ____。(no siblings)",
+      "expected": "きょうだいが いません",
+      "answer": "きょうだいが いません",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw171-2a",
+      "prompt_ruby": "A: エリックさん、その ____、いいですね！(hoodie)",
+      "expected": "パーカー",
+      "answer": "フーティー",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw171-2b",
+      "prompt_ruby": "B: ありがとう。これ、____。(from my son)",
+      "expected": "むすこに もらいました",
+      "answer": "むすこに もらいました",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw171-2c",
+      "prompt_ruby": "A: へえ。エリックさん、____。(ask about his son)",
+      "expected": "むすこさんが いますか",
+      "answer": "むすこさんが いますか",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw171-2d",
+      "prompt_ruby": "B (Eric): はい、____。(I have a 3-year-old son named Kennosuke)",
+      "expected": "3さいの むすこが います。けんのすけと いいます。",
+      "answer": "わたしは 3さいの むすこが います。けんのすけと いいます。すばらしいです。",
+      "correct": true,
+      "error_type": "speaker labels",
+      "verb_id": ""
+    }
+  ]
+}

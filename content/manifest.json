@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 14,
+  "version": 15,
   "files": [
     "profile.json",
     "lessons.json",
@@ -49,6 +49,11 @@
     "worksheets/hw56.json",
     "homework/hw56.json",
     "quizzes/class-2026-12-01.json",
-    "readers/kaiyukan-sasoi.json"
+    "readers/kaiyukan-sasoi.json",
+    "worksheets/no171-ageru-morau.json",
+    "worksheets/hw171.json",
+    "homework/hw171.json",
+    "quizzes/class-2026-12-08.json",
+    "readers/kenken-hoodie.json"
   ]
 }

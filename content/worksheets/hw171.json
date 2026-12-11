@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "hw171",
+  "date": "2026-12-08",
+  "teacher_id": "tsuji",
+  "title_ruby": "しゅくだい 兄[あに]に もらいました",
+  "lesson_id": "2026-12-08",
+  "items": [
+    {
+      "id": "hw171-1a",
+      "prompt_ruby": "A: Bさん、____。(compliment the sweater)",
+      "expected": "その セーター、いいですね",
+      "accept": [
+        "その セーター、いいですね",
+        "そのセーター いいですね",
+        "その セーター いいですね"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw171-1b",
+      "prompt_ruby": "B: ありがとう。これ、____。(from older brother)",
+      "expected": "あにに もらいました",
+      "accept": [
+        "あにに もらいました",
+        "あにから もらいました"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw171-1c",
+      "prompt_ruby": "A: へえ。Bさん、____。いいですね！",
+      "expected": "おにいさんが いますか",
+      "accept": [
+        "おにいさんが いますか"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw171-1d",
+      "prompt_ruby": "A: わたしは ____。(no siblings)",
+      "expected": "きょうだいが いません",
+      "accept": [
+        "きょうだいが いません"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw171-2a",
+      "prompt_ruby": "A: エリックさん、その ____、いいですね！(hoodie)",
+      "expected": "パーカー",
+      "accept": [
+        "パーカー",
+        "フーディー"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank",
+      "explain_ruby": "パーカー が ふつう。",
+      "explain_en": "In Japan a hoodie is usually パーカー (フーディー is understood)."
+    },
+    {
+      "id": "hw171-2b",
+      "prompt_ruby": "B: ありがとう。これ、____。(from my son)",
+      "expected": "むすこに もらいました",
+      "accept": [
+        "むすこに もらいました",
+        "むすこから もらいました"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw171-2c",
+      "prompt_ruby": "A: へえ。エリックさん、____。(ask about his son)",
+      "expected": "むすこさんが いますか",
+      "accept": [
+        "むすこさんが いますか"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw171-2d",
+      "prompt_ruby": "B (Eric): はい、____。(I have a 3-year-old son named Kennosuke)",
+      "expected": "3さいの むすこが います。けんのすけと いいます。",
+      "accept": [
+        "3さいの むすこが います。けんのすけと いいます。",
+        "さんさいの むすこが います。けんのすけと いいます。"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank",
+      "explain_ruby": "エリックさんは B。B が「エリックさんは？」と きかない。B が こたえます。",
+      "explain_en": "You are B here, so B answers A's question about your son directly. すばらしい sounds stiff about your own kid; かわいいです is more natural."
+    }
+  ]
+}
