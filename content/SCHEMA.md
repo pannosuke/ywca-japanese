@@ -2,7 +2,7 @@
 
 Study material is JSON. The app bundles this folder and, on launch with a network, reads `content/manifest.json` from `main` on GitHub. A higher `version` replaces the cached copy. An older build ignores a form id it does not know.
 
-Kanji that a person sees must be written `漢字[よみ]`, unless every character in that run is listed in `profile.json` `known_kanji`. Eric's list is empty. Ids and English glosses may contain bare kanji. A deck `note` is shown on the review back. Japanese in that note uses furigana. In the kanji block, the heading is `漢[かん] = meaning`. Then comes the smallest-radical breakdown. The English line is a one-line hook, then a line break and `You'll see it: word かな / English (where)`. The Japanese line is empty.
+Kanji that a person sees must be written `漢字[よみ]`, unless every character in that run is listed in `profile.json` `known_kanji`. Eric's list is empty. Ids and English glosses may contain bare kanji. A deck `note` is shown on the review back. Japanese in that note uses furigana. In the kanji block, the heading is `漢[かん] = meaning`. The parts line has two rows, the way Japanese kids' kanji dictionaries do it: `部首[ぶしゅ] 艹（くさかんむり）・7 画[かく] grass`, then `なりたち 形声[けいせい]： 艹 くさ（ 意味[いみ]）＋ 化 カ（ 音[おん]）`. The English line has two rows too: `よみ カ / はな on / kun`, then `ことば 花火 はなび / fireworks ・ …`. There are no mnemonics, hooks or stories. The Japanese line is empty.
 
 After class, add or edit a file, list any new path in `manifest.json` `files`, and add 1 to `version`. No app release is required for new words, sheets, scores, or stories.
 
