@@ -330,7 +330,7 @@ class StudyTest {
     }
 
     @Test
-    fun deckNotesMatchTheMnemonicExport() {
+    fun deckNotesMatchTheKanjiExport() {
         assertEquals(90, content.deck.cards.size)
         assertTrue(content.deck.cards.all { it.definition.isNotBlank() && it.meaning.isNotBlank() })
         val words = content.deck.cards.map { it.word }.toSet()
@@ -363,15 +363,26 @@ class StudyTest {
         val parsed = CardNotes.parse(life.note)
         assertTrue(parsed.prose.contains("暮[く]らす"))
         assertEquals(listOf("生[せい] = life, raw", "活[かつ] = lively, life"), parsed.items.map { it.kanji })
-        assertEquals("丿 slide + 一 one + 土 dirt", parsed.items[0].parts)
         assertEquals(
-            "Sprout rising from dirt = life\nYou'll see it: 生ビール なまビール / draft beer (izakaya menus)",
+            "部首[ぶしゅ] 生（うまれる）・5 画[かく] be born\nなりたち 象形[しょうけい]： 生 = picture of a sprout coming up out of the ground",
+            parsed.items[0].parts,
+        )
+        assertEquals(
+            "よみ セイ・ショウ / いきる・うまれる・なま・はえる・き on / kun\nことば 生ビール なまビール / draft beer ・ 学生 がくせい / student",
             parsed.items[0].english,
         )
         assertEquals("", parsed.items[0].japanese)
+        assertEquals(
+            "部首[ぶしゅ] 氵（さんずい）・9 画[かく] water\nなりたち 形声[けいせい]： 氵 さんずい（ 意味[いみ]）＋ 舌 カツ（ 音[おん]）",
+            parsed.items[1].parts,
+        )
         parsed.items.forEach { item ->
-            assertTrue(item.english.lines().size == 2 && item.english.lines()[0].split(" ").size <= 12)
-            assertTrue(item.english.lines()[1].startsWith("You'll see it: ") && " / " in item.english.lines()[1])
+            val partLines = item.parts.lines()
+            assertTrue(item.kanji, partLines.size == 2 && partLines[0].startsWith("部首[ぶしゅ] ") && partLines[1].startsWith("なりたち "))
+            val yomi = item.english.lines()
+            assertTrue(item.kanji, yomi.size == 2 && yomi[0].startsWith("よみ ") && " / " in yomi[0])
+            assertTrue(item.kanji, yomi[1].startsWith("ことば ") && " / " in yomi[1])
+            assertFalse(item.kanji, "You'll see it" in item.english || "Spot it" in item.english)
         }
         val night = CardNotes.parse(content.deck.cards.first { it.word.startsWith("昨夜") }.note)
         assertTrue(night.intro.contains("ゆうべ"))
