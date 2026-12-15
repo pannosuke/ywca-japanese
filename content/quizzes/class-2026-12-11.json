@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "class-2026-12-11",
+  "lesson_id": "2026-12-11",
+  "title_ruby": "〜そうです・かぜを ひきます",
+  "items": [
+    {
+      "id": "q1",
+      "kind": "choose_form",
+      "prompt_ruby": "この ケーキ、おいしい → ____です。",
+      "answer": "おいしそう",
+      "choices": [
+        "おいしそう",
+        "おいしいそう",
+        "おいしくそう",
+        "おいしなそう"
+      ]
+    },
+    {
+      "id": "q2",
+      "kind": "choose_form",
+      "prompt_ruby": "さむい → ____です。",
+      "answer": "さむそう",
+      "choices": [
+        "さむそう",
+        "さむいそう",
+        "さむくそう",
+        "さむそうい"
+      ]
+    },
+    {
+      "id": "q3",
+      "kind": "choose_form",
+      "prompt_ruby": "いいです → ____です。",
+      "answer": "よさそう",
+      "choices": [
+        "よさそう",
+        "いそう",
+        "いいそう",
+        "よいそう"
+      ]
+    },
+    {
+      "id": "q4",
+      "kind": "choose_form",
+      "prompt_ruby": "おいしくない → ____です。",
+      "answer": "おいしくなさそう",
+      "choices": [
+        "おいしくなさそう",
+        "おいしくないそう",
+        "おいしなさそう",
+        "おいしくなそう"
+      ]
+    },
+    {
+      "id": "q5",
+      "kind": "choose_form",
+      "prompt_ruby": "しあわせです → ____です。",
+      "answer": "しあわせそう",
+      "choices": [
+        "しあわせそう",
+        "しあわせなそう",
+        "しあわせいそう",
+        "しあわせですそう"
+      ]
+    },
+    {
+      "id": "q6",
+      "kind": "choose_form",
+      "prompt_ruby": "あめが ふります → あめが ____です。",
+      "answer": "ふりそう",
+      "choices": [
+        "ふりそう",
+        "ふるそう",
+        "ふりますそう",
+        "ふってそう"
+      ]
+    },
+    {
+      "id": "q7",
+      "kind": "choose_form",
+      "prompt_ruby": "ぼうしが とびます → ぼうしが ____です。",
+      "answer": "とびそう",
+      "choices": [
+        "とびそう",
+        "とぶそう",
+        "とびますそう",
+        "とんでそう"
+      ]
+    },
+    {
+      "id": "q8",
+      "kind": "meaning_to_word",
+      "prompt_ruby": "I caught a cold.",
+      "answer": "かぜを ひきました",
+      "choices": [
+        "かぜを ひきました",
+        "かぜが ひきました",
+        "かぜを ひいます",
+        "かぜを とりました"
+      ]
+    },
+    {
+      "id": "q9",
+      "kind": "word_to_meaning",
+      "prompt_ruby": "どうしたんですか",
+      "answer": "What's wrong?",
+      "choices": [
+        "What's wrong?",
+        "How was it?",
+        "Where are you going?",
+        "Who made it?"
+      ]
+    },
+    {
+      "id": "q10",
+      "kind": "word_to_meaning",
+      "prompt_ruby": "たおれます",
+      "answer": "fall over",
+      "choices": [
+        "fall over",
+        "fly",
+        "make",
+        "catch"
+      ]
+    },
+    {
+      "id": "q11",
+      "kind": "meaning_to_word",
+      "prompt_ruby": "Who made this cake?",
+      "answer": "だれが つくりましたか",
+      "choices": [
+        "だれが つくりましたか",
+        "だれが つりましたか",
+        "だれが つくりますか",
+        "だれが つくって"
+      ]
+    },
+    {
+      "id": "q12",
+      "kind": "choose_form",
+      "prompt_ruby": "おいしそう____ ケーキです。",
+      "answer": "な",
+      "choices": [
+        "な",
+        "に",
+        "で",
+        "の"
+      ]
+    }
+  ]
+}

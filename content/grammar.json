@@ -925,6 +925,95 @@
         "ですね"
       ],
       "gloss_en": "Compliment with 〜ね. Reply: ありがとう。これ、〜に もらいました。"
+    },
+    {
+      "id": "g-1211-01",
+      "lesson_id": "2026-12-11",
+      "pattern_ruby": "い形容詞[けいようし] −い ＋ そうです",
+      "cloze_ruby": "この ケーキ、おいし____です。",
+      "answer": "そう",
+      "accept": [
+        "そう"
+      ],
+      "gloss_en": "Looks ~ (what you see): drop い, add そうです. おいしい → おいしそうです. さむい → さむそうです."
+    },
+    {
+      "id": "g-1211-02",
+      "lesson_id": "2026-12-11",
+      "pattern_ruby": "いい／ない ＋ そうです",
+      "cloze_ruby": "いいです ＋ そうです → ____そうです",
+      "answer": "よさ",
+      "accept": [
+        "よさ",
+        "よ さ"
+      ],
+      "gloss_en": "Two special ones: いい → よさそうです (not ✕ いそうです); ない → なさそうです. おいしくない → おいしくなさそうです."
+    },
+    {
+      "id": "g-1211-03",
+      "lesson_id": "2026-12-11",
+      "pattern_ruby": "な形容詞[けいようし] ＋ そうです",
+      "cloze_ruby": "あの おじいさんは げんき____です。",
+      "answer": "そう",
+      "accept": [
+        "そう"
+      ],
+      "gloss_en": "な-adjectives drop です (no な): げんきです → げんきそうです. ✕ げんきな そうです."
+    },
+    {
+      "id": "g-1211-04",
+      "lesson_id": "2026-12-11",
+      "pattern_ruby": "Vます-stem ＋ そうです",
+      "cloze_ruby": "あめが ふり____です。",
+      "answer": "そう",
+      "accept": [
+        "そう"
+      ],
+      "gloss_en": "Verb: drop ます, add そうです = it looks like it's about to happen. あめが ふります → ふりそうです. 木[き]が 倒[たお]れそうです."
+    },
+    {
+      "id": "g-1211-05",
+      "lesson_id": "2026-12-11",
+      "pattern_ruby": "そうな ＋ N",
+      "cloze_ruby": "おいしそう____ ケーキです。",
+      "answer": "な",
+      "accept": [
+        "な"
+      ],
+      "gloss_en": "Before a noun: そうな. おいしそうな ケーキ = a delicious-looking cake. どんな ケーキですか。→ おいしそうな ケーキです。"
+    },
+    {
+      "id": "g-1211-06",
+      "lesson_id": "2026-12-11",
+      "pattern_ruby": "そうに ＋ V",
+      "cloze_ruby": "ケンケンは うれしそう____ わらいました。",
+      "answer": "に",
+      "accept": [
+        "に"
+      ],
+      "gloss_en": "Before a verb: そうに. おいしそうに たべます = eats as if it's delicious."
+    },
+    {
+      "id": "g-1211-07",
+      "lesson_id": "2026-12-11",
+      "pattern_ruby": "どうしたんですか",
+      "cloze_ruby": "どう____んですか。",
+      "answer": "した",
+      "accept": [
+        "した"
+      ],
+      "gloss_en": "Asking with concern when someone looks different. どうしたんですか。さむそうですね。→ かぜを ひきました。"
+    },
+    {
+      "id": "g-1211-08",
+      "lesson_id": "2026-12-11",
+      "pattern_ruby": "かぜを ひきます",
+      "cloze_ruby": "かぜ____ ひきました。",
+      "answer": "を",
+      "accept": [
+        "を"
+      ],
+      "gloss_en": "Catch a cold = かぜを ひきます (✕ かぜが ひきます). Group 1: ひいて・ひかない・ひいた."
     }
   ]
 }

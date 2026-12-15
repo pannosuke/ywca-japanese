@@ -621,6 +621,51 @@
       "gloss_ja": "人[ひと]や どうぶつが ある",
       "gloss_en": "there is; have (people, animals) (いて)",
       "lesson_id": "2026-12-08"
+    },
+    {
+      "id": "hiku-kaze",
+      "ruby": "引[ひ]く",
+      "kana": "ひく",
+      "group": "godan",
+      "gloss_ja": "かぜを ひく = びょうきに なる",
+      "gloss_en": "catch (a cold) (ひいて)",
+      "lesson_id": "2026-12-11"
+    },
+    {
+      "id": "taoreru",
+      "ruby": "倒[たお]れる",
+      "kana": "たおれる",
+      "group": "ichidan",
+      "gloss_ja": "たって いた ものが よこに なる",
+      "gloss_en": "fall over; collapse (たおれて)",
+      "lesson_id": "2026-12-11"
+    },
+    {
+      "id": "tobu",
+      "ruby": "飛[と]ぶ",
+      "kana": "とぶ",
+      "group": "godan",
+      "gloss_ja": "そらを いく。かぜで うごく",
+      "gloss_en": "fly; be blown away (とんで)",
+      "lesson_id": "2026-12-11"
+    },
+    {
+      "id": "furu",
+      "ruby": "降[ふ]る",
+      "kana": "ふる",
+      "group": "godan",
+      "gloss_ja": "あめが そらから おちて くる",
+      "gloss_en": "fall (rain, snow) (ふって)",
+      "lesson_id": "2026-12-11"
+    },
+    {
+      "id": "tsukuru",
+      "ruby": "作[つく]る",
+      "kana": "つくる",
+      "group": "godan",
+      "gloss_ja": "ざいりょうから あたらしい ものを つくる",
+      "gloss_en": "make; cook (つくって)",
+      "lesson_id": "2026-12-11"
     }
   ]
 }
