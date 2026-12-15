@@ -63,3 +63,21 @@ A class quiz used as a question source. `id`, `lesson_id`, `title_ruby`, `items[
 ## deck.json
 
 The offline copy of the active YWCA deck: the notes Anki is studying, not the suspended word bank. `deck_name`, `note_type`, `cards[]` with `id`, `lesson_id`, `word`, `definition`, `meaning`, `sentence`, `sentence_en`, `note`. Those fields match the Anki note. `note` is the class note, then a `<div class="kanji-mnemonic">` block. The review back shows that block as Kanji. A suspended note stays out of this file. It remains in `vocab.json`, and a verb keeps its `group` in `verbs.json`. Used when AnkiDroid is missing or the permission is refused. Scheduling then stays on the phone with FSRS.
+
+
+### deck.json `kanji_section` (v18, optional)
+
+Each card with kanji may carry `kanji_section`: `{ "intro": "", "items": [ … ] }`. The shipped app (v0.5.4) ignores it and keeps parsing `note`. One item per kanji, in word order:
+
+```json
+{ "v": 6, "kanji": "値", "reading": "ね", "gloss": "price",
+  "radical": { "glyph": "亻", "name": "にんべん", "en": "person" }, "strokes": 10,
+  "nari": { "category": "形声", "category_ruby": "形声[けいせい]",
+            "meaning_part": { "glyph": "亻", "kana": "ひと" },
+            "sound_part": { "glyph": "直", "kana": "チョク" }, "text": "" },
+  "on": ["チ"], "kun": ["ね", "あたい"],
+  "words": [ { "plain": "値下げ", "kana": "ねさげ", "ruby": "値下[ねさ]げ", "en": "price cut" } ] }
+```
+
+`meaning_part`/`sound_part` are set only for a plain 形声 kanji; otherwise they are `null` and `text` holds the なりたち sentence (ruby markup, English mixed in). An empty `on` or `kun` list means that reading is not shown. `ruby` is the word with furigana; `plain` and `kana` are the fallback. The same object is in the Anki Note field on each `<div class="km-item" data-kanji="…">` (HTML-escaped JSON, with `[` `]` written as `&#91;` `&#93;` so Anki's furigana filter leaves it alone), so a card read live from AnkiDroid has the same data.
+
