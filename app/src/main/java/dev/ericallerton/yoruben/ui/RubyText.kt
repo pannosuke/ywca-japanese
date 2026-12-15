@@ -13,7 +13,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -21,9 +23,16 @@ import androidx.compose.ui.unit.sp
 import dev.ericallerton.yoruben.core.Ruby
 
 @Composable
-fun MaybeRuby(text: String, style: TextStyle, known: Set<Char>, modifier: Modifier = Modifier) {
+fun MaybeRuby(
+    text: String,
+    style: TextStyle,
+    known: Set<Char>,
+    modifier: Modifier = Modifier,
+    readingSize: TextUnit = 11.sp,
+    readingColor: Color? = null,
+) {
     if ('[' in text || Ruby.bareKanji(text, known).isNotEmpty()) {
-        RubyText(text, style, known, modifier)
+        RubyText(text, style, known, modifier, readingSize, readingColor)
     } else {
         Text(text, style = style, modifier = modifier)
     }
@@ -35,9 +44,13 @@ fun RubyText(
     style: TextStyle,
     known: Set<Char>,
     modifier: Modifier = Modifier,
+    readingSize: TextUnit = 11.sp,
+    readingColor: Color? = null,
 ) {
     val words = Ruby.words(markup, known)
-    val reading = MaterialTheme.colorScheme.onSurfaceVariant
+    val reading = readingColor ?: MaterialTheme.colorScheme.onSurfaceVariant
+    val readingLine = if (readingSize == 11.sp) 13.sp else (readingSize.value * 13f / 11f).sp
+    val readingGap = if (readingSize == 11.sp) 13.dp else (readingSize.value * 13f / 11f).dp
     FlowRow(
         modifier = modifier,
         horizontalArrangement = Arrangement.spacedBy(0.dp),
@@ -51,8 +64,8 @@ fun RubyText(
                             Text(
                                 piece.reading,
                                 fontFamily = Jp,
-                                fontSize = 11.sp,
-                                lineHeight = 13.sp,
+                                fontSize = readingSize,
+                                lineHeight = readingLine,
                                 color = reading,
                                 textAlign = TextAlign.Center,
                                 softWrap = false,
@@ -60,7 +73,7 @@ fun RubyText(
                                 maxLines = 1,
                             )
                         } else {
-                            Spacer(Modifier.height(13.dp))
+                            Spacer(Modifier.height(readingGap))
                         }
                         Text(
                             piece.base,

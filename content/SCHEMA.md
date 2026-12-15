@@ -67,7 +67,7 @@ The offline copy of the active YWCA deck: the notes Anki is studying, not the su
 
 ### deck.json `kanji_section` (v18, optional)
 
-Each card with kanji may carry `kanji_section`: `{ "intro": "", "items": [ … ] }`. The shipped app (v0.5.4) ignores it and keeps parsing `note`. One item per kanji, in word order:
+Each card with kanji may carry `kanji_section`: `{ "intro": "", "items": [ … ] }`. The review back shows these items as cards. `note` stays the class note plus the older HTML, which the app still reads when `kanji_section` is missing. One item per kanji, in word order:
 
 ```json
 { "v": 6, "kanji": "値", "reading": "ね", "gloss": "price",

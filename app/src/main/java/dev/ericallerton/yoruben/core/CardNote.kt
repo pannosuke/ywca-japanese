@@ -1,5 +1,8 @@
 package dev.ericallerton.yoruben.core
 
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+
 data class KanjiMnemonic(
     val kanji: String,
     val parts: String,
@@ -7,22 +10,68 @@ data class KanjiMnemonic(
     val japanese: String,
 )
 
+@Serializable
+data class KanjiPart(val glyph: String, val kana: String)
+
+@Serializable
+data class KanjiRadical(val glyph: String, val name: String, val en: String)
+
+@Serializable
+data class KanjiNari(
+    val category: String,
+    @SerialName("category_ruby") val categoryRuby: String,
+    @SerialName("meaning_part") val meaningPart: KanjiPart? = null,
+    @SerialName("sound_part") val soundPart: KanjiPart? = null,
+    val text: String = "",
+)
+
+@Serializable
+data class KanjiWord(
+    val plain: String,
+    val kana: String,
+    val ruby: String = "",
+    val en: String = "",
+)
+
+@Serializable
+data class KanjiEntry(
+    val v: Int = 6,
+    val kanji: String,
+    val reading: String = "",
+    val gloss: String = "",
+    val radical: KanjiRadical,
+    val strokes: Int = 0,
+    val nari: KanjiNari,
+    val on: List<String> = emptyList(),
+    val kun: List<String> = emptyList(),
+    val words: List<KanjiWord> = emptyList(),
+)
+
+@Serializable
+data class KanjiSection(
+    val intro: String = "",
+    val items: List<KanjiEntry> = emptyList(),
+)
+
 data class CardNote(
     val prose: String,
     val intro: String,
     val items: List<KanjiMnemonic>,
+    val entries: List<KanjiEntry> = emptyList(),
 ) {
-    val hasKanji: Boolean get() = intro.isNotBlank() || items.isNotEmpty()
+    val hasKanji: Boolean get() = intro.isNotBlank() || items.isNotEmpty() || entries.isNotEmpty()
 }
 
 object CardNotes {
     private val opener = Regex("""<(div|span) class="(km-k|km-parts|km-en|km-ja)">""")
+    private val dataKanji = Regex("""<div class="km-item" data-kanji="([^"]*)"""")
 
     fun parse(raw: String): CardNote {
         val start = raw.indexOf("<div class=\"kanji-mnemonic\">")
         val prose = clean(if (start < 0) raw else raw.substring(0, start))
         if (start < 0) return CardNote(prose, "", emptyList())
         val html = raw.substring(start)
+        val entries = structured(html)
         val items = mutableListOf<KanjiMnemonic>()
         var intro = ""
         var kanji = ""
@@ -53,7 +102,19 @@ object CardNotes {
             }
         }
         flush()
-        return CardNote(prose, intro, items)
+        return CardNote(prose, intro, items, entries)
+    }
+
+    private fun structured(html: String): List<KanjiEntry> {
+        val found = dataKanji.findAll(html).toList()
+        if (found.isEmpty()) return emptyList()
+        val parsed = mutableListOf<KanjiEntry>()
+        for (match in found) {
+            val json = unescape(match.groupValues[1])
+            val entry = runCatching { StudyJson.decodeFromString<KanjiEntry>(json) }.getOrNull() ?: return emptyList()
+            parsed += entry
+        }
+        return parsed
     }
 
     private fun pieces(html: String): List<Pair<String, String>> {

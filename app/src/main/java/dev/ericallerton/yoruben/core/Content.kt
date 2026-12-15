@@ -209,6 +209,7 @@ data class DeckCard(
     val sentence: String = "",
     @SerialName("sentence_en") val sentenceEn: String = "",
     val note: String = "",
+    @SerialName("kanji_section") val kanjiSection: KanjiSection? = null,
 )
 
 @Serializable

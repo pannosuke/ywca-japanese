@@ -46,6 +46,7 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import dev.ericallerton.yoruben.core.KanjiEntry
 import dev.ericallerton.yoruben.core.KanjiMnemonic
 
 data class HomeUi(val date: String, val sections: List<Pair<String, String>>)
@@ -65,6 +66,7 @@ data class ReviewUi(
     val cardNote: String = "",
     val kanjiIntro: String = "",
     val kanji: List<KanjiMnemonic> = emptyList(),
+    val kanjiEntries: List<KanjiEntry> = emptyList(),
 )
 
 data class QuizUi(
@@ -245,7 +247,7 @@ fun ReviewScreen(
                             Spacer(Modifier.height(8.dp))
                         }
                     }
-                    if (ui.kanjiIntro.isNotBlank() || ui.kanji.isNotEmpty()) {
+                    if (ui.kanjiIntro.isNotBlank() || ui.kanji.isNotEmpty() || ui.kanjiEntries.isNotEmpty()) {
                         Spacer(Modifier.height(12.dp))
                         SectionRule("かんじ", known)
                         Spacer(Modifier.height(12.dp))
@@ -253,26 +255,30 @@ fun ReviewScreen(
                             Spacer(Modifier.height(8.dp))
                             NoteLine(ui.kanjiIntro, MaterialTheme.typography.bodyMedium, known)
                         }
-                        ui.kanji.forEach { bit ->
-                            Spacer(Modifier.height(18.dp))
-                            if (bit.kanji.isNotBlank()) {
-                                NoteLine(bit.kanji, MaterialTheme.typography.titleLarge, known)
-                                Spacer(Modifier.height(6.dp))
+                        if (ui.kanjiEntries.isNotEmpty()) {
+                            ui.kanjiEntries.forEachIndexed { index, entry ->
+                                if (index > 0) Spacer(Modifier.height(12.dp))
+                                KanjiCard(entry, known)
                             }
-                            if (bit.parts.isNotBlank()) {
-                                NoteLine(
-                                    bit.parts,
-                                    MaterialTheme.typography.bodyMedium.copy(color = MaterialTheme.colorScheme.onSurfaceVariant),
-                                    known,
-                                )
-                                Spacer(Modifier.height(6.dp))
-                            }
-                            if (bit.english.isNotBlank()) {
-                                NoteLine(bit.english, MaterialTheme.typography.bodyMedium, known)
-                                Spacer(Modifier.height(6.dp))
-                            }
-                            if (bit.japanese.isNotBlank()) {
-                                NoteLine(bit.japanese, MaterialTheme.typography.bodyLarge, known)
+                        } else {
+                            val quiet = MaterialTheme.typography.bodyMedium.copy(color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            ui.kanji.forEach { bit ->
+                                Spacer(Modifier.height(18.dp))
+                                if (bit.kanji.isNotBlank()) {
+                                    NoteLine(bit.kanji, MaterialTheme.typography.titleLarge, known)
+                                    Spacer(Modifier.height(6.dp))
+                                }
+                                bit.parts.lines().filter { it.isNotBlank() }.forEach { line ->
+                                    NoteLine(line, quiet, known)
+                                    Spacer(Modifier.height(4.dp))
+                                }
+                                bit.english.lines().filter { it.isNotBlank() }.forEach { line ->
+                                    NoteLine(line, MaterialTheme.typography.bodyMedium, known)
+                                    Spacer(Modifier.height(4.dp))
+                                }
+                                if (bit.japanese.isNotBlank()) {
+                                    NoteLine(bit.japanese, MaterialTheme.typography.bodyLarge, known)
+                                }
                             }
                         }
                     }
@@ -821,7 +827,7 @@ private fun Hairline() {
 }
 
 @Composable
-private fun SectionRule(label: String, known: Set<Char>) {
+internal fun SectionRule(label: String, known: Set<Char>) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
         HorizontalDivider(Modifier.weight(1f), 1.dp, MaterialTheme.colorScheme.outline)
         MaybeRuby(

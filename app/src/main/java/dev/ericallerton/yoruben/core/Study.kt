@@ -89,6 +89,7 @@ data class StudyCard(
     val noteId: Long = -1,
     val ord: Int = 0,
     val fromAnki: Boolean = false,
+    val kanjiSection: KanjiSection? = null,
 )
 
 data class Question(
@@ -693,4 +694,7 @@ private val nakattaForm = ConjForm(
     promptRuby = "じしょけい を なかった に",
 )
 
-private fun DeckCard.toCard() = StudyCard(id, lessonId, word, definition, meaning, sentence, sentenceEn, note)
+private fun DeckCard.toCard() = StudyCard(
+    id, lessonId, word, definition, meaning, sentence, sentenceEn, note,
+    kanjiSection = kanjiSection,
+)
