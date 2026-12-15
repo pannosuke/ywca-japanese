@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "kenken-kaze",
+  "level": 1,
+  "title_ruby": "ケンケンの かぜ",
+  "lesson_id": "2026-12-11",
+  "body_ruby": "ふゆの あさ、ケンケンは さむそうでした。「あたまが いたい。」ケンケンは かぜを ひきました。エリックは「どうしたんですか。」と ききました。ケンケンは「ねむい。」と いいました。しげこは しんぱいそうな かおです。「あたたかい おかゆを つくりましょうか。」「おねがいします！」すこしあと、おいしそうな おかゆが できました。ケンケンは おいしそうに ぜんぶ たべて、ねました。あしたは げんきに なりそうです。",
+  "questions": [
+    {
+      "id": "kk1",
+      "prompt_ruby": "ケンケンは どうしましたか。",
+      "choices": [
+        {
+          "ruby": "かぜを ひきました",
+          "correct": true
+        },
+        {
+          "ruby": "ケーキを つくりました",
+          "correct": false
+        },
+        {
+          "ruby": "ようちえんへ いきました",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "kk2",
+      "prompt_ruby": "しげこは なにを つくりましょうかと いいましたか。",
+      "choices": [
+        {
+          "ruby": "おかゆ",
+          "correct": true
+        },
+        {
+          "ruby": "ケーキ",
+          "correct": false
+        },
+        {
+          "ruby": "ラーメン",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "kk3",
+      "prompt_ruby": "おかゆは どんな ようすでしたか。",
+      "choices": [
+        {
+          "ruby": "おいしそう",
+          "correct": true
+        },
+        {
+          "ruby": "まずそう",
+          "correct": false
+        },
+        {
+          "ruby": "さむそう",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "kk4",
+      "prompt_ruby": "あしたの ケンケンは どう なりそうですか。",
+      "choices": [
+        {
+          "ruby": "げんきに なりそう",
+          "correct": true
+        },
+        {
+          "ruby": "もっと かなしそう",
+          "correct": false
+        },
+        {
+          "ruby": "いそがしそう",
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

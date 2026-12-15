@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "id": "hw117-result",
+  "worksheet_id": "hw117",
+  "date": "2026-12-11",
+  "teacher_id": "ouchi",
+  "title_ruby": "しゅくだい おいしそう！",
+  "note": "No.117 homework (12/11 Ouchi, not teacher-marked yet). Graded by Grok Bot: 12/13. Miss: だれが つりましたか → 作[つく]りましたか (dropped く; the printed dialogue shows 作[つく]りました). All nine picture answers use the adjective + そう pattern correctly (いたそう, ねむそう, らくそう, はやそう, しあわせそう, まずそう, さむそう, いそがしそう, かなしそう). Polish, not deducted: the instruction asked for 〜そうです sentences and all nine are missing です; the running grandfather is げんきそうです in class (はやそう also works).",
+  "correct": 12,
+  "total": 13,
+  "items": [
+    {
+      "id": "hw117-1a",
+      "prompt_ruby": "みんな: ____！",
+      "expected": "かんぱい",
+      "answer": "かんぱい",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw117-1b",
+      "prompt_ruby": "C: わあ、____。",
+      "expected": "おいしそう",
+      "answer": "おいしそう",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw117-1c",
+      "prompt_ruby": "C: この ケーキ、だれが ____。",
+      "expected": "作[つく]りましたか",
+      "answer": "つりましたか",
+      "correct": false,
+      "error_type": "dropped く",
+      "verb_id": ""
+    },
+    {
+      "id": "hw117-1d",
+      "prompt_ruby": "C: ____！",
+      "expected": "すごーい",
+      "answer": "すごーい",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw117-2a",
+      "prompt_ruby": "① (あたまが いたい ひと)",
+      "expected": "あたまが いたそうです",
+      "answer": "あたまが いたそう",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw117-2b",
+      "prompt_ruby": "② (ねむい ひと)",
+      "expected": "ねむそうです",
+      "answer": "ねむそう",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw117-2c",
+      "prompt_ruby": "③ (ハンモックの ひと)",
+      "expected": "らくそうです",
+      "answer": "らくそう",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw117-2d",
+      "prompt_ruby": "④ (はしる おじいさん)",
+      "expected": "げんきそうです",
+      "answer": "はやそう",
+      "correct": true,
+      "error_type": "alternate answer",
+      "verb_id": ""
+    },
+    {
+      "id": "hw117-2e",
+      "prompt_ruby": "⑤ (けっこんしき)",
+      "expected": "しあわせそうです",
+      "answer": "しあわせそう",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw117-2f",
+      "prompt_ruby": "⑥ (まずい ごはん)",
+      "expected": "まずそうです",
+      "answer": "まずそう",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw117-2g",
+      "prompt_ruby": "⑦ (ふるえる ひと)",
+      "expected": "さむそうです",
+      "answer": "さむそう",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw117-2h",
+      "prompt_ruby": "⑧ (でんわが たくさん)",
+      "expected": "いそがしそうです",
+      "answer": "いそがしそう",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw117-2i",
+      "prompt_ruby": "⑨ (なく ひと)",
+      "expected": "かなしそうです",
+      "answer": "かなしそう",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    }
+  ]
+}

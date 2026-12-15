@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "id": "no117-sou",
+  "date": "2026-12-11",
+  "teacher_id": "ouchi",
+  "title_ruby": "〜そうです",
+  "lesson_id": "2026-12-11",
+  "items": [
+    {
+      "id": "sou-1",
+      "prompt_ruby": "この ケーキ、おいしい → おいし____です。",
+      "expected": "そう",
+      "accept": [
+        "そう",
+        "おいしそう"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "sou-2",
+      "prompt_ruby": "さむい → ____です。",
+      "expected": "さむそう",
+      "accept": [
+        "さむそう",
+        "さむそうです"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "sou-3",
+      "prompt_ruby": "いいです → ____そうです。",
+      "expected": "よさ",
+      "accept": [
+        "よさ"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "sou-4",
+      "prompt_ruby": "おいしくない → おいしく____そうです。",
+      "expected": "なさ",
+      "accept": [
+        "なさ"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "sou-5",
+      "prompt_ruby": "しあわせです → しあわせ____です。",
+      "expected": "そう",
+      "accept": [
+        "そう",
+        "しあわせそう"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "sou-6",
+      "prompt_ruby": "ひまです → ____です。",
+      "expected": "ひまそう",
+      "accept": [
+        "ひまそう",
+        "ひまそうです"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "sou-7",
+      "prompt_ruby": "あめが ふります → あめが ____です。",
+      "expected": "ふりそう",
+      "accept": [
+        "ふりそう",
+        "ふりそうです"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "sou-8",
+      "prompt_ruby": "ぼうしが とびます → ぼうしが ____です。",
+      "expected": "とびそう",
+      "accept": [
+        "とびそう",
+        "とびそうです"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "sou-9",
+      "prompt_ruby": "木[き]が 倒[たお]れます → 木[き]が ____です。",
+      "expected": "倒[たお]れそう",
+      "accept": [
+        "倒[たお]れそう",
+        "たおれそう",
+        "倒れそう",
+        "たおれそうです"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "sou-10",
+      "prompt_ruby": "おいしそう____ ケーキです。(before a noun)",
+      "expected": "な",
+      "accept": [
+        "な"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "id": "hw117",
+  "date": "2026-12-11",
+  "teacher_id": "ouchi",
+  "title_ruby": "しゅくだい おいしそう！",
+  "lesson_id": "2026-12-11",
+  "items": [
+    {
+      "id": "hw117-1a",
+      "prompt_ruby": "みんな: ____！",
+      "expected": "かんぱい",
+      "accept": [
+        "かんぱい"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw117-1b",
+      "prompt_ruby": "C: わあ、____。",
+      "expected": "おいしそう",
+      "accept": [
+        "おいしそう",
+        "おいしそうです"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw117-1c",
+      "prompt_ruby": "C: この ケーキ、だれが ____。",
+      "expected": "作[つく]りましたか",
+      "accept": [
+        "作[つく]りましたか",
+        "つくりましたか"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank",
+      "explain_ruby": "作[つく]ります の「つく」を わすれない。",
+      "explain_en": "Dropped the く: つくりました (not つりました). Copy the furigana on the sheet: 作[つく]りました."
+    },
+    {
+      "id": "hw117-1d",
+      "prompt_ruby": "C: ____！",
+      "expected": "すごーい",
+      "accept": [
+        "すごーい",
+        "すごい",
+        "すごーーい"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw117-2a",
+      "prompt_ruby": "① (あたまが いたい ひと)",
+      "expected": "あたまが いたそうです",
+      "accept": [
+        "あたまが いたそうです",
+        "あたまが いたそう",
+        "あたまがいたそうです"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw117-2b",
+      "prompt_ruby": "② (ねむい ひと)",
+      "expected": "ねむそうです",
+      "accept": [
+        "ねむそうです",
+        "ねむそう"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw117-2c",
+      "prompt_ruby": "③ (ハンモックの ひと)",
+      "expected": "らくそうです",
+      "accept": [
+        "らくそうです",
+        "らくそう",
+        "きもちよさそうです"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw117-2d",
+      "prompt_ruby": "④ (はしる おじいさん)",
+      "expected": "げんきそうです",
+      "accept": [
+        "げんきそうです",
+        "はやそうです",
+        "げんきそう",
+        "はやそう"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw117-2e",
+      "prompt_ruby": "⑤ (けっこんしき)",
+      "expected": "しあわせそうです",
+      "accept": [
+        "しあわせそうです",
+        "しあわせそう"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw117-2f",
+      "prompt_ruby": "⑥ (まずい ごはん)",
+      "expected": "まずそうです",
+      "accept": [
+        "まずそうです",
+        "まずそう"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw117-2g",
+      "prompt_ruby": "⑦ (ふるえる ひと)",
+      "expected": "さむそうです",
+      "accept": [
+        "さむそうです",
+        "さむそう"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw117-2h",
+      "prompt_ruby": "⑧ (でんわが たくさん)",
+      "expected": "いそがしそうです",
+      "accept": [
+        "いそがしそうです",
+        "いそがしそう"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw117-2i",
+      "prompt_ruby": "⑨ (なく ひと)",
+      "expected": "かなしそうです",
+      "accept": [
+        "かなしそうです",
+        "かなしそう"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    }
+  ]
+}
