@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.5
+
+`versionCode` is 11, so Obtainium can replace 0.5.4 in place. Package name stays `dev.ericallerton.yoruben`. The release is signed with the same keystore as 0.5.4.
+
+- The review back shows one card per kanji. Each card lines up the radical, how the character is built, the on and kun readings, and example words. Furigana stays on. An older note still shows, one line at a time.
+
 ## 0.5.4
 
 Not tagged in this pull request. `versionCode` is 10, so Obtainium can replace 0.5.3 in place. Package name stays `dev.ericallerton.yoruben`. The release is signed with the same keystore as 0.5.3.

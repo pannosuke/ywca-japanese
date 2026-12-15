@@ -199,6 +199,8 @@ class AppModel(app: Application) : AndroidViewModel(app) {
             )
         } else null
         val parsed = CardNotes.parse(card?.note.orEmpty())
+        val kanjiEntries = parsed.entries.ifEmpty { card?.kanjiSection?.items.orEmpty() }
+        val kanjiIntro = parsed.intro.ifBlank { card?.kanjiSection?.intro.orEmpty() }
         return ReviewUi(
             counter = if (card == null) "" else "${reviewAt + 1} of ${queue.size} · $reviewSource",
             word = card?.word.orEmpty(),
@@ -212,8 +214,9 @@ class AppModel(app: Application) : AndroidViewModel(app) {
             summary = summary,
             status = reviewNote,
             cardNote = parsed.prose,
-            kanjiIntro = parsed.intro,
+            kanjiIntro = kanjiIntro,
             kanji = parsed.items,
+            kanjiEntries = kanjiEntries,
         )
     }
 

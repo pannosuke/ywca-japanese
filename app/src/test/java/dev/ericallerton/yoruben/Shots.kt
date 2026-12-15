@@ -1,12 +1,21 @@
 package dev.ericallerton.yoruben
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
 import app.cash.paparazzi.DeviceConfig
 import app.cash.paparazzi.Paparazzi
-import dev.ericallerton.yoruben.core.CardNotes
 import dev.ericallerton.yoruben.core.Conjugator
 import dev.ericallerton.yoruben.core.StudyContent
 import dev.ericallerton.yoruben.core.VerbGroup
 import java.io.File
+import dev.ericallerton.yoruben.ui.KanjiCard
 import dev.ericallerton.yoruben.ui.DrillScreen
 import dev.ericallerton.yoruben.ui.DrillUi
 import dev.ericallerton.yoruben.ui.HomeScreen
@@ -16,6 +25,7 @@ import dev.ericallerton.yoruben.ui.QuizUi
 import dev.ericallerton.yoruben.ui.ReadQuestion
 import dev.ericallerton.yoruben.ui.ReadScreen
 import dev.ericallerton.yoruben.ui.ReadUi
+import dev.ericallerton.yoruben.ui.SectionRule
 import dev.ericallerton.yoruben.ui.ReviewScreen
 import dev.ericallerton.yoruben.ui.ReviewUi
 import dev.ericallerton.yoruben.ui.StatBlock
@@ -48,32 +58,26 @@ class Shots {
         )
     }
 
-    @Test fun reviewKanji() = shot("review-kanji") {
-        val card = StudyContent.load(File("content")).deck.cards.first { it.word.startsWith("生活") }
-        val note = CardNotes.parse(card.note)
-        ReviewScreen(
-            ReviewUi(
-                counter = "3 of 18 · On this phone",
-                word = card.word,
-                revealed = true,
-                meaning = card.meaning,
-                definition = card.definition,
-                sentence = card.sentence,
-                sentenceEn = card.sentenceEn,
-                empty = null,
-                offerSaved = false,
-                summary = null,
-                status = "",
-                cardNote = note.prose,
-                kanjiIntro = note.intro,
-                kanji = note.items,
-            ),
-            known = emptySet(),
-            onClose = {},
-            onReveal = {},
-            onGrade = {},
-            onSaved = {},
-        )
+    @Test fun reviewKanji() = nedanShot("review-kanji", dark = false)
+
+    @Test fun reviewKanjiDark() = nedanShot("review-kanji-dark", dark = true)
+
+    private fun nedanShot(name: String, dark: Boolean) = shot(name, dark) {
+        val card = StudyContent.load(File("content")).deck.cards.first { it.word.startsWith("値段") }
+        val entries = card.kanjiSection?.items.orEmpty()
+        Column(
+            Modifier
+                .fillMaxSize()
+                .background(MaterialTheme.colorScheme.background)
+                .padding(horizontal = 24.dp, vertical = 16.dp),
+        ) {
+            SectionRule("かんじ", emptySet())
+            Spacer(Modifier.height(12.dp))
+            entries.forEachIndexed { index, entry ->
+                if (index > 0) Spacer(Modifier.height(12.dp))
+                KanjiCard(entry, emptySet())
+            }
+        }
     }
 
     @Test fun review() = shot("review") {
@@ -288,9 +292,13 @@ class Shots {
         score = if (checked) "0 of 1" else null,
     )
 
-    private fun shot(name: String, content: @androidx.compose.runtime.Composable () -> Unit) {
+    private fun shot(
+        name: String,
+        dark: Boolean = false,
+        content: @androidx.compose.runtime.Composable () -> Unit,
+    ) {
         paparazzi.snapshot(name) {
-            YorubenTheme(dark = false) { content() }
+            YorubenTheme(dark = dark) { content() }
         }
     }
 

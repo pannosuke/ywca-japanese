@@ -6,6 +6,7 @@ import dev.ericallerton.yoruben.core.Conjugator
 import dev.ericallerton.yoruben.core.ContentChecks
 import dev.ericallerton.yoruben.core.Fsrs
 import dev.ericallerton.yoruben.core.FsrsCard
+import dev.ericallerton.yoruben.core.KanjiEntry
 import dev.ericallerton.yoruben.core.ProgressFile
 import dev.ericallerton.yoruben.core.Question
 import dev.ericallerton.yoruben.core.QuizRequest
@@ -13,6 +14,7 @@ import dev.ericallerton.yoruben.core.QuizSession
 import dev.ericallerton.yoruben.core.Ruby
 import dev.ericallerton.yoruben.core.Study
 import dev.ericallerton.yoruben.core.StudyContent
+import dev.ericallerton.yoruben.core.StudyJson
 import dev.ericallerton.yoruben.core.VerbGroup
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -393,6 +395,54 @@ class StudyTest {
         val hostile = CardNotes.parse("メモ <script>alert(1)</script><!--hide-->&amp; ok")
         assertEquals("メモ & ok", hostile.prose)
         assertFalse("<" in hostile.prose)
+        withMnemonic.forEach { card ->
+            val section = card.kanjiSection
+            assertTrue(card.id, section != null)
+            val unique = card.word.filter { Ruby.isKanji(it) }.toSet()
+            assertEquals(card.id, unique.size, section!!.items.size)
+            section.items.forEach { item ->
+                assertTrue(card.id + item.kanji, item.radical.glyph.isNotBlank() && item.strokes > 0)
+                assertTrue(card.id + item.kanji, item.on.isNotEmpty() || item.kun.isNotEmpty())
+                assertTrue(card.id + item.kanji, item.words.isNotEmpty())
+                item.words.forEach { word ->
+                    assertTrue(card.id + word.ruby, Ruby.bareKanji(word.ruby).isEmpty())
+                }
+            }
+        }
+        val price = content.deck.cards.first { it.word.startsWith("値段") }
+        val atai = price.kanjiSection!!.items[0]
+        assertEquals("値", atai.kanji)
+        assertEquals("ね", atai.reading)
+        assertEquals("亻", atai.nari.meaningPart!!.glyph)
+        assertEquals("チョク", atai.nari.soundPart!!.kana)
+        assertEquals(listOf("ね", "あたい"), atai.kun)
+        assertEquals(emptyList<String>(), price.kanjiSection!!.items[1].kun)
+    }
+
+    @Test
+    fun v6NoteParsesStructuredKanjiAndKeepsLegacyItems() {
+        val card = content.deck.cards.first { it.word.startsWith("値段") }
+        val items = card.kanjiSection!!.items
+        var index = 0
+        val injected = Regex("""<div class="km-item">""").replace(card.note) {
+            val json = htmlEscape(StudyJson.encodeToString(KanjiEntry.serializer(), items[index++]))
+            """<div class="km-item" data-kanji="$json">"""
+        }
+        val parsed = CardNotes.parse(injected)
+        assertEquals(2, parsed.entries.size)
+        assertEquals(listOf("ダン"), parsed.entries[1].on)
+        assertEquals("値", parsed.entries[0].kanji)
+        assertEquals("値下[ねさ]げ", parsed.entries[0].words[0].ruby)
+        assertEquals(2, parsed.items.size)
+        parsed.items.forEach { item ->
+            listOf(item.kanji, item.parts, item.english, item.japanese).forEach { line ->
+                assertFalse(line, "<" in line)
+            }
+        }
+        val broken = card.note.replace("<div class=\"km-item\">", "<div class=\"km-item\" data-kanji=\"{nope}\">")
+        val failed = CardNotes.parse(broken)
+        assertTrue(failed.entries.isEmpty())
+        assertEquals(2, failed.items.size)
     }
 
     @Test
@@ -443,6 +493,14 @@ class StudyTest {
         val te = (0 until 80).map { study.nextDrill(it.toLong(), "te")!!.formId }.toSet()
         assertEquals(setOf("te", "te_kudasai"), te)
     }
+
+    private fun htmlEscape(raw: String): String = raw
+        .replace("&", "&amp;")
+        .replace("\"", "&quot;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+        .replace("[", "&#91;")
+        .replace("]", "&#93;")
 
     private fun dev.ericallerton.yoruben.core.DeckCard.toPublic() =
         dev.ericallerton.yoruben.core.Study(content, ProgressFile()).dueLocal(0L, 500)
