@@ -333,7 +333,7 @@ class StudyTest {
 
     @Test
     fun deckNotesMatchTheKanjiExport() {
-        assertEquals(93, content.deck.cards.size)
+        assertEquals(94, content.deck.cards.size)
         assertTrue(content.deck.cards.all { it.definition.isNotBlank() && it.meaning.isNotBlank() })
         val words = content.deck.cards.map { it.word }.toSet()
         assertTrue(words.containsAll(listOf("旅行[りょこう]", "降[お]ります", "狭[せま]い", "会話[かいわ]", "厚[あつ]い", "薄[うす]い")))
