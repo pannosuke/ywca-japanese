@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "class-2026-12-15",
+  "lesson_id": "2026-12-15",
+  "title_ruby": "Vて みます・おすすめ",
+  "items": [
+    {
+      "id": "q1",
+      "kind": "choose_form",
+      "prompt_ruby": "たべます → たべて ____。",
+      "answer": "みます",
+      "choices": [
+        "みます",
+        "みますて",
+        "みます です",
+        "みる ます"
+      ]
+    },
+    {
+      "id": "q2",
+      "kind": "choose_form",
+      "prompt_ruby": "よみます → ____ みて ください。",
+      "answer": "よんで",
+      "choices": [
+        "よんで",
+        "よみて",
+        "よんでて",
+        "よむて"
+      ]
+    },
+    {
+      "id": "q3",
+      "kind": "choose_form",
+      "prompt_ruby": "のみます → ____ みます。",
+      "answer": "のんで",
+      "choices": [
+        "のんで",
+        "のみて",
+        "のむて",
+        "のんでて"
+      ]
+    },
+    {
+      "id": "q4",
+      "kind": "choose_form",
+      "prompt_ruby": "____、たべて みて ください。(If you like)",
+      "answer": "よかったら",
+      "choices": [
+        "よかったら",
+        "よかった",
+        "よかったです",
+        "よかったり"
+      ]
+    },
+    {
+      "id": "q5",
+      "kind": "word_to_meaning",
+      "prompt_ruby": "よかったら",
+      "answer": "if you like",
+      "choices": [
+        "if you like",
+        "too bad",
+        "for the first time",
+        "next time"
+      ]
+    },
+    {
+      "id": "q6",
+      "kind": "meaning_to_word",
+      "prompt_ruby": "sweet bean jelly (yōkan)",
+      "answer": "ようかん",
+      "choices": [
+        "ようかん",
+        "たいやき",
+        "コーヒー",
+        "タコス"
+      ]
+    },
+    {
+      "id": "q7",
+      "kind": "word_to_meaning",
+      "prompt_ruby": "おすすめ",
+      "answer": "recommendation",
+      "choices": [
+        "recommendation",
+        "stress relief",
+        "music",
+        "drink"
+      ]
+    },
+    {
+      "id": "q8",
+      "kind": "meaning_to_word",
+      "prompt_ruby": "sweet (taste)",
+      "answer": "あまい",
+      "choices": [
+        "あまい",
+        "からい",
+        "しょっぱい",
+        "にがい"
+      ]
+    },
+    {
+      "id": "q9",
+      "kind": "choose_form",
+      "prompt_ruby": "A: よかったら、きいて みて ください。B: そうですか。じゃあ、きいて ____。",
+      "answer": "みます",
+      "choices": [
+        "みます",
+        "みました",
+        "みて ください",
+        "みませんか ください"
+      ]
+    },
+    {
+      "id": "q10",
+      "kind": "word_to_meaning",
+      "prompt_ruby": "ストレスかいしょう",
+      "answer": "stress relief",
+      "choices": [
+        "stress relief",
+        "recommendation",
+        "first time",
+        "guest"
+      ]
+    }
+  ]
+}
