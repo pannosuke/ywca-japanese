@@ -4620,6 +4620,237 @@
       "sentence_ruby": "",
       "sentence_en": "",
       "note": "word bank (known); No.117"
+    },
+    {
+      "id": "よかったら",
+      "lesson_id": "2026-12-15",
+      "ruby": "よかったら",
+      "kana": "よかったら",
+      "gloss_ja": "あいてに なにかを すすめる とき、「いやなら いいですよ」と いう やさしい きもちで つかう ことば。「もし いいと おもったら」と いう いみ。",
+      "gloss_en": "if you like; if it's OK with you (a soft way to offer or suggest something)",
+      "sentence_ruby": "しげこが ようかんを くれました。「よかったら、食[た]べて みて ください。」「ありがとうございます。じゃあ、食[た]べて みます。」",
+      "sentence_en": "Shigeko gave me some yōkan. “If you like, please try some.” “Thank you. Then I'll try some.”",
+      "note": "study card; No.100 かいわ highlight + たんご No.100 (1) row 6 highlight"
+    },
+    {
+      "id": "さあ",
+      "lesson_id": "2026-12-15",
+      "ruby": "さあ",
+      "kana": "さあ",
+      "gloss_ja": "あいてに なにかを すすめる ときに いう ことば。「さあ、どうぞ。」",
+      "gloss_en": "come on; here you go",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); No.100 かいわ + たんご (1) row 1"
+    },
+    {
+      "id": "コーヒー",
+      "lesson_id": "2026-12-15",
+      "ruby": "コーヒー",
+      "kana": "コーヒー",
+      "gloss_ja": "コーヒー豆[まめ]から つくる、ちゃいろい のみもの。",
+      "gloss_en": "coffee",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); No.100 かいわ (コーヒーを すすめる)"
+    },
+    {
+      "id": "羊羹",
+      "lesson_id": "2026-12-15",
+      "ruby": "羊羹[ようかん]",
+      "kana": "ようかん",
+      "gloss_ja": "あんこ（あずき）と さとうで つくる、かたい 日[に]本[ほん]の おかし。",
+      "gloss_en": "yōkan; sweet bean jelly",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); No.100 かいわ + たんご (1) row 3"
+    },
+    {
+      "id": "甘い",
+      "lesson_id": "2026-12-15",
+      "ruby": "甘[あま]い",
+      "kana": "あまい",
+      "gloss_ja": "さとうの ような あじ。",
+      "gloss_en": "sweet",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); No.100 かいわ + たんご (1) row 10"
+    },
+    {
+      "id": "おすすめ",
+      "lesson_id": "2026-12-15",
+      "ruby": "おすすめ",
+      "kana": "おすすめ",
+      "gloss_ja": "「これが いいですよ」と、人[ひと]に すすめる もの。",
+      "gloss_en": "recommendation",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); No.100 たんご (2) + れんしゅう おすすめ sheet"
+    },
+    {
+      "id": "すすめる",
+      "lesson_id": "2026-12-15",
+      "ruby": "すすめる",
+      "kana": "すすめる",
+      "gloss_ja": "「どうぞ」「これが いいですよ」と、人[ひと]に いう こと。",
+      "gloss_en": "offer; recommend",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); No.100 たんご (2) row 1"
+    },
+    {
+      "id": "〜てみます",
+      "lesson_id": "2026-12-15",
+      "ruby": "〜て みます",
+      "kana": "〜てみます",
+      "gloss_ja": "した ことが ない ことを、どうか しる ために する。「食[た]べて みます」「読[よ]んで みます」。",
+      "gloss_en": "try doing ~",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); No.100 たんご (1) row 8 + イニシング2 p4"
+    },
+    {
+      "id": "〜てみてください",
+      "lesson_id": "2026-12-15",
+      "ruby": "〜て みて ください",
+      "kana": "〜てみてください",
+      "gloss_ja": "あいてに「ためして ください」と いう ことば。「食[た]べて みて ください」。",
+      "gloss_en": "please try doing ~",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); No.100 かいわ + イニシング2 p4"
+    },
+    {
+      "id": "鯛焼き",
+      "lesson_id": "2026-12-15",
+      "ruby": "鯛焼[たいや]き",
+      "kana": "たいやき",
+      "gloss_ja": "たいの かたちの、あんこが 入[はい]った 日[に]本[ほん]の おかし。",
+      "gloss_en": "taiyaki; fish-shaped cake with sweet bean filling",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); イニシング2 p4 れんしゅう 1"
+    },
+    {
+      "id": "CD",
+      "lesson_id": "2026-12-15",
+      "ruby": "CD",
+      "kana": "シーディー",
+      "gloss_ja": "おんがくが 入[はい]って いる、まるい ディスク。",
+      "gloss_en": "CD",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); イニシング2 p4 れんしゅう 2"
+    },
+    {
+      "id": "いくら",
+      "lesson_id": "2026-12-15",
+      "ruby": "いくら",
+      "kana": "いくら",
+      "gloss_ja": "ねだんを きく ことば。「いくらですか。」",
+      "gloss_en": "how much (price)",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); れんしゅう おすすめ sheet (れい: いくらの おかし)"
+    },
+    {
+      "id": "じゃあ",
+      "lesson_id": "2026-12-15",
+      "ruby": "じゃあ",
+      "kana": "じゃあ",
+      "gloss_ja": "「それでは」の はなしかた。「じゃあ、食[た]べて みます。」",
+      "gloss_en": "then; well then",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); れんしゅう おすすめ sheet"
+    },
+    {
+      "id": "日本",
+      "lesson_id": "2026-12-15",
+      "ruby": "日本[にほん]",
+      "kana": "にほん",
+      "gloss_ja": "わたしたちが 住[す]んで いる 国[くに]。「日[に]本[ほん]の おかし」。",
+      "gloss_en": "Japan",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); No.100 かいわ"
+    },
+    {
+      "id": "本",
+      "lesson_id": "2026-12-15",
+      "ruby": "本[ほん]",
+      "kana": "ほん",
+      "gloss_ja": "字[じ]や えが あって、読[よ]む もの。",
+      "gloss_en": "book",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); しゅくだい No.100 2)① (ほん)"
+    },
+    {
+      "id": "音楽",
+      "lesson_id": "2026-12-15",
+      "ruby": "音楽[おんがく]",
+      "kana": "おんがく",
+      "gloss_ja": "うたや、がっきの おと。",
+      "gloss_en": "music",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); れんしゅう おすすめ sheet ②"
+    },
+    {
+      "id": "飲み物",
+      "lesson_id": "2026-12-15",
+      "ruby": "飲[の]み物[もの]",
+      "kana": "のみもの",
+      "gloss_ja": "おちゃ・コーヒー・ジュースなど、飲[の]む もの。",
+      "gloss_en": "drink; beverage",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); れんしゅう おすすめ sheet ③"
+    },
+    {
+      "id": "アプリ",
+      "lesson_id": "2026-12-15",
+      "ruby": "アプリ",
+      "kana": "アプリ",
+      "gloss_ja": "スマートフォンや パソコンで つかう ソフト。",
+      "gloss_en": "app (smartphone application)",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); れんしゅう おすすめ sheet ④"
+    },
+    {
+      "id": "ストレス解消",
+      "lesson_id": "2026-12-15",
+      "ruby": "ストレス解消[かいしょう]",
+      "kana": "ストレスかいしょう",
+      "gloss_ja": "つかれや いやな きもちを、なくしたり へらしたり する こと。",
+      "gloss_en": "stress relief",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); れんしゅう おすすめ sheet ⑤"
+    },
+    {
+      "id": "タコス",
+      "lesson_id": "2026-12-15",
+      "ruby": "タコス",
+      "kana": "タコス",
+      "gloss_ja": "メキシコの 食[た]べもの。エリックさんの おすすめ（しゅくだい）。",
+      "gloss_en": "tacos",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); しゅくだい No.100 2)②"
+    },
+    {
+      "id": "スリラー",
+      "lesson_id": "2026-12-15",
+      "ruby": "スリラー",
+      "kana": "スリラー",
+      "gloss_ja": "どきどき する、こわい 話[はなし]の 本[ほん]や えいが。",
+      "gloss_en": "thriller",
+      "sentence_ruby": "",
+      "sentence_en": "",
+      "note": "word bank (known); しゅくだい No.100 2)①"
     }
   ]
 }

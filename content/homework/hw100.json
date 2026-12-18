@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "hw100-result",
+  "worksheet_id": "hw100",
+  "date": "2026-12-15",
+  "teacher_id": "tsuji",
+  "title_ruby": "しゅくだい 食[た]べて みて ください",
+  "note": "No.100 homework (12/15 Tsuji, not teacher-marked). Graded by Grok Bot: 11/11. [1] copied the model dialogue correctly (7/7). [2] おすすめ: book \"What Lies Between Us\" (おもしろい スリラーの ほん), food タコス; all four て-forms right (よんで みて ください, よんで みます, たべて みて ください, たべて みます).",
+  "correct": 11,
+  "total": 11,
+  "items": [
+    {
+      "id": "hw100-1a",
+      "prompt_ruby": "A: ____。(コーヒーを すすめる。)",
+      "expected": "さあ、どうぞ",
+      "answer": "さあ、どうぞ",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw100-1b",
+      "prompt_ruby": "B: ありがとうございます。____。",
+      "expected": "いただきます",
+      "answer": "いただきます",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw100-1c",
+      "prompt_ruby": "これは ____。",
+      "expected": "なんですか",
+      "answer": "なんですか",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw100-1d",
+      "prompt_ruby": "A: 「ようかん」です。____？",
+      "expected": "はじめてですか",
+      "answer": "はじめてですか",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw100-1e",
+      "prompt_ruby": "A: にほんの おかしです。____。",
+      "expected": "よかったら、たべて みて ください",
+      "answer": "よかったら、たべて みて ください",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw100-1f",
+      "prompt_ruby": "B: はい、____。",
+      "expected": "いただきます",
+      "answer": "いただきます",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw100-1g",
+      "prompt_ruby": "____。おいしいです。",
+      "expected": "あまいですね",
+      "answer": "あまいですね",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw100-2a1",
+      "prompt_ruby": "① (ほん) よかったら、____ みて ください。",
+      "expected": "よんで",
+      "answer": "よんで",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw100-2a2",
+      "prompt_ruby": "① A: そうですか。じゃあ ____ みます。",
+      "expected": "よんで",
+      "answer": "よんで",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw100-2b1",
+      "prompt_ruby": "② (くにの たべもの) よかったら、____ みて ください。",
+      "expected": "たべて",
+      "answer": "たべて",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    },
+    {
+      "id": "hw100-2b2",
+      "prompt_ruby": "② A: そうですか。じゃあ ____ みます。",
+      "expected": "たべて",
+      "answer": "たべて",
+      "correct": true,
+      "error_type": "",
+      "verb_id": ""
+    }
+  ]
+}

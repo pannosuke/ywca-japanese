@@ -666,6 +666,15 @@
       "gloss_ja": "ざいりょうから あたらしい ものを つくる",
       "gloss_en": "make; cook (つくって)",
       "lesson_id": "2026-12-11"
+    },
+    {
+      "id": "susumeru",
+      "ruby": "すすめる",
+      "kana": "すすめる",
+      "group": "ichidan",
+      "gloss_ja": "「どうぞ」「これが いいですよ」と、人[ひと]に いう",
+      "gloss_en": "offer; recommend (すすめて)",
+      "lesson_id": "2026-12-15"
     }
   ]
 }

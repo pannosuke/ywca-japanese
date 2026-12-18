@@ -1014,6 +1014,63 @@
         "を"
       ],
       "gloss_en": "Catch a cold = かぜを ひきます (✕ かぜが ひきます). Group 1: ひいて・ひかない・ひいた."
+    },
+    {
+      "id": "g-1215-01",
+      "lesson_id": "2026-12-15",
+      "pattern_ruby": "Vて ＋ みます",
+      "cloze_ruby": "たいやきを たべて ____。",
+      "answer": "みます",
+      "accept": [
+        "みます"
+      ],
+      "gloss_en": "Try doing ~ (and see): Vて + みます. たべます → たべて みます. のみます → のんで みます. よみます → よんで みます."
+    },
+    {
+      "id": "g-1215-02",
+      "lesson_id": "2026-12-15",
+      "pattern_ruby": "Vて ＋ みて ください",
+      "cloze_ruby": "よかったら、この ほんを よんで ____。",
+      "answer": "みて ください",
+      "accept": [
+        "みて ください",
+        "みてください"
+      ],
+      "gloss_en": "Please try ~: Vて + みて ください. よかったら、たべて みて ください = If you like, please try eating it."
+    },
+    {
+      "id": "g-1215-03",
+      "lesson_id": "2026-12-15",
+      "pattern_ruby": "じゃあ、Vて みます",
+      "cloze_ruby": "A: よかったら、よんで みて ください。B: そうですか。じゃあ、____ みます。",
+      "answer": "よんで",
+      "accept": [
+        "よんで"
+      ],
+      "gloss_en": "Reply: そうですか。じゃあ、Vて みます = Really? Then I'll try ~. 読む → よんで (not ✕ よみて)."
+    },
+    {
+      "id": "g-1215-04",
+      "lesson_id": "2026-12-15",
+      "pattern_ruby": "よかったら",
+      "cloze_ruby": "____、たべて みて ください。",
+      "answer": "よかったら",
+      "accept": [
+        "よかったら"
+      ],
+      "gloss_en": "If you like / if you want: a soft way to offer something, so the other person doesn't feel pushed."
+    },
+    {
+      "id": "g-1215-05",
+      "lesson_id": "2026-12-15",
+      "pattern_ruby": "Nの おすすめは なんですか",
+      "cloze_ruby": "（ほん）の おすすめは ____ですか。",
+      "answer": "なん",
+      "accept": [
+        "なん",
+        "なに"
+      ],
+      "gloss_en": "Asking for a recommendation: ((N))の おすすめは なんですか。Answer: ____です。おいしいですよ。"
     }
   ]
 }

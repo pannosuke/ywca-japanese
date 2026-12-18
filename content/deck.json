@@ -6556,6 +6556,16 @@
           }
         ]
       }
+    },
+    {
+      "id": "vocab:よかったら",
+      "lesson_id": "2026-12-15",
+      "word": "よかったら",
+      "definition": "あいてに なにかを すすめる とき、「いやなら いいですよ」と いう やさしい きもちで つかう ことば。「もし いいと おもったら」と いう いみ。",
+      "meaning": "if you like; if it's OK with you (a soft way to offer or suggest something)",
+      "sentence": "しげこが ようかんを くれました。「よかったら、食[た]べて みて ください。」「ありがとうございます。じゃあ、食[た]べて みます。」",
+      "sentence_en": "Shigeko gave me some yōkan. “If you like, please try some.” “Thank you. Then I'll try some.”",
+      "note": "「よかったら、〜て みて ください。」「よかったら、〜ませんか。」の ように つかう。あいてに むりを させない、やさしい すすめかた。例[れい]：よかったら、この CDを 聞[き]いて みて ください。"
     }
   ]
 }
