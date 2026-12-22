@@ -675,6 +675,33 @@
       "gloss_ja": "「どうぞ」「これが いいですよ」と、人[ひと]に いう",
       "gloss_en": "offer; recommend (すすめて)",
       "lesson_id": "2026-12-15"
+    },
+    {
+      "id": "naru",
+      "ruby": "なる",
+      "kana": "なる",
+      "group": "godan",
+      "gloss_ja": "まえと ちがう じょうたいに かわる",
+      "gloss_en": "become (なって)",
+      "lesson_id": "2026-12-18"
+    },
+    {
+      "id": "suu",
+      "ruby": "吸[す]う",
+      "kana": "すう",
+      "group": "godan",
+      "gloss_ja": "タバコや くうきを くちから いれる",
+      "gloss_en": "smoke; inhale (すって)",
+      "lesson_id": "2026-12-18"
+    },
+    {
+      "id": "ataru",
+      "ruby": "当[あ]たる",
+      "kana": "あたる",
+      "group": "godan",
+      "gloss_ja": "くじや よそうが せいこう する",
+      "gloss_en": "win (a lottery); hit (あたって)",
+      "lesson_id": "2026-12-18"
     }
   ]
 }

@@ -6566,6 +6566,708 @@
       "sentence": "しげこが ようかんを くれました。「よかったら、食[た]べて みて ください。」「ありがとうございます。じゃあ、食[た]べて みます。」",
       "sentence_en": "Shigeko gave me some yōkan. “If you like, please try some.” “Thank you. Then I'll try some.”",
       "note": "「よかったら、〜て みて ください。」「よかったら、〜ませんか。」の ように つかう。あいてに むりを させない、やさしい すすめかた。例[れい]：よかったら、この CDを 聞[き]いて みて ください。"
+    },
+    {
+      "id": "vocab:暗い",
+      "lesson_id": "2026-12-18",
+      "word": "暗[くら]い",
+      "definition": "ひかりが なくて、よく 見[み]えない ようす。「明[あか]るい」の はんたい。",
+      "meaning": "dark (い-adjective)",
+      "sentence": "冬[ふゆ]の 茨木[いばらき]は、５ 時[じ]に もう 外[そと]が 暗[くら]く なります。",
+      "sentence_en": "In winter in Ibaraki, it already gets dark outside at 5 o'clock.",
+      "note": "い 形容詞[けいようし]： 暗[くら]く なります（✕ 暗[くら]くに なります）。はんたいは 明[あか]るい（bright）。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;暗&quot;,&quot;reading&quot;:&quot;くら&quot;,&quot;gloss&quot;:&quot;dark&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;日&quot;,&quot;name&quot;:&quot;ひへん&quot;,&quot;en&quot;:&quot;sun&quot;},&quot;strokes&quot;:13,&quot;nari&quot;:{&quot;category&quot;:&quot;形声&quot;,&quot;category_ruby&quot;:&quot;形声&#91;けいせい&#93;&quot;,&quot;meaning_part&quot;:{&quot;glyph&quot;:&quot;日&quot;,&quot;kana&quot;:&quot;ひ&quot;},&quot;sound_part&quot;:{&quot;glyph&quot;:&quot;音&quot;,&quot;kana&quot;:&quot;オン→アン&quot;},&quot;text&quot;:&quot;&quot;},&quot;on&quot;:&#91;&quot;アン&quot;&#93;,&quot;kun&quot;:&#91;&quot;くらい&quot;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;暗記&quot;,&quot;kana&quot;:&quot;あんき&quot;,&quot;ruby&quot;:&quot;暗記&#91;あんき&#93;&quot;,&quot;en&quot;:&quot;memorization&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">暗[くら] <small class=\"km-gloss\"><i>= </i>dark</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">日</span> <span class=\"km-kana\">ひへん</span> <span class=\"km-dot\">・</span> 13 画[かく] <small class=\"km-en-t\">sun</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 形声[けいせい]</span> <span class=\"km-part\">日 <span class=\"km-kana\">ひ</span> <span class=\"km-tag km-tag-i\"> 意味[いみ]</span></span> <span class=\"km-part\"><span class=\"km-plus\">＋</span> 音 <span class=\"km-kana\">オン→アン</span> <span class=\"km-tag km-tag-o\"> 音[おん]</span></span></span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">アン</span></span> <span class=\"km-y\"><span class=\"km-tag km-tag-k\"> 訓[くん]</span> <span class=\"km-r\">くらい</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> 暗記[あんき] <small class=\"km-en-t\">memorization</small></span></span></span></div>\n</div>\n</div><!-- /kanji-mnemonic -->",
+      "kanji_section": {
+        "intro": "",
+        "items": [
+          {
+            "v": 6,
+            "kanji": "暗",
+            "reading": "くら",
+            "gloss": "dark",
+            "radical": {
+              "glyph": "日",
+              "name": "ひへん",
+              "en": "sun"
+            },
+            "strokes": 13,
+            "nari": {
+              "category": "形声",
+              "category_ruby": "形声[けいせい]",
+              "meaning_part": {
+                "glyph": "日",
+                "kana": "ひ"
+              },
+              "sound_part": {
+                "glyph": "音",
+                "kana": "オン→アン"
+              },
+              "text": ""
+            },
+            "on": [
+              "アン"
+            ],
+            "kun": [
+              "くらい"
+            ],
+            "words": [
+              {
+                "plain": "暗記",
+                "kana": "あんき",
+                "ruby": "暗記[あんき]",
+                "en": "memorization"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "vocab:弱い",
+      "lesson_id": "2026-12-18",
+      "word": "弱[よわ]い",
+      "definition": "ちからが すくない ようす。すぐ まけて しまったり、かぜを 引[ひ]きやすかったり する こと。「強[つよ]い」の はんたい。",
+      "meaning": "weak (い-adjective)",
+      "sentence": "わたしは お 酒[さけ]に 弱[よわ]いので、ビールを １ 杯[ぱい] 飲[の]むと 顔[かお]が 赤[あか]く なります。",
+      "sentence_en": "I can't hold my alcohol well, so my face turns red after one beer.",
+      "note": "い 形容詞[けいようし]： 弱[よわ]く なります（✕ 弱[よわ]くに）。はんたいは 強[つよ]い（strong）。例[れい]：スポーツを して 体[からだ]が 強[つよ]く なりました。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;弱&quot;,&quot;reading&quot;:&quot;よわ&quot;,&quot;gloss&quot;:&quot;weak&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;弓&quot;,&quot;name&quot;:&quot;ゆみ&quot;,&quot;en&quot;:&quot;bow&quot;},&quot;strokes&quot;:10,&quot;nari&quot;:{&quot;category&quot;:&quot;象形&quot;,&quot;category_ruby&quot;:&quot;象形&#91;しょうけい&#93;&quot;,&quot;meaning_part&quot;:null,&quot;sound_part&quot;:null,&quot;text&quot;:&quot;弱 = picture of two decorated bows 弓 ゆみ bending softly; later “weak”&quot;},&quot;on&quot;:&#91;&quot;ジャク&quot;&#93;,&quot;kun&quot;:&#91;&quot;よわい&quot;,&quot;よわる&quot;,&quot;よわまる&quot;,&quot;よわめる&quot;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;弱点&quot;,&quot;kana&quot;:&quot;じゃくてん&quot;,&quot;ruby&quot;:&quot;弱点&#91;じゃくてん&#93;&quot;,&quot;en&quot;:&quot;weak point&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">弱[よわ] <small class=\"km-gloss\"><i>= </i>weak</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">弓</span> <span class=\"km-kana\">ゆみ</span> <span class=\"km-dot\">・</span> 10 画[かく] <small class=\"km-en-t\">bow</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 象形[しょうけい]</span> 弱 = <small class=\"km-en-t\">picture of two decorated bows</small> 弓 ゆみ <small class=\"km-en-t\">bending softly; later “weak”</small></span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">ジャク</span></span> <span class=\"km-y\"><span class=\"km-tag km-tag-k\"> 訓[くん]</span> <span class=\"km-r\">よわい</span>・<span class=\"km-r\">よわる</span>・<span class=\"km-r\">よわまる</span>・<span class=\"km-r\">よわめる</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> 弱点[じゃくてん] <small class=\"km-en-t\">weak point</small></span></span></span></div>\n</div>\n</div><!-- /kanji-mnemonic -->",
+      "kanji_section": {
+        "intro": "",
+        "items": [
+          {
+            "v": 6,
+            "kanji": "弱",
+            "reading": "よわ",
+            "gloss": "weak",
+            "radical": {
+              "glyph": "弓",
+              "name": "ゆみ",
+              "en": "bow"
+            },
+            "strokes": 10,
+            "nari": {
+              "category": "象形",
+              "category_ruby": "象形[しょうけい]",
+              "meaning_part": null,
+              "sound_part": null,
+              "text": "弱 = picture of two decorated bows 弓 ゆみ bending softly; later “weak”"
+            },
+            "on": [
+              "ジャク"
+            ],
+            "kun": [
+              "よわい",
+              "よわる",
+              "よわまる",
+              "よわめる"
+            ],
+            "words": [
+              {
+                "plain": "弱点",
+                "kana": "じゃくてん",
+                "ruby": "弱点[じゃくてん]",
+                "en": "weak point"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "vocab:苦手",
+      "lesson_id": "2026-12-18",
+      "word": "苦手[にがて]",
+      "definition": "じぶんで あまり うまく できない ことや、すきでは ない こと。じぶんの ことを いいたい ときに つかう。",
+      "meaning": "poor at; bad at; weak point (な-adjective)",
+      "sentence": "わたしは 歌[うた]が 苦手[にがて]ですが、ケンケンは 毎日[まいにち] たのしく 歌[うた]います。",
+      "sentence_en": "I'm bad at singing, but Kenken sings happily every day.",
+      "note": "な 形容詞[けいようし]： 苦手[にがて]な／苦手[にがて]に なります。大内[おおうち] 先生[せんせい]の ポイント：じぶん（私[わたし]）には「得意[とくい]・苦手[にがて]」、ほかの 人[ひと]（彼[かれ]・彼女[かのじょ]）には「上手[じょうず]・下手[へた]」を よく つかう。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;苦&quot;,&quot;reading&quot;:&quot;にが&quot;,&quot;gloss&quot;:&quot;bitter, hard&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;艹&quot;,&quot;name&quot;:&quot;くさかんむり&quot;,&quot;en&quot;:&quot;grass&quot;},&quot;strokes&quot;:8,&quot;nari&quot;:{&quot;category&quot;:&quot;形声&quot;,&quot;category_ruby&quot;:&quot;形声&#91;けいせい&#93;&quot;,&quot;meaning_part&quot;:{&quot;glyph&quot;:&quot;艹&quot;,&quot;kana&quot;:&quot;くさ&quot;},&quot;sound_part&quot;:{&quot;glyph&quot;:&quot;古&quot;,&quot;kana&quot;:&quot;コ→ク&quot;},&quot;text&quot;:&quot;&quot;},&quot;on&quot;:&#91;&quot;ク&quot;&#93;,&quot;kun&quot;:&#91;&quot;くるしい&quot;,&quot;くるしむ&quot;,&quot;くるしめる&quot;,&quot;にがい&quot;,&quot;にがる&quot;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;苦い&quot;,&quot;kana&quot;:&quot;にがい&quot;,&quot;ruby&quot;:&quot;苦&#91;にが&#93;い&quot;,&quot;en&quot;:&quot;bitter&quot;},{&quot;plain&quot;:&quot;苦労&quot;,&quot;kana&quot;:&quot;くろう&quot;,&quot;ruby&quot;:&quot;苦労&#91;くろう&#93;&quot;,&quot;en&quot;:&quot;hardship&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">苦[にが] <small class=\"km-gloss\"><i>= </i>bitter, hard</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">艹</span> <span class=\"km-kana\">くさかんむり</span> <span class=\"km-dot\">・</span> 8 画[かく] <small class=\"km-en-t\">grass</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 形声[けいせい]</span> <span class=\"km-part\">艹 <span class=\"km-kana\">くさ</span> <span class=\"km-tag km-tag-i\"> 意味[いみ]</span></span> <span class=\"km-part\"><span class=\"km-plus\">＋</span> 古 <span class=\"km-kana\">コ→ク</span> <span class=\"km-tag km-tag-o\"> 音[おん]</span></span></span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">ク</span></span> <span class=\"km-y\"><span class=\"km-tag km-tag-k\"> 訓[くん]</span> <span class=\"km-r\">くるしい</span>・<span class=\"km-r\">くるしむ</span>・<span class=\"km-r\">くるしめる</span>・<span class=\"km-r\">にがい</span>・<span class=\"km-r\">にがる</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> 苦[にが]い <small class=\"km-en-t\">bitter</small></span> <span class=\"km-w\"> 苦労[くろう] <small class=\"km-en-t\">hardship</small></span></span></span></div>\n</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;手&quot;,&quot;reading&quot;:&quot;て&quot;,&quot;gloss&quot;:&quot;hand&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;手&quot;,&quot;name&quot;:&quot;て&quot;,&quot;en&quot;:&quot;hand&quot;},&quot;strokes&quot;:4,&quot;nari&quot;:{&quot;category&quot;:&quot;象形&quot;,&quot;category_ruby&quot;:&quot;象形&#91;しょうけい&#93;&quot;,&quot;meaning_part&quot;:null,&quot;sound_part&quot;:null,&quot;text&quot;:&quot;手 = picture of a hand with the fingers spread&quot;},&quot;on&quot;:&#91;&quot;シュ&quot;&#93;,&quot;kun&quot;:&#91;&quot;て&quot;,&quot;た&quot;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;お手洗い&quot;,&quot;kana&quot;:&quot;おてあらい&quot;,&quot;ruby&quot;:&quot;お 手洗&#91;てあら&#93;い&quot;,&quot;en&quot;:&quot;restroom&quot;},{&quot;plain&quot;:&quot;手紙&quot;,&quot;kana&quot;:&quot;てがみ&quot;,&quot;ruby&quot;:&quot;手紙&#91;てがみ&#93;&quot;,&quot;en&quot;:&quot;letter&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">手[て] <small class=\"km-gloss\"><i>= </i>hand</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">手</span> <span class=\"km-kana\">て</span> <span class=\"km-dot\">・</span> 4 画[かく] <small class=\"km-en-t\">hand</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 象形[しょうけい]</span> 手 = <small class=\"km-en-t\">picture of a hand with the fingers spread</small></span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">シュ</span></span> <span class=\"km-y\"><span class=\"km-tag km-tag-k\"> 訓[くん]</span> <span class=\"km-r\">て</span>・<span class=\"km-r\">た</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> お 手洗[てあら]い <small class=\"km-en-t\">restroom</small></span> <span class=\"km-w\"> 手紙[てがみ] <small class=\"km-en-t\">letter</small></span></span></span></div>\n</div>\n</div><!-- /kanji-mnemonic -->",
+      "kanji_section": {
+        "intro": "",
+        "items": [
+          {
+            "v": 6,
+            "kanji": "苦",
+            "reading": "にが",
+            "gloss": "bitter, hard",
+            "radical": {
+              "glyph": "艹",
+              "name": "くさかんむり",
+              "en": "grass"
+            },
+            "strokes": 8,
+            "nari": {
+              "category": "形声",
+              "category_ruby": "形声[けいせい]",
+              "meaning_part": {
+                "glyph": "艹",
+                "kana": "くさ"
+              },
+              "sound_part": {
+                "glyph": "古",
+                "kana": "コ→ク"
+              },
+              "text": ""
+            },
+            "on": [
+              "ク"
+            ],
+            "kun": [
+              "くるしい",
+              "くるしむ",
+              "くるしめる",
+              "にがい",
+              "にがる"
+            ],
+            "words": [
+              {
+                "plain": "苦い",
+                "kana": "にがい",
+                "ruby": "苦[にが]い",
+                "en": "bitter"
+              },
+              {
+                "plain": "苦労",
+                "kana": "くろう",
+                "ruby": "苦労[くろう]",
+                "en": "hardship"
+              }
+            ]
+          },
+          {
+            "v": 6,
+            "kanji": "手",
+            "reading": "て",
+            "gloss": "hand",
+            "radical": {
+              "glyph": "手",
+              "name": "て",
+              "en": "hand"
+            },
+            "strokes": 4,
+            "nari": {
+              "category": "象形",
+              "category_ruby": "象形[しょうけい]",
+              "meaning_part": null,
+              "sound_part": null,
+              "text": "手 = picture of a hand with the fingers spread"
+            },
+            "on": [
+              "シュ"
+            ],
+            "kun": [
+              "て",
+              "た"
+            ],
+            "words": [
+              {
+                "plain": "お手洗い",
+                "kana": "おてあらい",
+                "ruby": "お 手洗[てあら]い",
+                "en": "restroom"
+              },
+              {
+                "plain": "手紙",
+                "kana": "てがみ",
+                "ruby": "手紙[てがみ]",
+                "en": "letter"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "vocab:得意",
+      "lesson_id": "2026-12-18",
+      "word": "得意[とくい]",
+      "definition": "じぶんで とても じょうずに できる こと。じしんが ある こと。「苦手[にがて]」の はんたい。",
+      "meaning": "good at; strong point (な-adjective)",
+      "sentence": "エリックさんは 英語[えいご]が 得意[とくい]です。日本語[にほんご]も だんだん 上手[じょうず]に なりました。",
+      "sentence_en": "Eric is good at English. His Japanese has gradually gotten better too.",
+      "note": "な 形容詞[けいようし]： 得意[とくい]な／得意[とくい]に なります。じぶんの ことには「上手[じょうず]」より「得意[とくい]」が しぜん。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;得&quot;,&quot;reading&quot;:&quot;とく&quot;,&quot;gloss&quot;:&quot;gain, good at&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;彳&quot;,&quot;name&quot;:&quot;ぎょうにんべん&quot;,&quot;en&quot;:&quot;step&quot;},&quot;strokes&quot;:11,&quot;nari&quot;:{&quot;category&quot;:&quot;会意形声&quot;,&quot;category_ruby&quot;:&quot;会意形声&#91;かいいけいせい&#93;&quot;,&quot;meaning_part&quot;:null,&quot;sound_part&quot;:null,&quot;text&quot;:&quot;彳 ぎょうにんべん（ 意味&#91;いみ&#93;）＋ 㝵 トク（ 音&#91;おん&#93;：貝 かい＋寸 て = hold treasure in hand）&quot;},&quot;on&quot;:&#91;&quot;トク&quot;&#93;,&quot;kun&quot;:&#91;&quot;える&quot;,&quot;うる&quot;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;お得&quot;,&quot;kana&quot;:&quot;おとく&quot;,&quot;ruby&quot;:&quot;お 得&#91;とく&#93;&quot;,&quot;en&quot;:&quot;good deal&quot;},{&quot;plain&quot;:&quot;得点&quot;,&quot;kana&quot;:&quot;とくてん&quot;,&quot;ruby&quot;:&quot;得点&#91;とくてん&#93;&quot;,&quot;en&quot;:&quot;score&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">得[とく] <small class=\"km-gloss\"><i>= </i>gain, good at</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">彳</span> <span class=\"km-kana\">ぎょうにんべん</span> <span class=\"km-dot\">・</span> 11 画[かく] <small class=\"km-en-t\">step</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 会意形声[かいいけいせい]</span> 彳 ぎょうにんべん <span class=\"km-tag km-tag-i\"> 意味[いみ]</span> ＋ 㝵 トク（ 音[おん]：貝 かい＋寸 て = <small class=\"km-en-t\">hold treasure in hand</small>）</span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">トク</span></span> <span class=\"km-y\"><span class=\"km-tag km-tag-k\"> 訓[くん]</span> <span class=\"km-r\">える</span>・<span class=\"km-r\">うる</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> お 得[とく] <small class=\"km-en-t\">good deal</small></span> <span class=\"km-w\"> 得点[とくてん] <small class=\"km-en-t\">score</small></span></span></span></div>\n</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;意&quot;,&quot;reading&quot;:&quot;い&quot;,&quot;gloss&quot;:&quot;mind, meaning&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;心&quot;,&quot;name&quot;:&quot;こころ&quot;,&quot;en&quot;:&quot;heart&quot;},&quot;strokes&quot;:13,&quot;nari&quot;:{&quot;category&quot;:&quot;会意&quot;,&quot;category_ruby&quot;:&quot;会意&#91;かいい&#93;&quot;,&quot;meaning_part&quot;:null,&quot;sound_part&quot;:null,&quot;text&quot;:&quot;音 おと ＋ 心 こころ = the voice inside the heart: feeling, meaning&quot;},&quot;on&quot;:&#91;&quot;イ&quot;&#93;,&quot;kun&quot;:&#91;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;意味&quot;,&quot;kana&quot;:&quot;いみ&quot;,&quot;ruby&quot;:&quot;意味&#91;いみ&#93;&quot;,&quot;en&quot;:&quot;meaning&quot;},{&quot;plain&quot;:&quot;注意&quot;,&quot;kana&quot;:&quot;ちゅうい&quot;,&quot;ruby&quot;:&quot;注意&#91;ちゅうい&#93;&quot;,&quot;en&quot;:&quot;caution&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">意[い] <small class=\"km-gloss\"><i>= </i>mind, meaning</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">心</span> <span class=\"km-kana\">こころ</span> <span class=\"km-dot\">・</span> 13 画[かく] <small class=\"km-en-t\">heart</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 会意[かいい]</span> 音 おと ＋ 心 こころ = <small class=\"km-en-t\">the voice inside the heart: feeling, meaning</small></span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">イ</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> 意味[いみ] <small class=\"km-en-t\">meaning</small></span> <span class=\"km-w\"> 注意[ちゅうい] <small class=\"km-en-t\">caution</small></span></span></span></div>\n</div>\n</div><!-- /kanji-mnemonic -->",
+      "kanji_section": {
+        "intro": "",
+        "items": [
+          {
+            "v": 6,
+            "kanji": "得",
+            "reading": "とく",
+            "gloss": "gain, good at",
+            "radical": {
+              "glyph": "彳",
+              "name": "ぎょうにんべん",
+              "en": "step"
+            },
+            "strokes": 11,
+            "nari": {
+              "category": "会意形声",
+              "category_ruby": "会意形声[かいいけいせい]",
+              "meaning_part": null,
+              "sound_part": null,
+              "text": "彳 ぎょうにんべん（ 意味[いみ]）＋ 㝵 トク（ 音[おん]：貝 かい＋寸 て = hold treasure in hand）"
+            },
+            "on": [
+              "トク"
+            ],
+            "kun": [
+              "える",
+              "うる"
+            ],
+            "words": [
+              {
+                "plain": "お得",
+                "kana": "おとく",
+                "ruby": "お 得[とく]",
+                "en": "good deal"
+              },
+              {
+                "plain": "得点",
+                "kana": "とくてん",
+                "ruby": "得点[とくてん]",
+                "en": "score"
+              }
+            ]
+          },
+          {
+            "v": 6,
+            "kanji": "意",
+            "reading": "い",
+            "gloss": "mind, meaning",
+            "radical": {
+              "glyph": "心",
+              "name": "こころ",
+              "en": "heart"
+            },
+            "strokes": 13,
+            "nari": {
+              "category": "会意",
+              "category_ruby": "会意[かいい]",
+              "meaning_part": null,
+              "sound_part": null,
+              "text": "音 おと ＋ 心 こころ = the voice inside the heart: feeling, meaning"
+            },
+            "on": [
+              "イ"
+            ],
+            "kun": [],
+            "words": [
+              {
+                "plain": "意味",
+                "kana": "いみ",
+                "ruby": "意味[いみ]",
+                "en": "meaning"
+              },
+              {
+                "plain": "注意",
+                "kana": "ちゅうい",
+                "ruby": "注意[ちゅうい]",
+                "en": "caution"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "vocab:病気",
+      "lesson_id": "2026-12-18",
+      "word": "病気[びょうき]",
+      "definition": "からだや こころの ぐあいが わるく なる こと。かぜを 引[ひ]いたり、ねつが 出[で]たり する こと。",
+      "meaning": "sick; illness; disease (noun)",
+      "sentence": "ケンケンが 病気[びょうき]に なりましたが、お 薬[くすり]を 飲[の]んで 元気[げんき]に なりました。",
+      "sentence_en": "Kenken got sick, but he took his medicine and got better.",
+      "note": "名詞[めいし]： 病気[びょうき]に なります（名詞[めいし]＋に なります）。はんたいは 元気[げんき]に なります。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;病&quot;,&quot;reading&quot;:&quot;びょう&quot;,&quot;gloss&quot;:&quot;illness, sick&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;疒&quot;,&quot;name&quot;:&quot;やまいだれ&quot;,&quot;en&quot;:&quot;sickness&quot;},&quot;strokes&quot;:10,&quot;nari&quot;:{&quot;category&quot;:&quot;形声&quot;,&quot;category_ruby&quot;:&quot;形声&#91;けいせい&#93;&quot;,&quot;meaning_part&quot;:{&quot;glyph&quot;:&quot;疒&quot;,&quot;kana&quot;:&quot;やまいだれ&quot;},&quot;sound_part&quot;:{&quot;glyph&quot;:&quot;丙&quot;,&quot;kana&quot;:&quot;ヘイ→ビョウ&quot;},&quot;text&quot;:&quot;&quot;},&quot;on&quot;:&#91;&quot;ビョウ&quot;,&quot;ヘイ&quot;&#93;,&quot;kun&quot;:&#91;&quot;やむ&quot;,&quot;やまい&quot;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;病院&quot;,&quot;kana&quot;:&quot;びょういん&quot;,&quot;ruby&quot;:&quot;病院&#91;びょういん&#93;&quot;,&quot;en&quot;:&quot;hospital&quot;},{&quot;plain&quot;:&quot;病室&quot;,&quot;kana&quot;:&quot;びょうしつ&quot;,&quot;ruby&quot;:&quot;病室&#91;びょうしつ&#93;&quot;,&quot;en&quot;:&quot;hospital room&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">病[びょう] <small class=\"km-gloss\"><i>= </i>illness, sick</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">疒</span> <span class=\"km-kana\">やまいだれ</span> <span class=\"km-dot\">・</span> 10 画[かく] <small class=\"km-en-t\">sickness</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 形声[けいせい]</span> <span class=\"km-part\">疒 <span class=\"km-kana\">やまいだれ</span> <span class=\"km-tag km-tag-i\"> 意味[いみ]</span></span> <span class=\"km-part\"><span class=\"km-plus\">＋</span> 丙 <span class=\"km-kana\">ヘイ→ビョウ</span> <span class=\"km-tag km-tag-o\"> 音[おん]</span></span></span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">ビョウ</span>・<span class=\"km-r\">ヘイ</span></span> <span class=\"km-y\"><span class=\"km-tag km-tag-k\"> 訓[くん]</span> <span class=\"km-r\">やむ</span>・<span class=\"km-r\">やまい</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> 病院[びょういん] <small class=\"km-en-t\">hospital</small></span> <span class=\"km-w\"> 病室[びょうしつ] <small class=\"km-en-t\">hospital room</small></span></span></span></div>\n</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;気&quot;,&quot;reading&quot;:&quot;き&quot;,&quot;gloss&quot;:&quot;spirit, air&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;气&quot;,&quot;name&quot;:&quot;きがまえ&quot;,&quot;en&quot;:&quot;steam&quot;},&quot;strokes&quot;:6,&quot;nari&quot;:{&quot;category&quot;:&quot;形声&quot;,&quot;category_ruby&quot;:&quot;形声&#91;けいせい&#93;&quot;,&quot;meaning_part&quot;:null,&quot;sound_part&quot;:null,&quot;text&quot;:&quot;旧字&#91;きゅうじ&#93; 氣 キ: 气 きがまえ（ 意味&#91;いみ&#93;）＋ 米 こめ（steam rising from rice）. 気 is the short form&quot;},&quot;on&quot;:&#91;&quot;キ&quot;,&quot;ケ&quot;&#93;,&quot;kun&quot;:&#91;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;元気&quot;,&quot;kana&quot;:&quot;げんき&quot;,&quot;ruby&quot;:&quot;元気&#91;げんき&#93;&quot;,&quot;en&quot;:&quot;healthy, energetic&quot;},{&quot;plain&quot;:&quot;天気&quot;,&quot;kana&quot;:&quot;てんき&quot;,&quot;ruby&quot;:&quot;天気&#91;てんき&#93;&quot;,&quot;en&quot;:&quot;weather&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">気[き] <small class=\"km-gloss\"><i>= </i>spirit, air</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">气</span> <span class=\"km-kana\">きがまえ</span> <span class=\"km-dot\">・</span> 6 画[かく] <small class=\"km-en-t\">steam</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 形声[けいせい]</span> 旧字[きゅうじ] 氣 キ: 气 きがまえ <span class=\"km-tag km-tag-i\"> 意味[いみ]</span> ＋ 米 こめ（<small class=\"km-en-t\">steam rising from rice</small>）. 気 <small class=\"km-en-t\">is the short form</small></span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">キ</span>・<span class=\"km-r\">ケ</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> 元気[げんき] <small class=\"km-en-t\">healthy, energetic</small></span> <span class=\"km-w\"> 天気[てんき] <small class=\"km-en-t\">weather</small></span></span></span></div>\n</div>\n</div><!-- /kanji-mnemonic -->",
+      "kanji_section": {
+        "intro": "",
+        "items": [
+          {
+            "v": 6,
+            "kanji": "病",
+            "reading": "びょう",
+            "gloss": "illness, sick",
+            "radical": {
+              "glyph": "疒",
+              "name": "やまいだれ",
+              "en": "sickness"
+            },
+            "strokes": 10,
+            "nari": {
+              "category": "形声",
+              "category_ruby": "形声[けいせい]",
+              "meaning_part": {
+                "glyph": "疒",
+                "kana": "やまいだれ"
+              },
+              "sound_part": {
+                "glyph": "丙",
+                "kana": "ヘイ→ビョウ"
+              },
+              "text": ""
+            },
+            "on": [
+              "ビョウ",
+              "ヘイ"
+            ],
+            "kun": [
+              "やむ",
+              "やまい"
+            ],
+            "words": [
+              {
+                "plain": "病院",
+                "kana": "びょういん",
+                "ruby": "病院[びょういん]",
+                "en": "hospital"
+              },
+              {
+                "plain": "病室",
+                "kana": "びょうしつ",
+                "ruby": "病室[びょうしつ]",
+                "en": "hospital room"
+              }
+            ]
+          },
+          {
+            "v": 6,
+            "kanji": "気",
+            "reading": "き",
+            "gloss": "spirit, air",
+            "radical": {
+              "glyph": "气",
+              "name": "きがまえ",
+              "en": "steam"
+            },
+            "strokes": 6,
+            "nari": {
+              "category": "形声",
+              "category_ruby": "形声[けいせい]",
+              "meaning_part": null,
+              "sound_part": null,
+              "text": "旧字[きゅうじ] 氣 キ: 气 きがまえ（ 意味[いみ]）＋ 米 こめ（steam rising from rice）. 気 is the short form"
+            },
+            "on": [
+              "キ",
+              "ケ"
+            ],
+            "kun": [],
+            "words": [
+              {
+                "plain": "元気",
+                "kana": "げんき",
+                "ruby": "元気[げんき]",
+                "en": "healthy, energetic"
+              },
+              {
+                "plain": "天気",
+                "kana": "てんき",
+                "ruby": "天気[てんき]",
+                "en": "weather"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "vocab:虫歯",
+      "lesson_id": "2026-12-18",
+      "word": "虫歯[むしば]",
+      "definition": "歯[は]が くろく なったり、あなが あいたり して、いたく なる びょうき。",
+      "meaning": "cavity; decayed tooth (noun)",
+      "sentence": "甘[あま]い ものを たくさん 食[た]べました。歯[は]を みがかないと、虫歯[むしば]に なりますよ。",
+      "sentence_en": "I ate a lot of sweets. If you don't brush your teeth, you'll get a cavity!",
+      "note": "名詞[めいし]： 虫歯[むしば]に なります（名詞[めいし]＋に）。「歯[は]が 悪[わる]く なりました」と おなじ ばめんで つかう。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;虫&quot;,&quot;reading&quot;:&quot;むし&quot;,&quot;gloss&quot;:&quot;insect, bug&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;虫&quot;,&quot;name&quot;:&quot;むし&quot;,&quot;en&quot;:&quot;insect&quot;},&quot;strokes&quot;:6,&quot;nari&quot;:{&quot;category&quot;:&quot;象形&quot;,&quot;category_ruby&quot;:&quot;象形&#91;しょうけい&#93;&quot;,&quot;meaning_part&quot;:null,&quot;sound_part&quot;:null,&quot;text&quot;:&quot;虫 = picture of a coiled snake; later small creatures and insects (short form of 蟲)&quot;},&quot;on&quot;:&#91;&quot;チュウ&quot;&#93;,&quot;kun&quot;:&#91;&quot;むし&quot;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;昆虫&quot;,&quot;kana&quot;:&quot;こんちゅう&quot;,&quot;ruby&quot;:&quot;昆虫&#91;こんちゅう&#93;&quot;,&quot;en&quot;:&quot;insect&quot;},{&quot;plain&quot;:&quot;弱虫&quot;,&quot;kana&quot;:&quot;よわむし&quot;,&quot;ruby&quot;:&quot;弱虫&#91;よわむし&#93;&quot;,&quot;en&quot;:&quot;coward&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">虫[むし] <small class=\"km-gloss\"><i>= </i>insect, bug</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">虫</span> <span class=\"km-kana\">むし</span> <span class=\"km-dot\">・</span> 6 画[かく] <small class=\"km-en-t\">insect</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 象形[しょうけい]</span> 虫 = <small class=\"km-en-t\">picture of a coiled snake; later small creatures and insects (short form of</small> 蟲)</span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">チュウ</span></span> <span class=\"km-y\"><span class=\"km-tag km-tag-k\"> 訓[くん]</span> <span class=\"km-r\">むし</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> 昆虫[こんちゅう] <small class=\"km-en-t\">insect</small></span> <span class=\"km-w\"> 弱虫[よわむし] <small class=\"km-en-t\">coward</small></span></span></span></div>\n</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;歯&quot;,&quot;reading&quot;:&quot;ば&quot;,&quot;gloss&quot;:&quot;tooth&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;歯&quot;,&quot;name&quot;:&quot;は&quot;,&quot;en&quot;:&quot;tooth&quot;},&quot;strokes&quot;:12,&quot;nari&quot;:{&quot;category&quot;:&quot;形声&quot;,&quot;category_ruby&quot;:&quot;形声&#91;けいせい&#93;&quot;,&quot;meaning_part&quot;:null,&quot;sound_part&quot;:null,&quot;text&quot;:&quot;旧字&#91;きゅうじ&#93; 齒 シ: teeth in a mouth（ 意味&#91;いみ&#93;）＋ 止 シ（ 音&#91;おん&#93;）. 歯 is the short form&quot;},&quot;on&quot;:&#91;&quot;シ&quot;&#93;,&quot;kun&quot;:&#91;&quot;は&quot;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;歯医者&quot;,&quot;kana&quot;:&quot;はいしゃ&quot;,&quot;ruby&quot;:&quot;歯医者&#91;はいしゃ&#93;&quot;,&quot;en&quot;:&quot;dentist&quot;},{&quot;plain&quot;:&quot;歯ブラシ&quot;,&quot;kana&quot;:&quot;はブラシ&quot;,&quot;ruby&quot;:&quot;歯&#91;は&#93;ブラシ&quot;,&quot;en&quot;:&quot;toothbrush&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">歯[ば] <small class=\"km-gloss\"><i>= </i>tooth</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">歯</span> <span class=\"km-kana\">は</span> <span class=\"km-dot\">・</span> 12 画[かく] <small class=\"km-en-t\">tooth</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 形声[けいせい]</span> 旧字[きゅうじ] 齒 シ: <small class=\"km-en-t\">teeth in a mouth</small> <span class=\"km-tag km-tag-i\"> 意味[いみ]</span> ＋ 止 シ <span class=\"km-tag km-tag-o\"> 音[おん]</span> . 歯 <small class=\"km-en-t\">is the short form</small></span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">シ</span></span> <span class=\"km-y\"><span class=\"km-tag km-tag-k\"> 訓[くん]</span> <span class=\"km-r\">は</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> 歯医者[はいしゃ] <small class=\"km-en-t\">dentist</small></span> <span class=\"km-w\"> 歯[は]ブラシ <small class=\"km-en-t\">toothbrush</small></span></span></span></div>\n</div>\n</div><!-- /kanji-mnemonic -->",
+      "kanji_section": {
+        "intro": "",
+        "items": [
+          {
+            "v": 6,
+            "kanji": "虫",
+            "reading": "むし",
+            "gloss": "insect, bug",
+            "radical": {
+              "glyph": "虫",
+              "name": "むし",
+              "en": "insect"
+            },
+            "strokes": 6,
+            "nari": {
+              "category": "象形",
+              "category_ruby": "象形[しょうけい]",
+              "meaning_part": null,
+              "sound_part": null,
+              "text": "虫 = picture of a coiled snake; later small creatures and insects (short form of 蟲)"
+            },
+            "on": [
+              "チュウ"
+            ],
+            "kun": [
+              "むし"
+            ],
+            "words": [
+              {
+                "plain": "昆虫",
+                "kana": "こんちゅう",
+                "ruby": "昆虫[こんちゅう]",
+                "en": "insect"
+              },
+              {
+                "plain": "弱虫",
+                "kana": "よわむし",
+                "ruby": "弱虫[よわむし]",
+                "en": "coward"
+              }
+            ]
+          },
+          {
+            "v": 6,
+            "kanji": "歯",
+            "reading": "ば",
+            "gloss": "tooth",
+            "radical": {
+              "glyph": "歯",
+              "name": "は",
+              "en": "tooth"
+            },
+            "strokes": 12,
+            "nari": {
+              "category": "形声",
+              "category_ruby": "形声[けいせい]",
+              "meaning_part": null,
+              "sound_part": null,
+              "text": "旧字[きゅうじ] 齒 シ: teeth in a mouth（ 意味[いみ]）＋ 止 シ（ 音[おん]）. 歯 is the short form"
+            },
+            "on": [
+              "シ"
+            ],
+            "kun": [
+              "は"
+            ],
+            "words": [
+              {
+                "plain": "歯医者",
+                "kana": "はいしゃ",
+                "ruby": "歯医者[はいしゃ]",
+                "en": "dentist"
+              },
+              {
+                "plain": "歯ブラシ",
+                "kana": "はブラシ",
+                "ruby": "歯[は]ブラシ",
+                "en": "toothbrush"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "vocab:うまい",
+      "lesson_id": "2026-12-18",
+      "word": "うまい",
+      "definition": "① とても じょうずな こと。② たべものが とても おいしい こと（くだけた いいかた）。",
+      "meaning": "skillful, good at; (casual) delicious (い-adjective)",
+      "sentence": "「日本語[にほんご]、ほんとうに うまく なりましたよ！」「いいえ、まだまだです。」",
+      "sentence_en": "“Your Japanese has really gotten good!” “No, I still have a long way to go.”",
+      "note": "い 形容詞[けいようし]： うまく なりました（✕ うまくに）。上手[じょうず]（な 形容詞[けいようし]）と ほぼ おなじ いみで、はなしことばで よく つかう。例[れい]：テニス、うまいですね。また「この ラーメン、うまい！」のように「おいしい」の いみでも つかう。"
+    },
+    {
+      "id": "vocab:成績",
+      "lesson_id": "2026-12-18",
+      "word": "成績[せいせき]",
+      "definition": "テストの てんすうや、しごと・スポーツの けっか。",
+      "meaning": "grades; test results; record (noun)",
+      "sentence": "毎日[まいにち] YWCA の プリントで 勉強[べんきょう]したので、テストの 成績[せいせき]が よく なりました。",
+      "sentence_en": "Because I studied every day with the YWCA sheets, my test grades improved.",
+      "note": "成績[せいせき]が よく なりました（improved）／成績[せいせき]が 悪[わる]く なりました（got worse）。いい → よく なりました（✕ いく なりました）。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;成&quot;,&quot;reading&quot;:&quot;せい&quot;,&quot;gloss&quot;:&quot;become, accomplish&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;戈&quot;,&quot;name&quot;:&quot;かのほこ&quot;,&quot;en&quot;:&quot;halberd&quot;},&quot;strokes&quot;:6,&quot;nari&quot;:{&quot;category&quot;:&quot;形声&quot;,&quot;category_ruby&quot;:&quot;形声&#91;けいせい&#93;&quot;,&quot;meaning_part&quot;:{&quot;glyph&quot;:&quot;戈&quot;,&quot;kana&quot;:&quot;ほこ&quot;},&quot;sound_part&quot;:{&quot;glyph&quot;:&quot;丁&quot;,&quot;kana&quot;:&quot;テイ→セイ&quot;},&quot;text&quot;:&quot;&quot;},&quot;on&quot;:&#91;&quot;セイ&quot;,&quot;ジョウ&quot;&#93;,&quot;kun&quot;:&#91;&quot;なる&quot;,&quot;なす&quot;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;成功&quot;,&quot;kana&quot;:&quot;せいこう&quot;,&quot;ruby&quot;:&quot;成功&#91;せいこう&#93;&quot;,&quot;en&quot;:&quot;success&quot;},{&quot;plain&quot;:&quot;成長&quot;,&quot;kana&quot;:&quot;せいちょう&quot;,&quot;ruby&quot;:&quot;成長&#91;せいちょう&#93;&quot;,&quot;en&quot;:&quot;growth&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">成[せい] <small class=\"km-gloss\"><i>= </i>become, accomplish</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">戈</span> <span class=\"km-kana\">かのほこ</span> <span class=\"km-dot\">・</span> 6 画[かく] <small class=\"km-en-t\">halberd</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 形声[けいせい]</span> <span class=\"km-part\">戈 <span class=\"km-kana\">ほこ</span> <span class=\"km-tag km-tag-i\"> 意味[いみ]</span></span> <span class=\"km-part\"><span class=\"km-plus\">＋</span> 丁 <span class=\"km-kana\">テイ→セイ</span> <span class=\"km-tag km-tag-o\"> 音[おん]</span></span></span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">セイ</span>・<span class=\"km-r\">ジョウ</span></span> <span class=\"km-y\"><span class=\"km-tag km-tag-k\"> 訓[くん]</span> <span class=\"km-r\">なる</span>・<span class=\"km-r\">なす</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> 成功[せいこう] <small class=\"km-en-t\">success</small></span> <span class=\"km-w\"> 成長[せいちょう] <small class=\"km-en-t\">growth</small></span></span></span></div>\n</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;績&quot;,&quot;reading&quot;:&quot;せき&quot;,&quot;gloss&quot;:&quot;spin, achievement&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;糸&quot;,&quot;name&quot;:&quot;いとへん&quot;,&quot;en&quot;:&quot;thread&quot;},&quot;strokes&quot;:17,&quot;nari&quot;:{&quot;category&quot;:&quot;形声&quot;,&quot;category_ruby&quot;:&quot;形声&#91;けいせい&#93;&quot;,&quot;meaning_part&quot;:{&quot;glyph&quot;:&quot;糸&quot;,&quot;kana&quot;:&quot;いと&quot;},&quot;sound_part&quot;:{&quot;glyph&quot;:&quot;責&quot;,&quot;kana&quot;:&quot;セキ&quot;},&quot;text&quot;:&quot;&quot;},&quot;on&quot;:&#91;&quot;セキ&quot;&#93;,&quot;kun&quot;:&#91;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;実績&quot;,&quot;kana&quot;:&quot;じっせき&quot;,&quot;ruby&quot;:&quot;実績&#91;じっせき&#93;&quot;,&quot;en&quot;:&quot;track record&quot;},{&quot;plain&quot;:&quot;功績&quot;,&quot;kana&quot;:&quot;こうせき&quot;,&quot;ruby&quot;:&quot;功績&#91;こうせき&#93;&quot;,&quot;en&quot;:&quot;achievement&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">績[せき] <small class=\"km-gloss\"><i>= </i>spin, achievement</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">糸</span> <span class=\"km-kana\">いとへん</span> <span class=\"km-dot\">・</span> 17 画[かく] <small class=\"km-en-t\">thread</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 形声[けいせい]</span> <span class=\"km-part\">糸 <span class=\"km-kana\">いと</span> <span class=\"km-tag km-tag-i\"> 意味[いみ]</span></span> <span class=\"km-part\"><span class=\"km-plus\">＋</span> 責 <span class=\"km-kana\">セキ</span> <span class=\"km-tag km-tag-o\"> 音[おん]</span></span></span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">セキ</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> 実績[じっせき] <small class=\"km-en-t\">track record</small></span> <span class=\"km-w\"> 功績[こうせき] <small class=\"km-en-t\">achievement</small></span></span></span></div>\n</div>\n</div><!-- /kanji-mnemonic -->",
+      "kanji_section": {
+        "intro": "",
+        "items": [
+          {
+            "v": 6,
+            "kanji": "成",
+            "reading": "せい",
+            "gloss": "become, accomplish",
+            "radical": {
+              "glyph": "戈",
+              "name": "かのほこ",
+              "en": "halberd"
+            },
+            "strokes": 6,
+            "nari": {
+              "category": "形声",
+              "category_ruby": "形声[けいせい]",
+              "meaning_part": {
+                "glyph": "戈",
+                "kana": "ほこ"
+              },
+              "sound_part": {
+                "glyph": "丁",
+                "kana": "テイ→セイ"
+              },
+              "text": ""
+            },
+            "on": [
+              "セイ",
+              "ジョウ"
+            ],
+            "kun": [
+              "なる",
+              "なす"
+            ],
+            "words": [
+              {
+                "plain": "成功",
+                "kana": "せいこう",
+                "ruby": "成功[せいこう]",
+                "en": "success"
+              },
+              {
+                "plain": "成長",
+                "kana": "せいちょう",
+                "ruby": "成長[せいちょう]",
+                "en": "growth"
+              }
+            ]
+          },
+          {
+            "v": 6,
+            "kanji": "績",
+            "reading": "せき",
+            "gloss": "spin, achievement",
+            "radical": {
+              "glyph": "糸",
+              "name": "いとへん",
+              "en": "thread"
+            },
+            "strokes": 17,
+            "nari": {
+              "category": "形声",
+              "category_ruby": "形声[けいせい]",
+              "meaning_part": {
+                "glyph": "糸",
+                "kana": "いと"
+              },
+              "sound_part": {
+                "glyph": "責",
+                "kana": "セキ"
+              },
+              "text": ""
+            },
+            "on": [
+              "セキ"
+            ],
+            "kun": [],
+            "words": [
+              {
+                "plain": "実績",
+                "kana": "じっせき",
+                "ruby": "実績[じっせき]",
+                "en": "track record"
+              },
+              {
+                "plain": "功績",
+                "kana": "こうせき",
+                "ruby": "功績[こうせき]",
+                "en": "achievement"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "vocab:将来",
+      "lesson_id": "2026-12-18",
+      "word": "将来[しょうらい]",
+      "definition": "これから さきの みらい。おとなに なった あとの じぶんの せいかつ。",
+      "meaning": "future (noun)",
+      "sentence": "「ケンケンは 将来[しょうらい]、なにに なりたいですか。」「わたしは こどもの とき、スパイダーマンに なりたかったです。」",
+      "sentence_en": "“What do you want to be in the future, Kenken?” “When I was a kid, I wanted to be Spider-Man.”",
+      "note": "「将来[しょうらい]、なにに なりたいですか。」＝ What do you want to become in the future?（なります＋たいです＝なりたいです）。\n\n<div class=\"kanji-mnemonic\">\n<div class=\"km-label\">かんじ</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;将&quot;,&quot;reading&quot;:&quot;しょう&quot;,&quot;gloss&quot;:&quot;future, leader&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;寸&quot;,&quot;name&quot;:&quot;すん&quot;,&quot;en&quot;:&quot;inch, hand&quot;},&quot;strokes&quot;:10,&quot;nari&quot;:{&quot;category&quot;:&quot;形声&quot;,&quot;category_ruby&quot;:&quot;形声&#91;けいせい&#93;&quot;,&quot;meaning_part&quot;:null,&quot;sound_part&quot;:null,&quot;text&quot;:&quot;旧字&#91;きゅうじ&#93; 將 ショウ: 寸 て（ 意味&#91;いみ&#93;）＋ 爿 ショウ（ 音&#91;おん&#93;）. 将 is the short form&quot;},&quot;on&quot;:&#91;&quot;ショウ&quot;&#93;,&quot;kun&quot;:&#91;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;将棋&quot;,&quot;kana&quot;:&quot;しょうぎ&quot;,&quot;ruby&quot;:&quot;将棋&#91;しょうぎ&#93;&quot;,&quot;en&quot;:&quot;shogi&quot;},{&quot;plain&quot;:&quot;大将&quot;,&quot;kana&quot;:&quot;たいしょう&quot;,&quot;ruby&quot;:&quot;大将&#91;たいしょう&#93;&quot;,&quot;en&quot;:&quot;boss, chef&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">将[しょう] <small class=\"km-gloss\"><i>= </i>future, leader</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">寸</span> <span class=\"km-kana\">すん</span> <span class=\"km-dot\">・</span> 10 画[かく] <small class=\"km-en-t\">inch, hand</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 形声[けいせい]</span> 旧字[きゅうじ] 將 ショウ: 寸 て <span class=\"km-tag km-tag-i\"> 意味[いみ]</span> ＋ 爿 ショウ <span class=\"km-tag km-tag-o\"> 音[おん]</span> . 将 <small class=\"km-en-t\">is the short form</small></span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">ショウ</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> 将棋[しょうぎ] <small class=\"km-en-t\">shogi</small></span> <span class=\"km-w\"> 大将[たいしょう] <small class=\"km-en-t\">boss, chef</small></span></span></span></div>\n</div>\n<div class=\"km-item\" data-kanji=\"{&quot;v&quot;:6,&quot;kanji&quot;:&quot;来&quot;,&quot;reading&quot;:&quot;らい&quot;,&quot;gloss&quot;:&quot;come&quot;,&quot;radical&quot;:{&quot;glyph&quot;:&quot;木&quot;,&quot;name&quot;:&quot;き&quot;,&quot;en&quot;:&quot;tree&quot;},&quot;strokes&quot;:7,&quot;nari&quot;:{&quot;category&quot;:&quot;象形&quot;,&quot;category_ruby&quot;:&quot;象形&#91;しょうけい&#93;&quot;,&quot;meaning_part&quot;:null,&quot;sound_part&quot;:null,&quot;text&quot;:&quot;旧字&#91;きゅうじ&#93; 來 ライ = picture of a wheat plant, borrowed for “come”. 来 is the short form&quot;},&quot;on&quot;:&#91;&quot;ライ&quot;&#93;,&quot;kun&quot;:&#91;&quot;くる&quot;,&quot;きたる&quot;,&quot;きたす&quot;&#93;,&quot;words&quot;:&#91;{&quot;plain&quot;:&quot;来週&quot;,&quot;kana&quot;:&quot;らいしゅう&quot;,&quot;ruby&quot;:&quot;来週&#91;らいしゅう&#93;&quot;,&quot;en&quot;:&quot;next week&quot;},{&quot;plain&quot;:&quot;来る&quot;,&quot;kana&quot;:&quot;くる&quot;,&quot;ruby&quot;:&quot;来&#91;く&#93;る&quot;,&quot;en&quot;:&quot;to come&quot;}&#93;}\">\n<div class=\"km-head\"><span class=\"km-k\">来[らい] <small class=\"km-gloss\"><i>= </i>come</small></span></div>\n<div class=\"km-parts\"><span class=\"km-row km-row-bushu\"><span class=\"km-l\">部首[ぶしゅ]</span> <span class=\"km-v\"><span class=\"km-rad\">木</span> <span class=\"km-kana\">き</span> <span class=\"km-dot\">・</span> 7 画[かく] <small class=\"km-en-t\">tree</small></span></span><br> <span class=\"km-row km-row-nari\"><span class=\"km-l\">なりたち</span> <span class=\"km-v\"><span class=\"km-cat\"> 象形[しょうけい]</span> 旧字[きゅうじ] 來 ライ = <small class=\"km-en-t\">picture of a wheat plant, borrowed for “come”.</small> 来 <small class=\"km-en-t\">is the short form</small></span></span></div>\n<div class=\"km-en\"><span class=\"km-row km-row-yomi\"><span class=\"km-l\">よみ</span> <span class=\"km-v\"><span class=\"km-y\"><span class=\"km-tag km-tag-o\"> 音[おん]</span> <span class=\"km-r\">ライ</span></span> <span class=\"km-y\"><span class=\"km-tag km-tag-k\"> 訓[くん]</span> <span class=\"km-r\">くる</span>・<span class=\"km-r\">きたる</span>・<span class=\"km-r\">きたす</span></span></span></span></div>\n<div class=\"km-ja\"><span class=\"km-row km-row-kotoba\"><span class=\"km-l\">ことば</span> <span class=\"km-v\"><span class=\"km-w\"> 来週[らいしゅう] <small class=\"km-en-t\">next week</small></span> <span class=\"km-w\"> 来[く]る <small class=\"km-en-t\">to come</small></span></span></span></div>\n</div>\n</div><!-- /kanji-mnemonic -->",
+      "kanji_section": {
+        "intro": "",
+        "items": [
+          {
+            "v": 6,
+            "kanji": "将",
+            "reading": "しょう",
+            "gloss": "future, leader",
+            "radical": {
+              "glyph": "寸",
+              "name": "すん",
+              "en": "inch, hand"
+            },
+            "strokes": 10,
+            "nari": {
+              "category": "形声",
+              "category_ruby": "形声[けいせい]",
+              "meaning_part": null,
+              "sound_part": null,
+              "text": "旧字[きゅうじ] 將 ショウ: 寸 て（ 意味[いみ]）＋ 爿 ショウ（ 音[おん]）. 将 is the short form"
+            },
+            "on": [
+              "ショウ"
+            ],
+            "kun": [],
+            "words": [
+              {
+                "plain": "将棋",
+                "kana": "しょうぎ",
+                "ruby": "将棋[しょうぎ]",
+                "en": "shogi"
+              },
+              {
+                "plain": "大将",
+                "kana": "たいしょう",
+                "ruby": "大将[たいしょう]",
+                "en": "boss, chef"
+              }
+            ]
+          },
+          {
+            "v": 6,
+            "kanji": "来",
+            "reading": "らい",
+            "gloss": "come",
+            "radical": {
+              "glyph": "木",
+              "name": "き",
+              "en": "tree"
+            },
+            "strokes": 7,
+            "nari": {
+              "category": "象形",
+              "category_ruby": "象形[しょうけい]",
+              "meaning_part": null,
+              "sound_part": null,
+              "text": "旧字[きゅうじ] 來 ライ = picture of a wheat plant, borrowed for “come”. 来 is the short form"
+            },
+            "on": [
+              "ライ"
+            ],
+            "kun": [
+              "くる",
+              "きたる",
+              "きたす"
+            ],
+            "words": [
+              {
+                "plain": "来週",
+                "kana": "らいしゅう",
+                "ruby": "来週[らいしゅう]",
+                "en": "next week"
+              },
+              {
+                "plain": "来る",
+                "kana": "くる",
+                "ruby": "来[く]る",
+                "en": "to come"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
