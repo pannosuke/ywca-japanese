@@ -1071,6 +1071,73 @@
         "なに"
       ],
       "gloss_en": "Asking for a recommendation: ((N))の おすすめは なんですか。Answer: ____です。おいしいですよ。"
+    },
+    {
+      "id": "g-1218-01",
+      "lesson_id": "2026-12-18",
+      "pattern_ruby": "名詞[めいし] ＋ に なりました",
+      "cloze_ruby": "こどもは びょうき____ なりました。",
+      "answer": "に",
+      "accept": [
+        "に"
+      ],
+      "gloss_en": "Noun + に なりました (became ~): なつに なりました, びょうきに なりました, むしばに なりました, おとなに なりました."
+    },
+    {
+      "id": "g-1218-02",
+      "lesson_id": "2026-12-18",
+      "pattern_ruby": "な 形容詞[けいようし]（-な）＋ に なりました",
+      "cloze_ruby": "くつしたは きれい____ なりました。",
+      "answer": "に",
+      "accept": [
+        "に"
+      ],
+      "gloss_en": "な-adjective (drop な) + に なりました: じょうずに, げんきに, きれいに (note: きれい is a な-adj!), ひまに (not ひまくに)."
+    },
+    {
+      "id": "g-1218-03",
+      "lesson_id": "2026-12-18",
+      "pattern_ruby": "い 形容詞[けいようし]（-い）＋ く なりました",
+      "cloze_ruby": "ほんを よんで、ねむ____ なりました。",
+      "answer": "く",
+      "accept": [
+        "く"
+      ],
+      "gloss_en": "い-adjective (drop い) + く なりました — NEVER add に (✕ ねむくに, ✕ いそがしくに)! ねむい → ねむく なりました."
+    },
+    {
+      "id": "g-1218-04",
+      "lesson_id": "2026-12-18",
+      "pattern_ruby": "いい → よく なりました",
+      "cloze_ruby": "たくさん べんきょうして、せいせきが ____ なりました。",
+      "answer": "よく",
+      "accept": [
+        "よく"
+      ],
+      "gloss_en": "Irregular い-adjective いい becomes よく なりました (never ✕ いく なりました)."
+    },
+    {
+      "id": "g-1218-05",
+      "lesson_id": "2026-12-18",
+      "pattern_ruby": "名詞[めいし] ＋ に なりたいです／なりたかったです",
+      "cloze_ruby": "わたしは こどもの とき、スパイダーマンに ____。",
+      "answer": "なりたかったです",
+      "accept": [
+        "なりたかったです"
+      ],
+      "gloss_en": "なります + たいです = なりたいです (want to become); past = なりたかったです (wanted to become)."
+    },
+    {
+      "id": "g-1218-06",
+      "lesson_id": "2026-12-18",
+      "pattern_ruby": "得意[とくい]・苦手[にがて]（じぶん）vs 上手[じょうず]・下手[へた]（ほかの 人[ひと]）",
+      "cloze_ruby": "わたしは うたが ____です。（じぶんの こと）",
+      "answer": "にがて",
+      "accept": [
+        "にがて",
+        "苦手"
+      ],
+      "gloss_en": "Ōuchi-sensei's rule: use 得意 (good at) / 苦手 (poor at) for yourself, and 上手 / 下手 for other people."
     }
   ]
 }

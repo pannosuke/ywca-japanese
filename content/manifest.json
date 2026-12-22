@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 19,
+  "version": 20,
   "files": [
     "profile.json",
     "lessons.json",
@@ -63,6 +63,10 @@
     "worksheets/hw100.json",
     "homework/hw100.json",
     "quizzes/class-2026-12-15.json",
-    "readers/yokan-tabete-mite.json"
+    "readers/yokan-tabete-mite.json",
+    "worksheets/hw127.json",
+    "homework/hw127.json",
+    "quizzes/class-2026-12-18.json",
+    "readers/spiderman-ni-naritakatta.json"
   ]
 }

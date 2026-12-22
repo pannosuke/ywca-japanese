@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "id": "hw127",
+  "date": "2026-12-18",
+  "teacher_id": "ouchi",
+  "title_ruby": "しゅくだい 日本語[にほんご]、 上手[じょうず]に なりましたね",
+  "lesson_id": "2026-12-18",
+  "items": [
+    {
+      "id": "hw127-1a",
+      "prompt_ruby": "A: Bさん、____。",
+      "expected": "にほんご、じょうずに なりましたね",
+      "accept": [
+        "にほんご、じょうずに なりましたね",
+        "にほんご じょうずになりましたね",
+        "にほんごじょうずになりましたね"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw127-1b",
+      "prompt_ruby": "B: いいえ、____。",
+      "expected": "まだまだです",
+      "accept": [
+        "まだまだです"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw127-1c",
+      "prompt_ruby": "A: ____。",
+      "expected": "ほんとうに うまく なりましたよ",
+      "accept": [
+        "ほんとうに うまく なりましたよ",
+        "ほんとうにうまくなりましたよ"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw127-1d",
+      "prompt_ruby": "A: ____。",
+      "expected": "びっくりしました",
+      "accept": [
+        "びっくりしました"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw127-1e",
+      "prompt_ruby": "B: ____。",
+      "expected": "ありがとうございます",
+      "accept": [
+        "ありがとうございます",
+        "ありがとう ございます"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw127-2-1",
+      "prompt_ruby": "① こどもは ____。（げんき）",
+      "expected": "げんきに なりました",
+      "accept": [
+        "げんきに なりました",
+        "げんきになりました"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw127-2-2",
+      "prompt_ruby": "② くつしたは ____。（きれい）",
+      "expected": "きれいに なりました",
+      "accept": [
+        "きれいに なりました",
+        "きれいになりました"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw127-2-3",
+      "prompt_ruby": "③ ____。（ねむい）",
+      "expected": "ねむく なりました",
+      "accept": [
+        "ねむく なりました",
+        "ねむくなりました"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw127-2-4",
+      "prompt_ruby": "④ ____。（100cm → 150cm）",
+      "expected": "せが たかく なりました",
+      "accept": [
+        "せが たかく なりました",
+        "せがたかくなりました"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw127-2-5",
+      "prompt_ruby": "⑤ ____。（いそがしい → ひま）",
+      "expected": "ひまに なりました",
+      "accept": [
+        "ひまに なりました",
+        "ひまになりました"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw127-2-6",
+      "prompt_ruby": "⑥ ____。（ひま → いそがしい）",
+      "expected": "いそがしく なりました",
+      "accept": [
+        "いそがしく なりました",
+        "いそがしくなりました"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    },
+    {
+      "id": "hw127-3",
+      "prompt_ruby": "あなたは こどもの とき、なにに なりたかったですか。",
+      "expected": "スパイダーマンに なりたかったです",
+      "accept": [
+        "スパイダーマンに なりたかったです",
+        "スパイダーマンになりました"
+      ],
+      "verb_id": "",
+      "kind": "fill_blank"
+    }
+  ]
+}
